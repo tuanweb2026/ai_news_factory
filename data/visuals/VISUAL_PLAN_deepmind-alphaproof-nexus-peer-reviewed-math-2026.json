@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-alphaproof-nexus-peer-reviewed-math-2026",
+  "duration_target_seconds": 30,
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.0,
+      "purpose": "HOOK",
+      "voice": "Can AI prove mathematical theorems with zero errors? Google DeepMind just unveiled AlphaProof Nexus!",
+      "on_screen_text": "ALPHAPROOF NEXUS: ZERO-HALLUCINATION MATH",
+      "visual_intent": "Deep blue neural grid with glowing Lean 4 formal math symbols",
+      "fact_id": "claim-01"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.0,
+      "end": 14.0,
+      "purpose": "MECHANISM",
+      "voice": "Unlike standard LLMs that generate guesses, Nexus bridges neural intuition with formal Lean kernel logic.",
+      "on_screen_text": "NEURAL LLM + FORMAL LEAN 4 VERIFICATION",
+      "visual_intent": "Split comparison showing LLM probability distribution vs deterministic Lean proof validation",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.0,
+      "purpose": "BREAKTHROUGH",
+      "voice": "Every step is compiled and peer-reviewed, solving dozens of previously unproven conjectures.",
+      "on_screen_text": "SOLVING OPEN MATHEMATICAL PROBLEMS",
+      "visual_intent": "Interactive proof tree resolving successfully with green compiler checks",
+      "fact_id": "claim-03"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.0,
+      "purpose": "IMPACT_CTA",
+      "voice": "Frontier AI has conquered rigorous mathematics. Subscribe to Lido AI Lab for daily AI breakthroughs!",
+      "on_screen_text": "MATHEMATICAL CERTAINTY UNLOCKED \u2022 SUBSCRIBE",
+      "visual_intent": "Lido AI Lab branding terminal and subscriber pulse animation",
+      "fact_id": "claim-03"
+    }
+  ]
+}

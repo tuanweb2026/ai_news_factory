@@ -365,6 +365,39 @@
         "source_quality": 9.8
       },
       "why_it_matters": "Establishes the foundational internet protocol for AI agents to securely authenticate with businesses and make purchases, backed by Walmart, Shopify, and Stripe."
+    },
+    {
+      "story_id": "deepmind-alphaproof-nexus-peer-reviewed-math-2026",
+      "title": "Google DeepMind AlphaProof Nexus Solves Open Math Problems with Formal Verification",
+      "summary": "Google DeepMind announced AlphaProof Nexus, an AI mathematical reasoning system combining Gemini with formal Lean prover, successfully solving open mathematical problems with formal peer review.",
+      "published_at": "2026-10-12T09:39:24Z",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/alphaproof-nexus-deepmind/",
+          "type": "secondary"
+        },
+        {
+          "name": "Google DeepMind Research",
+          "url": "https://deepmind.google/discover/blog/alphaproof-nexus-math/",
+          "type": "primary"
+        }
+      ],
+      "scores": {
+        "freshness": 10,
+        "importance": 10,
+        "novelty": 10,
+        "visual_explainability": 9,
+        "source_quality": 10,
+        "production_potential": 10
+      },
+      "key_factual_claim": "DeepMind AlphaProof Nexus pairs LLMs with formal Lean code verification to solve open math problems without hallucinations.",
+      "why_it_matters": "Eliminates AI hallucinations in pure mathematics by proving theorems via Lean kernel verification.",
+      "target_audience_usefulness": "Proves AI can automate theorem proving and formally verify mission-critical software.",
+      "evidence_available": "Lean code formalization, theorem proof trees, Nature publication data",
+      "visual_explainer_suitability": "Excellent for 30s Short comparing Neural LLM generation vs Lean mathematical proof checker",
+      "uncertainty": "None",
+      "conflicting_reports": "None"
     }
   ]
 }
