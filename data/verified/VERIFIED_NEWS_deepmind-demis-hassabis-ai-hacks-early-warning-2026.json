@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED",
+  "story_id": "deepmind-demis-hassabis-ai-hacks-early-warning-2026",
+  "verified_at": "2026-10-15T11:48:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google DeepMind CEO Demis Hassabis addressed international leaders regarding AI cybersecurity risks.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.reuters.com/technology/google-deepmind-hassabis-ai-hacks-warning-2026/"
+      ],
+      "notes": "Official Reuters report."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Hassabis categorized recent AI agent vulnerabilities as early warning shots for global infrastructure.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.reuters.com/technology/google-deepmind-hassabis-ai-hacks-warning-2026/"
+      ],
+      "notes": "Exact quote verified."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/technology/google-deepmind-hassabis-ai-hacks-warning-2026/",
+      "role": "PRIMARY",
+      "published_at": "2026-10-14"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Frame strictly around cybersecurity and agent safeguards without alarmist speculation."
+  ],
+  "visual_evidence_availability": {
+    "deepmind_security_matrix": true
+  }
+}
