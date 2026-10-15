@@ -59,11 +59,11 @@ audio:
   tts:
     backend: microsoft_azure_speech
     provider: microsoft_azure_speech
-    english_voice: en-US-AriaNeural
+    english_voice: en-US-AndrewNeural
     english_locale: en-US
     english_style: newscast-formal
-    target_wpm: 165
-    rate: "+26%"
+    target_wpm: 150
+    rate: "+4%"
     pitch: "+0Hz"
     delivery: "professional broadcast technology news"
     tone:
@@ -72,7 +72,7 @@ audio:
       - natural
       - engaging
     pause_policy: controlled conversational pauses
-    vietnamese_voice: Linh
+    vietnamese_voice: vi-VN-NamMinhNeural
   sample_rate: 48000
   channels: 2
   target_lufs: -16

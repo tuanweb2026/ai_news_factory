@@ -26,9 +26,10 @@ class AudioEngine:
 
     DEFAULT_CONFIG: dict[str, Any] = {
         "tts": {
-            "backend": "macos_say",
-            "english_voice": "Samantha",
-            "vietnamese_voice": "Linh",
+            "backend": "microsoft_azure_speech",
+            "english_voice": "en-US-AndrewNeural",
+            "vietnamese_voice": "vi-VN-NamMinhNeural",
+            "rate": "+4%",
         },
         "sample_rate": 48000,
         "channels": 2,
@@ -67,8 +68,8 @@ class AudioEngine:
     def get_voice_name(self, lang: str = "en") -> str:
         """Returns the configured voice name for the requested language."""
         if lang.lower().startswith("vi"):
-            return self.tts_config.get("vietnamese_voice", "Linh")
-        return self.tts_config.get("english_voice", "en-US-AriaNeural")
+            return self.tts_config.get("vietnamese_voice", "vi-VN-NamMinhNeural")
+        return self.tts_config.get("english_voice", "en-US-AndrewNeural")
 
     def extract_shots(self, script_data: dict[str, Any], lang: str = "en") -> list[dict[str, Any]]:
         """Extracts shot voice segments and exact timestamps from script JSON."""
