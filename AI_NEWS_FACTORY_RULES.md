@@ -27,6 +27,10 @@
 23. Default mode is DRY_RUN until human approval or SCHEDULED_AUTOPILOT is explicitly configured.
 24. The system must prefer a skipped video over a low-quality video (Fail-Closed).
 25. The final authority is evidence, not the confidence of any model.
+26. Audio & Voice Integrity (Non-negotiable):
+    - All Global / English news videos MUST use Neural Studio voice `en-US-AndrewNeural` with natural pacing (`rate="+4%"` max ~150 wpm).
+    - All Vietnamese news videos MUST use `vi-VN-NamMinhNeural`.
+    - STRICTLY PROHIBITED: Using macOS built-in `say` command (Ava, Samantha, etc.) or accelerating audio beyond `+5%` rate. No robotic or rushed audio is ever permitted.
 
 ## Human approval gates
 
