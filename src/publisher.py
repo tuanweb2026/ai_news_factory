@@ -308,6 +308,37 @@ class AutonomousPublisher:
             status = items[0].get("status", {}).get("privacyStatus", "")
             return status.lower() == "public", status
 
+    def add_to_playlist(self, video_id: str, playlist_id: str = "PLUdbNW5LPUy0") -> bool:
+        """Adds published video to designated playlist."""
+        try:
+            token = self.refresh_access_token()
+            ctx = ssl._create_unverified_context()
+            url = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet"
+            body = {
+                "snippet": {
+                    "playlistId": playlist_id,
+                    "resourceId": {
+                        "kind": "youtube#video",
+                        "videoId": video_id
+                    }
+                }
+            }
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(body).encode("utf-8"),
+                headers={
+                    "Authorization": f"Bearer {token}",
+                    "Content-Type": "application/json"
+                },
+                method="POST"
+            )
+            with urllib.request.urlopen(req, context=ctx, timeout=15) as resp:
+                logger.info(f"Added video {video_id} to playlist {playlist_id}")
+                return True
+        except Exception as e:
+            logger.warning(f"Could not add video {video_id} to playlist {playlist_id}: {e}")
+            return False
+
     def execute_upload_resumable(
         self,
         video_path: Path,
@@ -473,6 +504,9 @@ class AutonomousPublisher:
         is_public, reported_privacy = self.verify_channel_and_privacy(video_id)
         if not is_public and not self.dry_run:
             raise RuntimeError(f"Video {video_id} was uploaded but status is not public ({reported_privacy})")
+
+        # 3b. Add to 'AI NEWS' playlist (ID: PLUdbNW5LPUy0)
+        self.add_to_playlist(video_id, playlist_id="PLUdbNW5LPUy0")
 
         # 4. Persist published record
         record = {
