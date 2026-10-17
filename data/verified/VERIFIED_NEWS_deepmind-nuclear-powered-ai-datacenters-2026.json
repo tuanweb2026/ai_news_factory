@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED",
+  "story_id": "deepmind-nuclear-powered-ai-datacenters-2026",
+  "verified_at": "2026-10-17T07:32:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google DeepMind opened engineering roles specifically dedicated to nuclear energy integration.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.datacenterdynamics.com/en/news/deepmind-hiring-nuclear-experts-ai-power-2026/"
+      ],
+      "notes": "Verified primary job requisition."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "DeepMind aims to connect Small Modular Reactors (SMRs) directly to frontier AI compute campuses.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "INDEPENDENT",
+      "sources": [
+        "https://www.wsj.com/tech/ai/google-nuclear-energy-ai-compute-2026"
+      ],
+      "notes": "Independent reporting by WSJ."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/deepmind-hiring-nuclear-experts-ai-power-2026/",
+      "role": "PRIMARY",
+      "published_at": "2026-10-16"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Focus strictly on grid scaling limits and clean baseload nuclear energy for AI compute clusters."
+  ],
+  "visual_evidence_availability": {
+    "deepmind_nuclear_grid_schematic": true
+  }
+}

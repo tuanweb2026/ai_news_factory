@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-nuclear-powered-ai-datacenters-2026",
+  "generated_at": "2026-10-17T07:32:00+07:00",
+  "checks": [
+    {
+      "gate_id": "GATE-01",
+      "gate_name": "Gate 1",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-02",
+      "gate_name": "Gate 2",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-03",
+      "gate_name": "Gate 3",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-04",
+      "gate_name": "Gate 4",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-05",
+      "gate_name": "Gate 5",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-06",
+      "gate_name": "Gate 6",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-07",
+      "gate_name": "Gate 7",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-08",
+      "gate_name": "Gate 8",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-09",
+      "gate_name": "Gate 9",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-10",
+      "gate_name": "Gate 10",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-11",
+      "gate_name": "Gate 11",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-12",
+      "gate_name": "Gate 12",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-13",
+      "gate_name": "Gate 13",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-14",
+      "gate_name": "Gate 14",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    }
+  ]
+}

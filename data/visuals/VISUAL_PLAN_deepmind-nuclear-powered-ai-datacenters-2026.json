@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-nuclear-powered-ai-datacenters-2026",
+  "duration_target_seconds": 30,
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.0,
+      "purpose": "HOOK",
+      "voice": "Why is Google DeepMind hiring nuclear engineers? Frontier AI has officially outgrown the power grid!",
+      "on_screen_text": "GOOGLE DEEPMIND HIRES NUCLEAR EXPERTS",
+      "visual_intent": "Glowing cyan atomic orbital ring wrapping around DeepMind AI server racks",
+      "fact_id": "claim-01"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.0,
+      "end": 14.0,
+      "purpose": "ENERGY_LIMIT",
+      "voice": "Next-generation AI supercomputers require gigawatts of continuous, zero-carbon electricity 24 hours a day.",
+      "on_screen_text": "AI COMPUTE HITS THE POWER GRID CEILING",
+      "visual_intent": "Power grid load spikes transitioning to green nuclear baseload supply",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.0,
+      "purpose": "SMR_SOLUTION",
+      "voice": "DeepMind is pairing small modular reactors directly with TPU campuses, unlocking unconstrained scaling laws.",
+      "on_screen_text": "SMALL MODULAR REACTORS POWER AI HUBS",
+      "visual_intent": "Cross-section architectural schematic of SMR micro-core powering AI data center",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.0,
+      "purpose": "CTA",
+      "voice": "The future of AI belongs to clean atomic energy. Subscribe to Lido AI Lab for daily AI breakthroughs!",
+      "on_screen_text": "ATOMIC AI REVOLUTION \u2022 SUBSCRIBE @LIDOAILAB",
+      "visual_intent": "Lido AI Lab branding terminal with glowing atomic subscriber button",
+      "fact_id": "claim-01"
+    }
+  ]
+}

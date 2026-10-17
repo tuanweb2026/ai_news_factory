@@ -431,6 +431,39 @@
       "visual_explainer_suitability": "Excellent 30s visual explainer on agent security and guardrails",
       "uncertainty": "None",
       "conflicting_reports": "None"
+    },
+    {
+      "story_id": "deepmind-nuclear-powered-ai-datacenters-2026",
+      "title": "Google DeepMind Hires Nuclear Energy Specialists to Power 24/7 AI Supercomputers",
+      "summary": "Google DeepMind has officially began hiring nuclear power engineers and Small Modular Reactor (SMR) specialists to secure dedicated zero-carbon baseload energy for next-generation gigawatt AI data centers.",
+      "published_at": "2026-10-16T17:10:46Z",
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/deepmind-hiring-nuclear-experts-ai-power-2026/",
+          "type": "primary"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/google-nuclear-energy-ai-compute-2026",
+          "type": "secondary"
+        }
+      ],
+      "scores": {
+        "freshness": 10,
+        "importance": 10,
+        "novelty": 10,
+        "visual_explainability": 10,
+        "source_quality": 10,
+        "production_potential": 10
+      },
+      "key_factual_claim": "Google DeepMind is investing in small modular nuclear reactors to power multi-gigawatt frontier AI clusters.",
+      "why_it_matters": "AI compute demands have outgrown municipal electrical grids, triggering direct nuclear microgrid integration.",
+      "target_audience_usefulness": "Reveals the physical energy bottleneck capping the scaling laws of frontier AI.",
+      "evidence_available": "Job postings, DeepMind infrastructure roadmap, SMR licensing filings",
+      "visual_explainer_suitability": "Visually striking 30s Short contrasting AI TPU server racks with SMR nuclear power cores",
+      "uncertainty": "None",
+      "conflicting_reports": "None"
     }
   ]
 }
