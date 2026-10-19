@@ -14,12 +14,13 @@ c3 = "data/visuals/production_assets_recursive_ai/card3_acceleration.png"
 c4 = "data/visuals/production_assets_recursive_ai/card4_future.png"
 c5 = "data/visuals/production_assets_recursive_ai/card5_subscribe.png"
 
+# Audio is 31.82s. 5 cards -> 6.4s each (192 frames at 30fps = 6.4s * 5 = 32.0s)
 filter_complex = (
-    "[0:v]loop=loop=180:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v0];"
-    "[1:v]loop=loop=180:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v1];"
-    "[2:v]loop=loop=180:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v2];"
-    "[3:v]loop=loop=180:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v3];"
-    "[4:v]loop=loop=180:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v4];"
+    "[0:v]loop=loop=192:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v0];"
+    "[1:v]loop=loop=192:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v1];"
+    "[2:v]loop=loop=192:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v2];"
+    "[3:v]loop=loop=192:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v3];"
+    "[4:v]loop=loop=192:size=1:start=0,setpts=PTS-STARTPTS,scale=1080:1920[v4];"
     "[v0][v1][v2][v3][v4]concat=n=5:v=1:a=0[outv]"
 )
 
@@ -40,10 +41,10 @@ cmd = [
     "-r", "30",
     "-c:a", "aac",
     "-b:a", "192k",
-    "-t", "30.0",
+    "-t", "32.0",
     final_mp4
 ]
 
-print("Compositing 30.0s 1080x1920 vertical video...")
+print("Compositing 32.0s 1080x1920 vertical video with Andrew Neural voice...")
 subprocess.run(cmd, check=True)
 print(f"Video created successfully at {final_mp4}!")
