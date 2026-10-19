@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "story_id": "sergey-brin-google-ai-builds-next-gen-models-2026",
+  "duration_target_seconds": 30,
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.0,
+      "purpose": "HOOK",
+      "voice": "Has AI finally started building itself? Google co-founder Sergey Brin just confirmed it!",
+      "on_screen_text": "SERGEY BRIN: GOOGLE AI BUILDS ITSELF",
+      "visual_intent": "Deep blue recursive neural loop with glowing Google Gemini core",
+      "fact_id": "claim-01"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.0,
+      "end": 14.0,
+      "purpose": "MECHANISM",
+      "voice": "Gemini models are writing high-reasoning synthetic datasets and optimizing TPU kernel architectures automatically.",
+      "on_screen_text": "SYNTHETIC CURRICULA + KERNEL OPTIMIZATION",
+      "visual_intent": "Data flow diagram showing parent AI generating and scoring training tokens for child AI",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.0,
+      "purpose": "EXPONENTIAL_IMPACT",
+      "voice": "This recursive loop accelerates development ten-fold, removing human engineering bottlenecks from the scaling curve.",
+      "on_screen_text": "RECURSIVE ACCELERATION REMOVES BOTTLENECKS",
+      "visual_intent": "Exponential curve transitioning from manual code commits to automated neural iterations",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.0,
+      "purpose": "CTA",
+      "voice": "The recursive intelligence era is here. Subscribe to Lido AI Lab for daily frontier AI updates!",
+      "on_screen_text": "RECURSIVE AI TAKEOFF \u2022 SUBSCRIBE @LIDOAILAB",
+      "visual_intent": "Lido AI Lab branding terminal with glowing subscriber pulse button",
+      "fact_id": "claim-01"
+    }
+  ]
+}

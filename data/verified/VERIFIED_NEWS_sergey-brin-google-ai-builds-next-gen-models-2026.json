@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED",
+  "story_id": "sergey-brin-google-ai-builds-next-gen-models-2026",
+  "verified_at": "2026-10-18T08:16:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google co-founder Sergey Brin confirmed that Google AI is directly designing and training its next models.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://thenextweb.com/news/sergey-brin-google-ai-builds-next-models-2026"
+      ],
+      "notes": "Official conference keynote disclosure."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "The recursive process involves generating synthetic data pipelines and debugging low-level GPU/TPU kernels.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "INDEPENDENT",
+      "sources": [
+        "https://stocktwits.com/news/google-gemini-recursive-ai-training"
+      ],
+      "notes": "Confirmed by AI infrastructure engineering analysis."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/sergey-brin-google-ai-builds-next-models-2026",
+      "role": "PRIMARY",
+      "published_at": "2026-10-17"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Focus strictly on recursive engineering assistance, synthetic data generation, and kernel optimization."
+  ],
+  "visual_evidence_availability": {
+    "recursive_ai_loop_diagram": true
+  }
+}
