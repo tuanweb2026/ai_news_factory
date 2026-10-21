@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+import os
+from PIL import Image, ImageDraw, ImageFont
+
+OUT_DIR = "data/visuals/production_assets_minecraft"
+os.makedirs(OUT_DIR, exist_ok=True)
+W, H = 1080, 1920
+
+def get_font(size):
+    for path in [
+        "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/System/Library/Fonts/Helvetica.ttc",
+        "/Library/Fonts/Arial.ttf"
+    ]:
+        if os.path.exists(path):
+            try:
+                return ImageFont.truetype(path, size)
+            except Exception:
+                pass
+    return ImageFont.load_default()
+
+cards = [
+    {
+        "file": "card1_hook.png",
+        "tag": "MULTI-AGENT BREAKTHROUGH",
+        "title": "4 AI AGENTS\nBEAT MINECRAFT",
+        "sub": "GOOGLE DEEPMIND SWARM LABS",
+        "highlight": "27 HOURS • COMPLETE FROM SCRATCH",
+        "bg_color": (10, 22, 18),
+        "accent": (0, 255, 170)
+    },
+    {
+        "file": "card2_code.png",
+        "tag": "AUTONOMOUS PROGRAMMING",
+        "title": "2,783 PYTHON\nPROGRAMS WRITTEN",
+        "sub": "CODE SYNTHESIS REPLACES KEYBOARD INPUTS",
+        "highlight": "CRAFTING, COMBAT & PATHFINDING AUTOMATED",
+        "bg_color": (12, 18, 38),
+        "accent": (0, 220, 255)
+    },
+    {
+        "file": "card3_library.png",
+        "tag": "RECURSIVE TOOL SHARING",
+        "title": "SHARED RECURSIVE\nSKILL REPOSITORY",
+        "sub": "SWARM COLLABORATION AT SCALE",
+        "highlight": "SPECIALIZED AGENT TASK DIVISION",
+        "bg_color": (25, 15, 38),
+        "accent": (160, 90, 255)
+    },
+    {
+        "file": "card4_impact.png",
+        "tag": "FUTURE OF AGENTS",
+        "title": "CODE SYNTHESIS\nBEATS RAW INPUT",
+        "sub": "LONG-HORIZON REASONING UNLOCKED",
+        "highlight": "FROM TOY WORLDS TO ENTERPRISE WORKFLOWS",
+        "bg_color": (28, 18, 10),
+        "accent": (255, 160, 0)
+    },
+    {
+        "file": "card5_subscribe.png",
+        "tag": "FRONTIER AI INTELLIGENCE",
+        "title": "SUBSCRIBE TO\nLIDO AI LAB",
+        "sub": "@LIDOAILAB • DAILY BREAKTHROUGHS",
+        "highlight": "MASTER AUTONOMOUS AGENT TECH",
+        "bg_color": (10, 14, 28),
+        "accent": (255, 60, 90)
+    }
+]
+
+for c in cards:
+    img = Image.new("RGB", (W, H), color=c["bg_color"])
+    draw = ImageDraw.Draw(img)
+
+    for y in range(0, H, 80):
+        draw.line([(0, y), (W, y)], fill=(30, 45, 55, 40), width=1)
+    for x in range(0, W, 80):
+        draw.line([(x, 0), (x, H)], fill=(30, 45, 55, 40), width=1)
+
+    draw.rounded_rectangle([100, 250, W - 100, 340], radius=20, fill=(20, 35, 45), outline=c["accent"], width=3)
+    font_tag = get_font(38)
+    draw.text((W / 2, 295), c["tag"], font=font_tag, fill=c["accent"], anchor="mm")
+
+    font_title = get_font(72)
+    draw.multiline_text((W / 2, 850), c["title"], font=font_title, fill=(255, 255, 255), anchor="mm", align="center", spacing=25)
+
+    font_sub = get_font(38)
+    draw.text((W / 2, 1050), c["sub"], font=font_sub, fill=(190, 215, 235), anchor="mm")
+
+    draw.rounded_rectangle([80, 1350, W - 80, 1500], radius=24, fill=(18, 28, 40), outline=c["accent"], width=4)
+    font_hl = get_font(36)
+    draw.text((W / 2, 1425), c["highlight"], font=font_hl, fill=(255, 255, 255), anchor="mm")
+
+    out_p = os.path.join(OUT_DIR, c["file"])
+    img.save(out_p, "PNG")
+    print(f"Rendered: {out_p}")
+
+print("All Minecraft agents graphics cards rendered successfully!")

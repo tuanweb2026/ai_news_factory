@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED",
+  "story_id": "deepmind-four-agents-beat-minecraft-2783-programs-2026",
+  "verified_at": "2026-10-21T10:18:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google DeepMind researchers deployed a squad of four autonomous AI agents in Minecraft.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-four-ai-agents-beat-minecraft-2026"
+      ],
+      "notes": "Verified primary benchmark report."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "The agent swarm beat the game in 27 hours by autonomously writing 2,783 distinct programs.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-four-ai-agents-beat-minecraft-2026"
+      ],
+      "notes": "Verified exact stats: 27 hours, 2,783 programs, 605 deaths on Easy."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-four-ai-agents-beat-minecraft-2026",
+      "role": "PRIMARY",
+      "published_at": "2026-10-20"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Focus strictly on multi-agent program synthesis and long-horizon tool orchestration."
+  ],
+  "visual_evidence_availability": {
+    "deepmind_agent_architecture": true
+  }
+}

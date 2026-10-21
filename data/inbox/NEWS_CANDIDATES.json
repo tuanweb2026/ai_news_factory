@@ -497,6 +497,39 @@
       "visual_explainer_suitability": "Perfect 30s visual explainer on recursive self-improving AI loops",
       "uncertainty": "None",
       "conflicting_reports": "None"
+    },
+    {
+      "story_id": "deepmind-four-agents-beat-minecraft-2783-programs-2026",
+      "title": "Google DeepMind: 4 AI Agents Beat Minecraft by Writing 2,783 Custom Programs",
+      "summary": "Google DeepMind revealed a breakthrough multi-agent architecture where four autonomous AI agents beat Minecraft from scratch in 27 hours, autonomously writing and executing 2,783 custom Python programs to solve complex planning loops.",
+      "published_at": "2026-10-20T10:25:00Z",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-four-ai-agents-beat-minecraft-2026",
+          "type": "primary"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/2026/10/20/deepmind_minecraft_agents_python_code/",
+          "type": "secondary"
+        }
+      ],
+      "scores": {
+        "freshness": 10,
+        "importance": 10,
+        "novelty": 10,
+        "visual_explainability": 10,
+        "source_quality": 10,
+        "production_potential": 10
+      },
+      "key_factual_claim": "DeepMind team of 4 autonomous agents defeated Minecraft by synthesizing and running 2,783 executable scripts over 27 hours.",
+      "why_it_matters": "Demonstrates that complex long-horizon tasks are solved by autonomous code-generation rather than brute-force neural guessing.",
+      "target_audience_usefulness": "Direct proof of how autonomous agent swarms collaborate via shared code libraries.",
+      "evidence_available": "DeepMind research publication, execution logs, agent program repository",
+      "visual_explainer_suitability": "Extraordinary visual potential: 4 agents, program synthesis graph, 27-hour timeline, victory state",
+      "uncertainty": "None",
+      "conflicting_reports": "None"
     }
   ]
 }
