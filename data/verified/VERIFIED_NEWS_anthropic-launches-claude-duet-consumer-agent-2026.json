@@ -1,0 +1,50 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-launches-claude-duet-consumer-agent-2026",
+  "verified_at": "2026-10-23T16:45:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Anthropic officially launched Claude Duet as a dedicated consumer-facing personal AI agent.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://www.barrons.com/articles/anthropic-claude-duet-meta-muse-ai-agents-2026"
+      ],
+      "notes": "Verified primary launch reporting."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Claude Duet features end-to-end cryptographic privacy sandboxing and cross-device sync.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "INDEPENDENT",
+      "sources": [
+        "https://247wallst.com/technology-3/2026/10/22/anthropic-claude-duet-consumer-ai-agent-launch/"
+      ],
+      "notes": "Independent technical architecture analysis."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Barron's",
+      "url": "https://www.barrons.com/articles/anthropic-claude-duet-meta-muse-ai-agents-2026",
+      "role": "PRIMARY",
+      "published_at": "2026-10-22"
+    },
+    {
+      "name": "24/7 Wall St.",
+      "url": "https://247wallst.com/technology-3/2026/10/22/anthropic-claude-duet-consumer-ai-agent-launch/",
+      "role": "INDEPENDENT",
+      "published_at": "2026-10-22"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Highlight the privacy sandbox architecture differentiating Anthropic from ad-funded consumer agents."
+  ],
+  "visual_evidence_availability": {
+    "claude_duet_agent_ui": true
+  }
+}

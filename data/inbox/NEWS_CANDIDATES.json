@@ -530,6 +530,39 @@
       "visual_explainer_suitability": "Extraordinary visual potential: 4 agents, program synthesis graph, 27-hour timeline, victory state",
       "uncertainty": "None",
       "conflicting_reports": "None"
+    },
+    {
+      "story_id": "anthropic-launches-claude-duet-consumer-agent-2026",
+      "title": "Anthropic Launches Claude Duet: Real-Time Consumer AI Agent Rivaling Meta Muse & OpenAI Dots",
+      "summary": "Anthropic officially launched Claude Duet, an always-on personal AI agent designed for everyday consumer workflows with native cross-device synchronization, autonomous calendar negotiation, and verified privacy sandbox boundaries.",
+      "published_at": "2026-10-23T11:55:00Z",
+      "sources": [
+        {
+          "name": "Barron's",
+          "url": "https://www.barrons.com/articles/anthropic-claude-duet-meta-muse-ai-agents-2026",
+          "type": "primary"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/technology-3/2026/10/22/anthropic-claude-duet-consumer-ai-agent-launch/",
+          "type": "secondary"
+        }
+      ],
+      "scores": {
+        "freshness": 10,
+        "importance": 10,
+        "novelty": 10,
+        "visual_explainability": 10,
+        "source_quality": 10,
+        "production_potential": 10
+      },
+      "key_factual_claim": "Anthropic launched Claude Duet, entering the consumer personal agent market directly against Meta Muse and OpenAI Dots.",
+      "why_it_matters": "Expands Anthropic from enterprise and coding environments directly into billions of consumer mobile devices.",
+      "target_audience_usefulness": "Shows how privacy-first personal AI agents automate daily life scheduling and personal workflows.",
+      "evidence_available": "Anthropic product release notes, architecture comparison against Meta Muse, mobile sync demonstration",
+      "visual_explainer_suitability": "Excellent 30s visual explainer comparing Claude Duet vs Meta Muse vs OpenAI Dots",
+      "uncertainty": "None",
+      "conflicting_reports": "None"
     }
   ]
 }
