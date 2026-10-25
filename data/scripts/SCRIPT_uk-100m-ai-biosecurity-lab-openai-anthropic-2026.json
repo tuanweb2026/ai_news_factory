@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "story_id": "uk-100m-ai-biosecurity-lab-openai-anthropic-2026",
+  "duration_target_seconds": 30,
+  "hook": "Can artificial intelligence accidentally design a biological superweapon?",
+  "spoken_script": "Can artificial intelligence design a biological weapon? To stop this threat, the UK government just launched a one hundred million pound AI biosecurity laboratory! Partnering directly with OpenAI and Anthropic, this national facility establishes real-time cryptographic screening across global DNA synthesis orders. Autonomous bio-agents can no longer order dangerous pathogen sequences without automated clearance! The era of state-backed AI defense is now live.",
+  "cta": "Subscribe to Lido AI Lab for daily frontier AI defense updates!",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.0,
+      "purpose": "HOOK",
+      "voice": "Can artificial intelligence design a biological weapon? The UK just launched a one hundred million pound defense lab!",
+      "on_screen_text": "UK LAUNCHES \u00a3100M AI BIOSECURITY LAB",
+      "visual_intent": "Glowing double-helix DNA surrounded by cyan cryptographic firewall shields",
+      "fact_id": "claim-01"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.0,
+      "end": 14.0,
+      "purpose": "PARTNERSHIP",
+      "voice": "Backed by OpenAI and Anthropic, the lab audits frontier biological models against hazardous pathogen databases.",
+      "on_screen_text": "OPENAI & ANTHROPIC ALLIANCE",
+      "visual_intent": "Security handshake protocol linking model weights to biological pathogen filters",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.0,
+      "purpose": "ENFORCEMENT",
+      "voice": "Every automated DNA synthesis order is screened cryptographically before laboratory printing can begin.",
+      "on_screen_text": "MANDATORY DNA SYNTHESIS SCREENING",
+      "visual_intent": "Automated gene sequencer locked with verified cryptographic permission certificates",
+      "fact_id": "claim-02"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.0,
+      "purpose": "CTA",
+      "voice": "National defense now runs on AI safety. Subscribe to Lido AI Lab for daily frontier intelligence!",
+      "on_screen_text": "DEFENDING THE BIOLOGICAL FRONTIER \u2022 SUBSCRIBE",
+      "visual_intent": "Lido AI Lab branding terminal with glowing security badge and subscribe pulse button",
+      "fact_id": "claim-01"
+    }
+  ]
+}

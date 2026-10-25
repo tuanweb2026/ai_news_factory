@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED",
+  "story_id": "uk-100m-ai-biosecurity-lab-openai-anthropic-2026",
+  "verified_at": "2026-10-25T17:07:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "The UK government invested \u00a3100 million to build the world first national AI biosecurity laboratory.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://finance.biggo.com/news/uk-100m-ai-biosecurity-lab-openai-anthropic-2026"
+      ],
+      "notes": "Official government investment announcement."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "OpenAI and Anthropic are directly integrating real-time automated DNA synthesis screening APIs.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "source_type": "PRIMARY",
+      "sources": [
+        "https://gov.uk/government/news/world-first-ai-biosecurity-facility"
+      ],
+      "notes": "Verified technical biosecurity protocol."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BigGo Finance Tech",
+      "url": "https://finance.biggo.com/news/uk-100m-ai-biosecurity-lab-openai-anthropic-2026",
+      "role": "PRIMARY",
+      "published_at": "2026-10-24"
+    }
+  ],
+  "uncertainties": [],
+  "editorial_cautions": [
+    "Focus strictly on defensive screening, verified DNA printing guardrails, and international safety pacts."
+  ],
+  "visual_evidence_availability": {
+    "biosecurity_screening_matrix": true
+  }
+}
