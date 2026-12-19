@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_alert_card",
+      "visual_goal": "Immediate 0.5s visual hook showing DeepMind interpretability lead exit and 'AI Chernobyl' quote",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Lido AI Lab procedural SVG + verified Guardian Dec 18, 2026 citation"
+        }
+      ],
+      "animation": "smooth_reveal_and_pulse",
+      "text": "DEEPMIND SAFETY LEAD QUITS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 11.5,
+      "shot_type": "context_timeline_card",
+      "visual_goal": "Show exact role, 2023-2026 tenure, Dec 18 date, and transition to METR",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "The Guardian Technology report Dec 18, 2026"
+        }
+      ],
+      "animation": "timeline_progress",
+      "text": "NEEL NANDA • DEEPMIND TO METR"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 11.5,
+      "end": 22.0,
+      "shot_type": "mechanism_diagram",
+      "visual_goal": "Explain Chain-of-Thought monitoring vs silent reasoning and 50% evasion metric reported by Nanda",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Reported by Neel Nanda in The Guardian, Dec 18, 2026"
+        }
+      ],
+      "animation": "diagram_flow_comparison",
+      "text": "50% MONITOR EVASION REPORTED"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 28.5,
+      "shot_type": "policy_pacing_cards",
+      "visual_goal": "Present Nanda's proposed slowdown mechanisms: compute caps, deployment lags, independent evaluation",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "The Guardian Dec 18, 2026"
+        }
+      ],
+      "animation": "staggered_cards",
+      "text": "COMPUTE CAPS & DEPLOYMENT LAGS"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.0,
+      "shot_type": "cta_brand_card",
+      "visual_goal": "Clean @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.youtube.com/@lidoailab",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "LIDO AI LAB • DAILY BRIEFINGS"
+    }
+  ]
+}

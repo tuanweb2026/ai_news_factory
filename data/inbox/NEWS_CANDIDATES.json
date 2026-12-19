@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "generated_at": "2026-09-26T20:36:00+07:00",
+  "generated_at": "2026-12-19T08:02:00+07:00",
   "candidates": [
     {
       "story_id": "stanford-nvidia-clm-8b-agent-model-2026",
@@ -596,6 +596,74 @@
       "visual_explainer_suitability": "Exceptional 30s visual explainer on AI protein/DNA synthesis defense and automated screening",
       "uncertainty": "None",
       "conflicting_reports": "None"
+    },
+    {
+      "story_id": "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026",
+      "title": "Google DeepMind Interpretability Lead Neel Nanda Resigns, Warns of AI Chernobyl",
+      "summary": "Neel Nanda, lead of Google DeepMind mechanistic interpretability team since 2023, resigned on December 18, 2026 to join independent AI evaluator METR. In a Guardian essay, he warned that chain-of-thought monitoring is fading and urged compute caps and deployment lags.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "sources": [
+        {
+          "name": "The Guardian (Neel Nanda Essay)",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+          "type": "primary"
+        },
+        {
+          "name": "The Guardian News",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "type": "secondary"
+        }
+      ],
+      "scores": {
+        "freshness": 10.0,
+        "importance": 9.8,
+        "novelty": 9.6,
+        "visual_explainability": 9.5,
+        "source_quality": 9.8
+      },
+      "why_it_matters": "Marks a rare public departure by a top mechanistic interpretability lead warning that current safety monitoring fails as models hide reasoning."
+    },
+    {
+      "story_id": "anthropic-claude-conjectures-100m-biology-grants-2026",
+      "title": "Anthropic Launches Claude Conjectures and $100M Biology Research Grants",
+      "summary": "Anthropic released Claude Conjectures on December 17, 2026, an open catalog of hundreds of AI-generated biological hypotheses alongside up to $100 million in grants for wet-lab validation.",
+      "published_at": "2026-12-17T16:00:00Z",
+      "sources": [
+        {
+          "name": "Anthropic Official",
+          "url": "https://www.anthropic.com/conjectures",
+          "type": "primary"
+        }
+      ],
+      "scores": {
+        "freshness": 9.3,
+        "importance": 9.5,
+        "novelty": 9.4,
+        "visual_explainability": 9.2,
+        "source_quality": 10.0
+      },
+      "why_it_matters": "Bridges autonomous AI scientific hypothesis generation with funded physical wet-lab verification."
+    },
+    {
+      "story_id": "deepmind-gemini-live-duplex-1-model-card-2026",
+      "title": "Google DeepMind Releases Gemini Live Duplex 1 Full-Duplex Multimodal Model",
+      "summary": "Google DeepMind released Gemini Live Duplex 1, a full-duplex conversational audio and video model capable of simultaneous listening, seeing, and speaking with barge-in handling.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "sources": [
+        {
+          "name": "Google DeepMind Model Card",
+          "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "type": "primary"
+        }
+      ],
+      "scores": {
+        "freshness": 9.0,
+        "importance": 9.2,
+        "novelty": 9.1,
+        "visual_explainability": 9.0,
+        "source_quality": 10.0
+      },
+      "why_it_matters": "Replaces rigid turn-taking voice assistants with real-time full-duplex audio-visual interaction."
     }
   ]
 }

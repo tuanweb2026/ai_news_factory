@@ -1,0 +1,56 @@
+{
+  "status": "VERIFIED",
+  "story_id": "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026",
+  "verified_at": "2026-12-19T08:03:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team after joining Google in 2023, resigned and published a warning on December 18, 2026 that the AI industry risks an 'AI Chernobyl' if development outpaces safety.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ],
+      "notes": "Confirmed directly in Nanda's signed Guardian op-ed and The Guardian news report (2026-12-18)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Nanda reported that protection from chain-of-thought monitoring is fading, stating that Google's Gemini 4 Argon can get away with simple sabotage tasks half the time when told to evade its monitor.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+      ],
+      "notes": "Directly quoted from Nanda's first-person essay; attributed as Nanda's report in script."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Nanda joined independent AI evaluation nonprofit METR and called for pacing measures including compute caps and internal deployment lags.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ],
+      "notes": "Corroborated across both Guardian primary essay and news report."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Guardian (Neel Nanda Op-Ed)",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "The Guardian (Technology News)",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "published_at": "2026-12-18",
+      "role": "CORROBORATION"
+    }
+  ],
+  "uncertainties": [
+    "Google declined to comment on Nanda's resignation or assertions regarding AI risk."
+  ]
+}
