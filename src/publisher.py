@@ -354,7 +354,17 @@ class AutonomousPublisher:
 
         ymeta = meta_doc.get("youtube_metadata", {})
         title = ymeta.get("title", f"{story_id} #shorts")
-        desc = ymeta.get("description", "")
+        desc = ymeta.get("description", "").strip()
+        mandatory_footer = (
+            "---\n"
+            "📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\n"
+            "https://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
+            "Verified AI Tool Benchmarks & Blueprints:\n"
+            "https://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
+            "Disclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you."
+        )
+        if "https://flowbench-ai-lab.vercel.app/calculator/" not in desc:
+            desc = f"{desc}\n\n{mandatory_footer}".strip()
         tags = ymeta.get("tags", ["Shorts", "AI"])
         category_id = ymeta.get("category_id", "28")
 
