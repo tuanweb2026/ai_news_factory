@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-blocks-claude-pretraining-research-2026",
+  "duration_target_seconds": 33,
+  "hook": "Anthropic just announced its next Claude Opus model will block users from doing AI pretraining research.",
+  "spoken_script": "Anthropic just announced its next Claude Opus model will block users from doing AI pretraining research. Co-founder Sam McCandlish says starting with the next Opus, Claude will block requests on LLM pretraining data, tokenizers, architectures, optimizers, and scaling. Since Claude Fable 5.2, Anthropic also changed model training to cap AI research skills near Opus 5.5, warning of algorithmic compute multipliers. Blocked prompts visibly fall back to older models, while Anthropic says its own internal research models keep full unrestricted capabilities. Compare frontier AI model costs and specs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare frontier AI model costs and specs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "purpose": "HOOK",
+      "voice": "Anthropic just announced its next Claude Opus model will block users from doing AI pretraining research.",
+      "on_screen_text": "NEXT CLAUDE OPUS BLOCKS AI R&D",
+      "visual_intent": "Urgent breaking alert card announcing Anthropic pretraining blocks on next Claude Opus",
+      "source_cue": "Anthropic • Dec 18, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.5,
+      "purpose": "DETAILS",
+      "voice": "Co-founder Sam McCandlish says starting with the next Opus, Claude will block requests on LLM pretraining data, tokenizers, architectures, optimizers, and scaling.",
+      "on_screen_text": "BLOCKED: DATA, TOKENIZERS & SCALING",
+      "visual_intent": "Breakdown of the five blocked LLM pretraining domains stated by Sam McCandlish",
+      "source_cue": "Sam McCandlish • Anthropic"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.5,
+      "end": 21.5,
+      "purpose": "WHY",
+      "voice": "Since Claude Fable 5.2, Anthropic also changed model training to cap AI research skills near Opus 5.5, warning of algorithmic compute multipliers.",
+      "on_screen_text": "COMPUTE MULTIPLIERS & R&D CAP",
+      "visual_intent": "Explanation of Fable 5.2 training cap near Opus 5.5 and compute multiplier risk",
+      "source_cue": "anthropic.com/news"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 28.5,
+      "purpose": "TRADEOFF",
+      "voice": "Blocked prompts visibly fall back to older models, while Anthropic says its own internal research models keep full unrestricted capabilities.",
+      "on_screen_text": "PUBLIC CAPPED • INTERNAL UNRESTRICTED",
+      "visual_intent": "Contrast between visible public fallback and unrestricted internal Anthropic research models",
+      "source_cue": "Anthropic & The Decoder"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 34.0,
+      "purpose": "CTA",
+      "voice": "Compare frontier AI model costs and specs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "FlowBench calculator CTA card displaying flowbench-ai-lab.vercel.app/calculator",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

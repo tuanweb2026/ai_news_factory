@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-blocks-claude-pretraining-research-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "shot_type": "hook_card",
+      "visual_goal": "2-second hook highlighting Anthropic blocking LLM pretraining research on next Claude Opus",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 18, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "NEXT CLAUDE OPUS BLOCKS AI R&D"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.5,
+      "shot_type": "details_card",
+      "visual_goal": "List exact blocked LLM pretraining categories: data, tokenizers, architectures, optimizers, scaling",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Sam McCandlish, Anthropic (Dec 18, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "BLOCKED: DATA, TOKENIZERS & SCALING"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.5,
+      "end": 21.5,
+      "shot_type": "rationale_card",
+      "visual_goal": "Explain Claude Fable 5.2 training cap near Opus 5.5 and compute multiplier risks",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 18, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPUTE MULTIPLIERS & R&D CAP"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 28.5,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "Show visible fallback to older models vs unrestricted internal Anthropic research models",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic & The Decoder (Dec 19, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "PUBLIC CAPPED • INTERNAL UNRESTRICTED"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 34.0,
+      "shot_type": "cta_flowbench_card",
+      "visual_goal": "Display flowbench-ai-lab.vercel.app/calculator CTA card and @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab / FlowBench"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "story_id": "anthropic-blocks-claude-pretraining-research-2026",
+  "youtube_metadata": {
+    "title": "Anthropic Will Block Next Claude Opus From AI Pretraining Research #Shorts",
+    "description": "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced on December 18, 2026 that starting with its next Claude Opus model, Claude will block user requests involving LLM pretraining research.\n\nWhat is changing:\n• Blocked areas: LLM pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes\n• Training cap: Since Claude Fable 5.2, Anthropic modified public model training to keep AI R&D capabilities from advancing substantially beyond Claude Opus 5.5\n• Reason cited: Preventing AI-discovered 'compute multipliers' from accelerating uncontrolled AI proliferation\n• Fallback & exemption: Blocked requests visibly fall back to earlier Claude models, while Anthropic's internal research models remain unrestricted\n\nPrimary & Corroborating Sources:\n- Anthropic Official: https://www.anthropic.com/news/expanding-safeguards-ai-research\n- The Decoder: https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/\n- Unite.AI: https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/\n\n---\n📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\nhttps://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nVerified AI Tool Benchmarks & Blueprints:\nhttps://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nDisclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you.\n\n#Anthropic #ClaudeOpus #AISafety #AINews #FlowBench #Shorts #LidoAILab",
+    "tags": [
+      "Anthropic",
+      "ClaudeOpus",
+      "AISafety",
+      "ComputeMultipliers",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

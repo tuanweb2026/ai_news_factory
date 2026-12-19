@@ -1,0 +1,73 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-blocks-claude-pretraining-research-2026",
+  "verified_at": "2026-12-19T20:05:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Anthropic announced on December 18, 2026 that starting with its next Claude Opus model, it will block user requests involving LLM pretraining research, including pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+      ],
+      "notes": "Directly stated in Anthropic's official announcement by Co-Founder and Responsible Scaling Officer Sam McCandlish on December 18, 2026."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Since launching Claude Fable 5.2, Anthropic has also made targeted training changes to publicly released models to slow improvements in LLM research and development, aiming to keep public models from advancing substantially beyond Claude Opus 5.5 in this domain.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      "notes": "Verbatim from Sam McCandlish's December 18, 2026 policy post on anthropic.com."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Anthropic cites the risk of AI-discovered 'compute multipliers'—algorithmic advances that reduce compute needed for a given capability—accelerating uncontrolled AI development or spreading across borders.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+      ],
+      "notes": "Directly explained in the 'Why we’re limiting Claude’s AI research capabilities' section."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "The new pretraining blocks will be visible to users and automatically fall back to an earlier Claude model in Anthropic apps (with opt-in fallback for API developers), while Anthropic's internal research models remain exempt from these limits.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+      ],
+      "notes": "Confirmed in both Anthropic's official post and The Decoder's independent reporting on December 19, 2026."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Official — Expanding our safeguards on AI research (Sam McCandlish)",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "published_at": "2026-12-19",
+      "role": "INDEPENDENT_CORROBORATION"
+    },
+    {
+      "name": "Unite.AI — Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
+      "url": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+      "published_at": "2026-12-19",
+      "role": "INDEPENDENT_CORROBORATION"
+    }
+  ],
+  "uncertainties": [
+    "Anthropic notes the blocks are imperfect and may trigger false positives on some legitimate or adjacent LLM research work."
+  ]
+}
