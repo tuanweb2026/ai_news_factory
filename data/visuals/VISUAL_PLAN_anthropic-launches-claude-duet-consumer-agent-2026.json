@@ -11,7 +11,15 @@
       "voice": "Can an AI agent run your personal life without spying on your private data? Anthropic just launched Claude Duet!",
       "on_screen_text": "ANTHROPIC LAUNCHES CLAUDE DUET",
       "visual_intent": "Warm terracotta Claude insignia surrounded by encrypted personal device cloud",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "hook",
+      "visual_goal": "Warm terracotta Claude insignia surrounded by encrypted personal device cloud",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-2",
@@ -21,7 +29,15 @@
       "voice": "Duet takes on Meta Muse and OpenAI Dots, acting as an always-on autonomous companion for everyday workflows.",
       "on_screen_text": "CLAUDE DUET VS META MUSE & OPENAI DOTS",
       "visual_intent": "Three-way agent ecosystem comparison showing autonomous consumer capabilities",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "competition",
+      "visual_goal": "Three-way agent ecosystem comparison showing autonomous consumer capabilities",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-3",
@@ -31,7 +47,15 @@
       "voice": "Unlike ad-driven platforms, Duet runs within a zero-knowledge sandbox, verifying every action before execution.",
       "on_screen_text": "ZERO-KNOWLEDGE PRIVACY SANDBOX",
       "visual_intent": "Cryptographic barrier validating external API calls with green security checkmarks",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "privacy_sandbox",
+      "visual_goal": "Cryptographic barrier validating external API calls with green security checkmarks",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-4",
@@ -41,7 +65,15 @@
       "voice": "Personal AI is taking over your devices. Subscribe to Lido AI Lab for daily frontier AI updates!",
       "on_screen_text": "THE CONSUMER AI AGENT WAR \u2022 SUBSCRIBE @LIDOAILAB",
       "visual_intent": "Lido AI Lab branding terminal with glowing subscriber pulse button",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "cta",
+      "visual_goal": "Lido AI Lab branding terminal with glowing subscriber pulse button",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     }
   ]
 }

@@ -48,7 +48,14 @@ publishing:
   fail_closed: true
   max_retries: 3
   require_qa_pass: true
-  require_all_13_gates: true
+  require_all_14_gates: true
+  daily_target_shorts: 3
+  schedule_slots_ict:
+    - "08:00"
+    - "14:00"
+    - "20:00"
+  revenue_goal_usd_monthly: 1000
+  flowbench_url: "https://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default"
 
 security:
   secrets_in_repo: false

@@ -23,6 +23,20 @@ from typing import Any, Callable
 
 logger = logging.getLogger("ai_news_factory.publisher")
 
+EXPECTED_CHANNEL_ID = "UCcegmQUbGsoFqRlQa_ULy7g"
+MANDATORY_FLOWBENCH_FOOTER = (
+    "---\n"
+    "📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\n"
+    "https://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
+    "Verified AI Tool Benchmarks & Blueprints:\n"
+    "https://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
+    "Disclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you."
+)
+DEFAULT_TOP_COMMENT = (
+    "📊 Free 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab): "
+    "https://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=pinned_comment"
+)
+
 
 class PublishGateStatus(str, Enum):
     PASS = "PASS"
@@ -75,6 +89,18 @@ class DuplicateDetector:
                         records.append(json.load(f))
                 except Exception:
                     continue
+        # Also check unified v2 ledger when using default factory root
+        v2_ledger = Path("/Users/abc/.gemini/antigravity/scratch/lido_ai_lab_v2/published_v2.json")
+        if self.root == Path(__file__).resolve().parents[1] and v2_ledger.exists():
+            try:
+                for entry in json.loads(v2_ledger.read_text(encoding="utf-8")):
+                    records.append({
+                        "story_id": entry.get("slug"),
+                        "video_id": entry.get("video_id"),
+                        "title": entry.get("title", ""),
+                    })
+            except Exception:
+                pass
         return records
 
     def is_duplicate(
@@ -339,6 +365,48 @@ class AutonomousPublisher:
             logger.warning(f"Could not add video {video_id} to playlist {playlist_id}: {e}")
             return False
 
+    def verify_target_channel(self, access_token: str | None = None) -> str:
+        """Hard Channel Guard: blocks upload if OAuth token does not belong to @LidoAILab."""
+        if self.dry_run:
+            return "Lido AI Lab (dry-run)"
+        token = access_token or self.refresh_access_token()
+        ctx = ssl._create_unverified_context()
+        req = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true",
+            headers={"Authorization": f"Bearer {token}"},
+        )
+        with urllib.request.urlopen(req, context=ctx, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        ch = data["items"][0]
+        if ch["id"] != EXPECTED_CHANNEL_ID:
+            raise RuntimeError(f"CHANNEL GUARD BLOCKED: expected {EXPECTED_CHANNEL_ID}, got {ch['id']}")
+        return ch["snippet"]["title"]
+
+    def post_top_comment(self, video_id: str, comment_text: str = DEFAULT_TOP_COMMENT) -> bool:
+        """Posts a FlowBench funnel comment on the uploaded Short (best-effort)."""
+        if self.dry_run:
+            return True
+        try:
+            token = self.refresh_access_token()
+            ctx = ssl._create_unverified_context()
+            body = {
+                "snippet": {
+                    "videoId": video_id,
+                    "topLevelComment": {"snippet": {"textOriginal": comment_text}},
+                }
+            }
+            req = urllib.request.Request(
+                "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                data=json.dumps(body).encode("utf-8"),
+                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req, context=ctx, timeout=15):
+                return True
+        except Exception as e:
+            logger.warning(f"Could not post top comment on {video_id}: {e}")
+            return False
+
     def execute_upload_resumable(
         self,
         video_path: Path,
@@ -347,6 +415,7 @@ class AutonomousPublisher:
         production_version: str = "release_candidate",
         max_retries: int = 3,
         upload_handler: Callable[[str, Path, dict[str, Any]], dict[str, Any]] | None = None,
+        publish_at: str | None = None,
     ) -> dict[str, Any]:
         """Performs multi-chunk resumable upload with retry logic and idempotency."""
         with open(metadata_path, "r", encoding="utf-8") as f:
@@ -355,18 +424,17 @@ class AutonomousPublisher:
         ymeta = meta_doc.get("youtube_metadata", {})
         title = ymeta.get("title", f"{story_id} #shorts")
         desc = ymeta.get("description", "").strip()
-        mandatory_footer = (
-            "---\n"
-            "📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\n"
-            "https://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
-            "Verified AI Tool Benchmarks & Blueprints:\n"
-            "https://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\n"
-            "Disclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you."
-        )
         if "https://flowbench-ai-lab.vercel.app/calculator/" not in desc:
-            desc = f"{desc}\n\n{mandatory_footer}".strip()
+            desc = f"{desc}\n\n{MANDATORY_FLOWBENCH_FOOTER}".strip()
         tags = ymeta.get("tags", ["Shorts", "AI"])
         category_id = ymeta.get("category_id", "28")
+
+        status_obj: dict[str, Any] = {
+            "privacyStatus": "private" if publish_at else "public",
+            "selfDeclaredMadeForKids": False,
+        }
+        if publish_at:
+            status_obj["publishAt"] = publish_at
 
         payload = {
             "snippet": {
@@ -375,10 +443,7 @@ class AutonomousPublisher:
                 "tags": tags,
                 "categoryId": category_id,
             },
-            "status": {
-                "privacyStatus": "public",
-                "selfDeclaredMadeForKids": False,
-            },
+            "status": status_obj,
         }
 
         # 1. Custom or Dry-Run upload handler
@@ -395,8 +460,9 @@ class AutonomousPublisher:
                 "shorts_url": f"https://www.youtube.com/shorts/{mock_id}",
             }
 
-        # 2. Live YouTube Resumable Upload
+        # 2. Live YouTube Resumable Upload (with hard Channel Guard)
         token = self.refresh_access_token()
+        self.verify_target_channel(token)
         ctx = ssl._create_unverified_context()
         file_size = video_path.stat().st_size
 
@@ -515,8 +581,9 @@ class AutonomousPublisher:
         if not is_public and not self.dry_run:
             raise RuntimeError(f"Video {video_id} was uploaded but status is not public ({reported_privacy})")
 
-        # 3b. Add to 'AI NEWS' playlist (ID: PLUdbNW5LPUy0)
+        # 3b. Add to 'AI NEWS' playlist (ID: PLUdbNW5LPUy0) & post FlowBench funnel comment
         self.add_to_playlist(video_id, playlist_id="PLUdbNW5LPUy0")
+        comment_posted = self.post_top_comment(video_id)
 
         # 4. Persist published record
         record = {

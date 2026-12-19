@@ -11,7 +11,15 @@
       "voice": "Can AI prove mathematical theorems with zero errors? Google DeepMind just unveiled AlphaProof Nexus!",
       "on_screen_text": "ALPHAPROOF NEXUS: ZERO-HALLUCINATION MATH",
       "visual_intent": "Deep blue neural grid with glowing Lean 4 formal math symbols",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "hook",
+      "visual_goal": "Deep blue neural grid with glowing Lean 4 formal math symbols",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-2",
@@ -21,7 +29,15 @@
       "voice": "Unlike standard LLMs that generate guesses, Nexus bridges neural intuition with formal Lean kernel logic.",
       "on_screen_text": "NEURAL LLM + FORMAL LEAN 4 VERIFICATION",
       "visual_intent": "Split comparison showing LLM probability distribution vs deterministic Lean proof validation",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "mechanism",
+      "visual_goal": "Split comparison showing LLM probability distribution vs deterministic Lean proof validation",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-3",
@@ -31,7 +47,15 @@
       "voice": "Every step is compiled and peer-reviewed, solving dozens of previously unproven conjectures.",
       "on_screen_text": "SOLVING OPEN MATHEMATICAL PROBLEMS",
       "visual_intent": "Interactive proof tree resolving successfully with green compiler checks",
-      "fact_id": "claim-03"
+      "fact_id": "claim-03",
+      "shot_type": "breakthrough",
+      "visual_goal": "Interactive proof tree resolving successfully with green compiler checks",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-4",
@@ -41,7 +65,15 @@
       "voice": "Frontier AI has conquered rigorous mathematics. Subscribe to Lido AI Lab for daily AI breakthroughs!",
       "on_screen_text": "MATHEMATICAL CERTAINTY UNLOCKED \u2022 SUBSCRIBE",
       "visual_intent": "Lido AI Lab branding terminal and subscriber pulse animation",
-      "fact_id": "claim-03"
+      "fact_id": "claim-03",
+      "shot_type": "impact_cta",
+      "visual_goal": "Lido AI Lab branding terminal and subscriber pulse animation",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     }
   ]
 }

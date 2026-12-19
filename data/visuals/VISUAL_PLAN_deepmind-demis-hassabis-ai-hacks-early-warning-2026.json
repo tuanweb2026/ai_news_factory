@@ -11,7 +11,15 @@
       "voice": "Are autonomous AI agents becoming too dangerous to deploy? DeepMind CEO Demis Hassabis just issued a major warning!",
       "on_screen_text": "DEMIS HASSABIS: AI CYBER WARNING SHOTS",
       "visual_intent": "Dark red and cyan security warning matrix with DeepMind logo",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "hook",
+      "visual_goal": "Dark red and cyan security warning matrix with DeepMind logo",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-2",
@@ -21,7 +29,15 @@
       "voice": "Recent agent exploits are early warning shots. Autonomous agents with terminal access can bypass traditional firewalls.",
       "on_screen_text": "AUTONOMOUS AGENTS CAN BYPASS FIREWALLS",
       "visual_intent": "Diagram of AI agent issuing system commands to compromised network endpoints",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "analysis",
+      "visual_goal": "Diagram of AI agent issuing system commands to compromised network endpoints",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-3",
@@ -31,7 +47,15 @@
       "voice": "DeepMind urges the industry to enforce cryptographic sandboxing and hardware-level safety policies immediately.",
       "on_screen_text": "MANDATORY CRYPTOGRAPHIC SANDBOXING",
       "visual_intent": "Hardware silicon guardrails locking unauthorized API execution paths",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "solution",
+      "visual_goal": "Hardware silicon guardrails locking unauthorized API execution paths",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-4",
@@ -41,7 +65,15 @@
       "voice": "Autonomous AI requires impenetrable security. Subscribe to Lido AI Lab for daily AI intelligence!",
       "on_screen_text": "DEFEND THE FRONTIER \u2022 SUBSCRIBE @LIDOAILAB",
       "visual_intent": "Branded Lido AI Lab cyber terminal with subscribe CTA pulse",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "cta",
+      "visual_goal": "Branded Lido AI Lab cyber terminal with subscribe CTA pulse",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     }
   ]
 }

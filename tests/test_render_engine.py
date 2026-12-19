@@ -174,13 +174,13 @@ def test_audio_engine_timing_and_dry_run(sample_script):
 
 
 def test_audio_engine_vietnamese_voice(sample_script):
-    """Verifies AudioEngine extracts Vietnamese script text and configures Linh voice."""
+    """Verifies AudioEngine extracts Vietnamese script text and configures Neural voice."""
     engine = AudioEngine()
     shots_vi = engine.extract_shots(sample_script, lang="vi")
     assert len(shots_vi) == 2
     assert "Mô hình AI" in shots_vi[0]["voice_text"]
-    assert engine.get_voice_name("vi") == "Linh"
-    assert engine.get_voice_name("en") in ("en-US-AriaNeural", "Samantha")
+    assert engine.get_voice_name("vi") == "vi-VN-NamMinhNeural"
+    assert engine.get_voice_name("en") == "en-US-AndrewNeural"
 
 
 def test_subtitle_engine_formatting_and_word_counts(sample_script):

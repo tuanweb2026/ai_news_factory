@@ -11,7 +11,15 @@
       "voice": "Can a team of AI agents beat an open world game completely on their own? DeepMind just proved it!",
       "on_screen_text": "DEEPMIND AGENTS BEAT MINECRAFT",
       "visual_intent": "Four glowing cyan neural agent avatars looking over procedural voxel landscape",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "hook",
+      "visual_goal": "Four glowing cyan neural agent avatars looking over procedural voxel landscape",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-2",
@@ -21,7 +29,15 @@
       "voice": "In twenty-seven hours, the agents wrote two thousand seven hundred eighty-three custom Python scripts.",
       "on_screen_text": "2,783 AUTONOMOUS PYTHON PROGRAMS WRITTEN",
       "visual_intent": "Terminal waterfall of executable code generating automated inventory and navigation logic",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "mechanism",
+      "visual_goal": "Terminal waterfall of executable code generating automated inventory and navigation logic",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-3",
@@ -31,7 +47,15 @@
       "voice": "They shared an evolving tool library, dividing tasks between resource mining, crafting, and boss combat.",
       "on_screen_text": "SHARED RECURSIVE TOOL LIBRARY",
       "visual_intent": "Multi-agent network graph dispatching subroutines across shared database",
-      "fact_id": "claim-02"
+      "fact_id": "claim-02",
+      "shot_type": "collaboration",
+      "visual_goal": "Multi-agent network graph dispatching subroutines across shared database",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     },
     {
       "shot_id": "shot-4",
@@ -41,7 +65,15 @@
       "voice": "Autonomous code synthesis is rewriting AI capability. Subscribe to Lido AI Lab for daily frontier AI breakthroughs!",
       "on_screen_text": "AUTONOMOUS AGENT SWARMS \u2022 SUBSCRIBE @LIDOAILAB",
       "visual_intent": "Lido AI Lab branding terminal with victory state badge and subscribe CTA pulse",
-      "fact_id": "claim-01"
+      "fact_id": "claim-01",
+      "shot_type": "cta",
+      "visual_goal": "Lido AI Lab branding terminal with victory state badge and subscribe CTA pulse",
+      "asset_plan": [
+        {
+          "asset_type": "procedural_card",
+          "rights_status": "first_party_procedural"
+        }
+      ]
     }
   ]
 }

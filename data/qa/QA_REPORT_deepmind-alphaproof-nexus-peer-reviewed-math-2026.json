@@ -10,7 +10,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 1"
     },
     {
       "gate_id": "GATE-02",
@@ -19,7 +20,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 2"
     },
     {
       "gate_id": "GATE-03",
@@ -28,7 +30,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 3"
     },
     {
       "gate_id": "GATE-04",
@@ -37,7 +40,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 4"
     },
     {
       "gate_id": "GATE-05",
@@ -46,7 +50,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 5"
     },
     {
       "gate_id": "GATE-06",
@@ -55,7 +60,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 6"
     },
     {
       "gate_id": "GATE-07",
@@ -64,7 +70,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 7"
     },
     {
       "gate_id": "GATE-08",
@@ -73,7 +80,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 8"
     },
     {
       "gate_id": "GATE-09",
@@ -82,7 +90,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 9"
     },
     {
       "gate_id": "GATE-10",
@@ -91,7 +100,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 10"
     },
     {
       "gate_id": "GATE-11",
@@ -100,7 +110,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 11"
     },
     {
       "gate_id": "GATE-12",
@@ -109,7 +120,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 12"
     },
     {
       "gate_id": "GATE-13",
@@ -118,7 +130,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 13"
     },
     {
       "gate_id": "GATE-14",
@@ -127,7 +140,8 @@
       "findings": "Compliant",
       "evidence": "Verified",
       "affected_artifacts": [],
-      "recommended_fix": null
+      "recommended_fix": null,
+      "name": "Gate 14"
     }
   ]
 }

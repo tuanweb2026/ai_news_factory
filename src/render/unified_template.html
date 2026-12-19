@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<title>Lido AI Lab — Unified Proof & News Engine</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #070A0F;
+    color: #F3F7FA;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    background:
+      radial-gradient(circle at 82% 16%, rgba(77, 235, 255, 0.14), transparent 45%),
+      radial-gradient(circle at 18% 74%, rgba(155, 124, 255, 0.12), transparent 48%),
+      linear-gradient(180deg, #070A0F 0%, #0A1019 55%, #070A0F 100%);
+  }
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(77, 235, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(77, 235, 255, 0.045) 1px, transparent 1px);
+    background-size: 72px 72px;
+    pointer-events: none;
+  }
+  .top-hud {
+    position: absolute;
+    top: 108px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    z-index: 10;
+  }
+  .brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: rgba(13, 18, 26, 0.92);
+    border: 1.5px solid rgba(77, 235, 255, 0.45);
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #4DEBFF;
+    white-space: nowrap;
+  }
+  .pulse-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #54E39A;
+    box-shadow: 0 0 14px #54E39A;
+  }
+  .source-pill {
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: rgba(13, 18, 26, 0.92);
+    border: 1.5px solid rgba(139, 152, 167, 0.35);
+    font-size: 20px;
+    font-weight: 600;
+    color: #C9D4E0;
+    white-space: nowrap;
+    max-width: 520px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .progress-track {
+    position: absolute;
+    top: 184px;
+    left: 64px;
+    right: 64px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    z-index: 10;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #4DEBFF 0%, #9B7CFF 60%, #54E39A 100%);
+  }
+  .stage {
+    position: absolute;
+    top: 230px;
+    left: 64px;
+    right: 64px;
+    height: 1120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .kicker {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 26px;
+    background: rgba(77, 235, 255, 0.14);
+    color: #4DEBFF;
+    border: 1.5px solid rgba(77, 235, 255, 0.45);
+  }
+  .kicker.hook { background: rgba(255, 92, 112, 0.16); color: #FF5C70; border-color: rgba(255, 92, 112, 0.55); }
+  .kicker.cta { background: rgba(84, 227, 154, 0.14); color: #54E39A; border-color: rgba(84, 227, 154, 0.55); }
+
+  .hero-title {
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -1.4px;
+    margin-bottom: 30px;
+    color: #FFFFFF;
+  }
+  .main-card {
+    background: rgba(13, 18, 26, 0.94);
+    border: 2px solid rgba(77, 235, 255, 0.35);
+    border-radius: 28px;
+    padding: 40px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  }
+  .main-card.hook { border-color: rgba(255, 92, 112, 0.55); }
+  .main-card.cta { border-color: rgba(84, 227, 154, 0.6); text-align: center; }
+
+  .card-body {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.38;
+    color: #DCE6F2;
+  }
+  .meta-row {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    color: #8B98A7;
+  }
+  .flowbench-badge {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 18px 34px;
+    border-radius: 18px;
+    background: rgba(84, 227, 154, 0.14);
+    border: 2px solid #54E39A;
+    color: #54E39A;
+    font-size: 30px;
+    font-weight: 800;
+  }
+  .cta-handle {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 16px 36px;
+    border-radius: 999px;
+    background: #4DEBFF;
+    color: #070A0F;
+    font-size: 32px;
+    font-weight: 900;
+  }
+  .captions-wrap {
+    position: absolute;
+    left: 64px;
+    right: 64px;
+    bottom: 340px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+  }
+  .caption-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 16px;
+    padding: 20px 32px;
+    border-radius: 24px;
+    background: rgba(7, 10, 15, 0.88);
+    border: 2px solid rgba(77, 235, 255, 0.32);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+    max-width: 940px;
+  }
+  .cap-word { font-size: 46px; font-weight: 900; line-height: 1.15; color: #E8F0F8; }
+  .cap-word.active { color: #4DEBFF; transform: scale(1.06); }
+  .cap-word.spoken { color: #FFFFFF; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="grid-bg"></div>
+  <div class="top-hud">
+    <div class="brand-pill"><span class="pulse-dot"></span>LIDO AI LAB • FLOWBENCH</div>
+    <div class="source-pill" id="source-chip">SOURCE • Verified Primary</div>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <div class="stage" id="stage"></div>
+
+  <div class="captions-wrap">
+    <div class="caption-pill" id="caption-pill" style="display:none;"></div>
+  </div>
+</div>
+
+<script>
+const MANIFEST = window.__MANIFEST__;
+
+function escapeHtml(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+let lastShotId = null;
+
+window.renderAt = function(t) {
+  const total = MANIFEST.total_duration || 32.0;
+  const pct = Math.max(0, Math.min(100, (t / total) * 100));
+  document.getElementById("progress-fill").style.width = pct.toFixed(2) + "%";
+
+  const shots = MANIFEST.shot_timings || [];
+  let activeShot = shots[shots.length - 1];
+  let activeIdx = shots.length - 1;
+  for (let i = 0; i < shots.length; i++) {
+    if (t >= shots[i].start && t < shots[i].end) {
+      activeShot = shots[i];
+      activeIdx = i;
+      break;
+    }
+  }
+
+  if (activeShot && activeShot.shot_id !== lastShotId) {
+    lastShotId = activeShot.shot_id;
+    const purpose = (activeShot.purpose || "BRIEF").toUpperCase();
+    const isHook = purpose === "HOOK";
+    const isCta = purpose === "CTA";
+    const cls = isHook ? "hook" : (isCta ? "cta" : "");
+
+    if (activeShot.source_cue) {
+      document.getElementById("source-chip").textContent = "SOURCE • " + activeShot.source_cue;
+    }
+
+    const stage = document.getElementById("stage");
+    if (isCta) {
+      stage.innerHTML = `
+        <div class="main-card cta">
+          <div class="kicker cta">FREE 2026 AI COST CALCULATOR</div>
+          <div class="hero-title" style="font-size:66px;margin-bottom:20px;">${escapeHtml(activeShot.on_screen_text || "STAY AHEAD OF FRONTIER AI")}</div>
+          <div class="card-body" style="font-size:30px;">Compare real AI workflow &amp; tool costs with verified benchmarks.</div>
+          <div class="flowbench-badge">flowbench-ai-lab.vercel.app/calculator</div><br/>
+          <div class="cta-handle">SUBSCRIBE • @LIDOAILAB</div>
+        </div>
+      `;
+    } else {
+      stage.innerHTML = `
+        <div>
+          <div class="kicker ${cls}">${escapeHtml(purpose)} • STEP ${activeIdx + 1}/${shots.length}</div>
+          <div class="hero-title">${escapeHtml(activeShot.on_screen_text || "")}</div>
+          <div class="main-card ${cls}">
+            <div class="card-body">${escapeHtml(activeShot.voice_text || "")}</div>
+            <div class="meta-row">
+              <span>Verified • Primary Source</span>
+              <span>@LidoAILab • flowbench-ai-lab.vercel.app</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  const pill = document.getElementById("caption-pill");
+  const chunks = MANIFEST.caption_chunks || [];
+  let activeChunk = null;
+  for (const ch of chunks) {
+    if (t >= ch.start - 0.04 && t <= ch.end + 0.16) {
+      activeChunk = ch;
+      break;
+    }
+  }
+  if (!activeChunk) {
+    pill.style.display = "none";
+    pill.innerHTML = "";
+    return;
+  }
+  pill.style.display = "inline-flex";
+  pill.innerHTML = activeChunk.words.map(w => {
+    let cls = "cap-word";
+    if (t >= w.start && t <= w.end + 0.04) cls += " active";
+    else if (t > w.end) cls += " spoken";
+    return `<span class="${cls}">${escapeHtml(w.text)}</span>`;
+  }).join("");
+};
+</script>
+</body>
+</html>

@@ -24,10 +24,12 @@ def print_header(title):
     print("=" * 80)
 
 def main():
-    parser = argparse.ArgumentParser(description="AI News Factory - Autonomous CLI Pipeline Runner")
+    parser = argparse.ArgumentParser(description="AI News Factory - Unified Autonomous Pipeline Runner")
     parser.add_argument("--story", type=str, help="Specific story_id to produce")
-    parser.add_argument("--publish", action="store_true", default=True, help="Publish to YouTube channel @lidoailab if all QA gates pass")
+    parser.add_argument("--render", action="store_true", help="Synthesize audio, render 1080x1920 video, and run 14 QA gates")
+    parser.add_argument("--publish", action="store_true", default=True, help="Publish to YouTube channel @lidoailab if all 14 QA gates pass")
     parser.add_argument("--dry-run", action="store_true", help="Perform dry-run without writing YouTube API calls")
+    parser.add_argument("--template", type=str, default=None, help="Optional custom HTML template path")
     args = parser.parse_args()
 
     print_header("AI NEWS FACTORY — AUTONOMOUS RUNNER")
@@ -86,17 +88,17 @@ def main():
     print(f"  • QA Report:     {'✅ FOUND' if qa_file.exists() else '⚠️ MISSING'}")
     print(f"  • Metadata:      {'✅ FOUND' if meta_file.exists() else '⚠️ MISSING'}")
 
-    if not script_file.exists() or not qa_file.exists() or not meta_file.exists():
-        print("\n\033[1;31mMissing production specifications for story!\033[0m")
+    if not script_file.exists() or not meta_file.exists():
+        print("\n\033[1;31mMissing script or metadata specifications for story!\033[0m")
         print(f"Please generate the verified facts, script, and metadata for '{story_id}' before rendering.")
         sys.exit(1)
 
-    # 2. Run Render & Publish via Python engine
+    # 2. Run Unified Render + 14-Gate QA Engine if requested or video/QA missing
     from src.publisher import AutonomousPublisher
-    
+    from src.render.unified_engine import synthesize_episode_audio, render_episode_video, run_14_qa_gates
+
     video_path = ROOT / "data" / "rendered" / story_id / "video" / f"{story_id.split('-')[0].upper()}_SHORT.mp4"
     if not video_path.exists():
-        # Check standard final.mp4 or other short paths
         alt_paths = [
             ROOT / "data" / "rendered" / story_id / "video" / "final.mp4",
             ROOT / "data" / "rendered" / story_id / "video" / "AUTOPILOT_SHORT.mp4",
@@ -108,10 +110,16 @@ def main():
                 video_path = p
                 break
 
-    if not video_path.exists():
-        print(f"\n\033[1;33mVideo file not found at {video_path}.\033[0m")
-        print("Please render video using scripts/ or compositing pipeline before publishing.")
-        sys.exit(1)
+    if args.render or not video_path.exists() or not qa_file.exists():
+        print_header("UNIFIED RENDER ENGINE (Edge-TTS AndrewNeural + Playwright Chrome)")
+        synthesize_episode_audio(story_id, ROOT)
+        tmpl = Path(args.template) if args.template else None
+        video_path = render_episode_video(story_id, ROOT, template_path=tmpl, video_name="final.mp4")
+        qa_rep = run_14_qa_gates(story_id, ROOT, video_path)
+        print(f"14-Gate QA Status: {qa_rep['status']} ({sum(1 for c in qa_rep['checks'] if c['status']=='PASS')}/14)")
+        if qa_rep["status"] != "PASS":
+            print("BLOCKED (Fail-Closed):", qa_rep["blockers"])
+            sys.exit(2)
 
     print(f"\n\033[1;32mVideo ready:\033[0m {video_path}")
     print(f"File size: {video_path.stat().st_size:,} bytes")
