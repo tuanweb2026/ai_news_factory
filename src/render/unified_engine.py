@@ -361,14 +361,28 @@ def run_14_qa_gates(story_id: str, root_dir: Path, video_path: Path) -> dict[str
     add("GATE-01", "ENGLISH_ONLY_POLICY", not vi_found, "Clean English" if not vi_found else f"VI chars: {vi_found}")
 
     schema_errs: list[str] = []
+    pairs = [
+        (root_dir / "data" / "verified" / f"VERIFIED_NEWS_{story_id}.json", root_dir / "schemas" / "verified_news.schema.json"),
+        (root_dir / "data" / "scripts" / f"SCRIPT_{story_id}.json", root_dir / "schemas" / "script.schema.json"),
+        (root_dir / "data" / "visuals" / f"VISUAL_PLAN_{story_id}.json", root_dir / "schemas" / "visual_plan.schema.json"),
+    ]
     try:
         import jsonschema
-        for inst, sp in [
-            (verified, root_dir / "schemas" / "verified_news.schema.json"),
-            (script, root_dir / "schemas" / "script.schema.json"),
-            (visual, root_dir / "schemas" / "visual_plan.schema.json"),
-        ]:
-            jsonschema.validate(instance=inst, schema=json.loads(sp.read_text(encoding="utf-8")))
+        for dp, sp in pairs:
+            jsonschema.validate(instance=json.loads(dp.read_text(encoding="utf-8")), schema=json.loads(sp.read_text(encoding="utf-8")))
+    except ImportError:
+        venv_py = root_dir / ".venv" / "bin" / "python3"
+        if venv_py.exists():
+            code = (
+                "import json, jsonschema, sys; "
+                "pairs = json.loads(sys.argv[1]); "
+                "[jsonschema.validate(json.loads(open(d).read()), json.loads(open(s).read())) for d, s in pairs]"
+            )
+            res = subprocess.run([str(venv_py), "-c", code, json.dumps([[str(d), str(s)] for d, s in pairs])], capture_output=True, text=True)
+            if res.returncode != 0:
+                schema_errs.append(res.stderr.strip()[:200] or "Schema validation failed in .venv")
+        else:
+            schema_errs.append("jsonschema not installed")
     except Exception as exc:
         schema_errs.append(str(exc))
     add("GATE-02", "SCHEMA_VALIDATION", not schema_errs, "Schemas valid" if not schema_errs else "; ".join(schema_errs))

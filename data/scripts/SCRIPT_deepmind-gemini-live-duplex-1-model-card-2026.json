@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-gemini-live-duplex-1-model-card-2026",
+  "duration_target_seconds": 33,
+  "hook": "Google DeepMind just ended turn-taking voice assistants with Gemini Live Duplex 1.",
+  "spoken_script": "Google DeepMind just ended turn-taking voice assistants with Gemini Live Duplex 1. Published in Google DeepMind's December 2026 model card, Duplex 1 introduces real-time full-duplex audio and video conversation. Instead of waiting for you to stop talking, it processes continuous incoming audio and video streams at the exact same time it speaks. Built on Gemini 3 Pro with Gemini 4 Hydrogen extensions, it supports a 64K streaming context window and 64K token output. Compare AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Google DeepMind just ended turn-taking voice assistants with Gemini Live Duplex 1.",
+      "on_screen_text": "GOOGLE ENDS TURN-TAKING AI",
+      "visual_intent": "Bold alert card highlighting real-time full-duplex Gemini Live Duplex 1 release",
+      "source_cue": "Google DeepMind • Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.0,
+      "purpose": "CONTEXT",
+      "voice": "Published in Google DeepMind's December 2026 model card, Duplex 1 introduces real-time full-duplex audio and video conversation.",
+      "on_screen_text": "GEMINI LIVE DUPLEX 1",
+      "visual_intent": "Official model card context showing native audio + video streaming",
+      "source_cue": "deepmind.google/models"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.0,
+      "end": 21.5,
+      "purpose": "MECHANISM",
+      "voice": "Instead of waiting for you to stop talking, it processes continuous incoming audio and video streams at the exact same time it speaks.",
+      "on_screen_text": "LISTENS, SEES & SPEAKS AT ONCE",
+      "visual_intent": "Full-duplex simultaneous input/output stream explanation",
+      "source_cue": "DeepMind Model Card"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 28.5,
+      "purpose": "SPECS",
+      "voice": "Built on Gemini 3 Pro with Gemini 4 Hydrogen extensions, it supports a 64K streaming context window and 64K token output.",
+      "on_screen_text": "64K STREAMING CONTEXT & OUTPUT",
+      "visual_intent": "Verified model specs: Gemini 3 Pro + Gemini 4 Hydrogen, 64K in / 64K out",
+      "source_cue": "Google DeepMind • Dec 2026"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.5,
+      "purpose": "CTA",
+      "voice": "Compare AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "FlowBench calculator CTA card + @LidoAILab subscribe badge",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

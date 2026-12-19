@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "deepmind-gemini-live-duplex-1-model-card-2026",
+  "verified_at": "2026-12-19T13:35:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google DeepMind published the Gemini Live Duplex 1 model card in December 2026, introducing real-time full-duplex audio and video conversational capabilities.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+      ],
+      "notes": "Directly stated on Google DeepMind's official Gemini Live Duplex 1 Model Card."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Rather than processing input in turns, Gemini Live Duplex 1 simultaneously processes continuous streams of incoming audio and video while speaking.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+      ],
+      "notes": "Verbatim technical description from the official model card."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Gemini Live Duplex 1 is primarily based on Gemini 3 Pro with extended capabilities from Gemini 4 Hydrogen, supporting up to a 64K streaming token context window and 64K token output.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+      ],
+      "notes": "Directly verified in the official model card architecture and I/O specifications."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google DeepMind Model Card (Gemini Live Duplex 1)",
+      "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+      "published_at": "2026-12-17",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

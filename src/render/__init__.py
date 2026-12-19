@@ -1,27 +1,27 @@
 """AI NEWS FACTORY — Modular Production Render Engine.
 
 Provides automated synthesis, subtitle authoring, asset registration,
-and FFmpeg timeline compositing for vertical 9:16 technical AI news shorts.
+Playwright+FFmpeg unified rendering, and render validation.
 """
 
-from .audio import AudioEngine
-from .subtitles import SubtitleEngine
-from .assets import AssetEngine
-from .compositor import VideoCompositor
-from .validate_render import RenderValidator
+from __future__ import annotations
+
+_LAZY_MAP = {
+    "AudioEngine": ".audio",
+    "SubtitleEngine": ".subtitles",
+    "AssetEngine": ".assets",
+    "VideoCompositor": ".compositor",
+    "RenderValidator": ".validate_render",
+    "RenderPipeline": ".render_pipeline",
+}
+
 
 def __getattr__(name: str):
-    if name == "RenderPipeline":
-        from .render_pipeline import RenderPipeline
-        return RenderPipeline
+    if name in _LAZY_MAP:
+        import importlib
+        mod = importlib.import_module(_LAZY_MAP[name], __name__)
+        return getattr(mod, name)
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
-__all__ = [
-    "AudioEngine",
-    "SubtitleEngine",
-    "AssetEngine",
-    "VideoCompositor",
-    "RenderValidator",
-    "RenderPipeline",
-]
 
+__all__ = list(_LAZY_MAP.keys())

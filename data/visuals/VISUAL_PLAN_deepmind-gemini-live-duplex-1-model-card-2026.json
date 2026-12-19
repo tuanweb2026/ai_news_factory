@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-gemini-live-duplex-1-model-card-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "0.5s hook announcing Gemini Live Duplex 1 ending turn-taking voice AI",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google DeepMind Model Card (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "GOOGLE ENDS TURN-TAKING AI"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.0,
+      "shot_type": "context_card",
+      "visual_goal": "Present Gemini Live Duplex 1 real-time full-duplex audio and video capability",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google DeepMind Model Card (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "GEMINI LIVE DUPLEX 1"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.0,
+      "end": 21.5,
+      "shot_type": "mechanism_card",
+      "visual_goal": "Explain simultaneous audio/video ingestion while speaking",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google DeepMind Model Card (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "LISTENS, SEES & SPEAKS AT ONCE"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 28.5,
+      "shot_type": "specs_card",
+      "visual_goal": "Show Gemini 3 Pro + Gemini 4 Hydrogen base and 64K streaming context/output",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google DeepMind Model Card (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "64K STREAMING CONTEXT & OUTPUT"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.5,
+      "shot_type": "cta_flowbench_card",
+      "visual_goal": "Display flowbench-ai-lab.vercel.app/calculator and @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab / FlowBench"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

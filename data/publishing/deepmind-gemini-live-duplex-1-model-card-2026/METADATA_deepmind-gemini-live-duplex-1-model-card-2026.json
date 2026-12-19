@@ -1,0 +1,18 @@
+{
+  "story_id": "deepmind-gemini-live-duplex-1-model-card-2026",
+  "youtube_metadata": {
+    "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
+    "description": "Google DeepMind's Gemini Live Duplex 1 model card (December 2026) introduces real-time full-duplex audio and video conversation — processing continuous incoming audio and video streams at the exact same time it speaks.\n\nBuilt primarily on Gemini 3 Pro with extended capabilities from Gemini 4 Hydrogen, it supports up to a 64K streaming context window and 64K token output.\n\nPrimary Source:\n- Google DeepMind Model Card: https://deepmind.google/models/model-cards/gemini-live-duplex-1/\n\n---\n📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\nhttps://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nVerified AI Tool Benchmarks & Blueprints:\nhttps://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nDisclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you.\n\n#GoogleDeepMind #GeminiLive #FullDuplexAI #AINews #FlowBench #Shorts #LidoAILab",
+    "tags": [
+      "GoogleDeepMind",
+      "GeminiLive",
+      "GeminiLiveDuplex1",
+      "FullDuplexAI",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
