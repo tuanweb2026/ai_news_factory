@@ -1,0 +1,77 @@
+{
+  "status": "VERIFIED",
+  "story_id": "google-deepmind-gemini-helium-cost-benchmark-2026",
+  "verified_at": "2026-12-19T14:05:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google DeepMind launched Gemini Helium (model ID gemini-helium) on December 18, 2026, introducing five configurable thinking levels (minimal, low, medium, high, and xhigh) and a unified 1-million-token context window.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://aistudio.google.com/docs/whats-new-gemini-helium"
+      ],
+      "notes": "Directly verified in Google Official Blog and Google AI Studio Gemini Helium documentation published December 18, 2026."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "On the Artificial Analysis Intelligence Index v5.1, Gemini Helium (xhigh) scores 55—matching Claude Opus 5.5 (max, 55)—at roughly 32% of Opus 5.5's cost per task ($3.80 vs $11.99).",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://artificialanalysis.ai/articles/gemini-helium"
+      ],
+      "notes": "Directly reported in Artificial Analysis independent benchmark article published December 18, 2026."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Gemini Helium API paid-tier pricing is $1.50 per 1 million input tokens and $7.50 per 1 million output tokens (including thinking tokens), alongside a free tier in Google AI Studio and the Gemini API.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://aistudio.google.com/docs/whats-new-gemini-helium"
+      ],
+      "notes": "Directly verified in Google AI Studio official pricing table for gemini-helium."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "On Terminal-Bench 4.1, Gemini Helium (xhigh) scores 62% compared to 55% for Gemini 4 Hydrogen, though Artificial Analysis notes its AA-Omniscience hallucination rate rises to 18% at xhigh versus 8% on Hydrogen.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://artificialanalysis.ai/articles/gemini-helium"
+      ],
+      "notes": "Includes balanced benchmark tradeoff from Artificial Analysis evaluation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Official Blog — Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Google DeepMind Model Card — Gemini Helium",
+      "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Google AI Studio — What's New in Gemini Helium",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Artificial Analysis — Gemini Helium Benchmark & Cost per Task",
+      "url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "published_at": "2026-12-18",
+      "role": "INDEPENDENT_CORROBORATION"
+    }
+  ],
+  "uncertainties": [
+    "Artificial Analysis notes higher AA-Omniscience hallucination rate at lower thinking levels (18% at xhigh, 30% at low, 59% at minimal)."
+  ]
+}
