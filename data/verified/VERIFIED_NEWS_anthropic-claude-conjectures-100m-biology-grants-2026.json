@@ -1,0 +1,48 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-claude-conjectures-100m-biology-grants-2026",
+  "verified_at": "2026-12-19T08:31:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Anthropic launched Claude Conjectures, an open catalog of AI-generated biological hypotheses, alongside up to $100 million in grants for researchers to test them experimentally.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "notes": "Directly stated on Anthropic's official Claude Conjectures announcement page (Dec 17, 2026)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Over two months, thousands of Claude agents analyzed public genomics and protein structure data, producing tens of thousands of candidate discoveries curated by Anthropic's molecular biology team.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "notes": "Directly stated in Anthropic's official technical write-up."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Claude's 'genome gazing' method feeds up to 64,000 letters of raw DNA without specialist software, with other agents critiquing and reproducing leads; early Anthropic lab tests have preliminary evidence supporting four conjectures.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "notes": "Directly stated in Anthropic's official announcement; examples include an overlooked human brain gene and 8-letter genetic codes."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Official (Introducing Claude Conjectures)",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": [
+    "Most conjectures in the open catalog remain unconfirmed by physical experiment until grant-funded wet-lab validation completes."
+  ]
+}

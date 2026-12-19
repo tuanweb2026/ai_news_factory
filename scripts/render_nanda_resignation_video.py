@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import shutil
 import subprocess
@@ -11,13 +12,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-STORY_ID = "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026"
-MANIFEST_PATH = ROOT / "data" / "rendered" / STORY_ID / "audio" / "voice" / "audio_manifest.json"
-TEMPLATE_PATH = ROOT / "scripts" / "nanda_template.html"
-VIDEO_DIR = ROOT / "data" / "rendered" / STORY_ID / "video"
-FINAL_MP4 = VIDEO_DIR / "NEEL_SHORT.mp4"
-FINAL_ALIAS = VIDEO_DIR / "final.mp4"
-QA_FRAMES_DIR = ROOT / "data" / "rendered" / STORY_ID / "qa_frames"
+DEFAULT_STORY_ID = "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026"
 
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 WIDTH = 1080
@@ -26,18 +21,32 @@ FPS = 30
 
 
 def main() -> None:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--story-id", default=DEFAULT_STORY_ID)
+    ap.add_argument("--template", default=str(ROOT / "scripts" / "nanda_template.html"))
+    ap.add_argument("--video-name", default="NEEL_SHORT.mp4")
+    args = ap.parse_args()
+
+    story_id = args.story_id
+    manifest_path = ROOT / "data" / "rendered" / story_id / "audio" / "voice" / "audio_manifest.json"
+    template_path = Path(args.template)
+    video_dir = ROOT / "data" / "rendered" / story_id / "video"
+    final_mp4 = video_dir / args.video_name
+    final_alias = video_dir / "final.mp4"
+    qa_frames_dir = ROOT / "data" / "rendered" / story_id / "qa_frames"
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     total_dur = float(manifest["total_duration"])
     total_frames = int(round(total_dur * FPS))
     master_wav = Path(manifest["master_wav"])
 
-    VIDEO_DIR.mkdir(parents=True, exist_ok=True)
-    QA_FRAMES_DIR.mkdir(parents=True, exist_ok=True)
+    video_dir.mkdir(parents=True, exist_ok=True)
+    qa_frames_dir.mkdir(parents=True, exist_ok=True)
 
-    html = TEMPLATE_PATH.read_text(encoding="utf-8")
+    html = template_path.read_text(encoding="utf-8")
     inject = f"<script>window.__MANIFEST__ = {json.dumps(manifest, ensure_ascii=False)};</script>"
     compiled_html = html.replace("<script>\nconst MANIFEST", inject + "\n<script>\nconst MANIFEST")
-    compiled_path = VIDEO_DIR / "compiled_short.html"
+    compiled_path = video_dir / "compiled_short.html"
     compiled_path.write_text(compiled_html, encoding="utf-8")
 
     qa_targets: dict[int, str] = {}
@@ -70,7 +79,7 @@ def main() -> None:
         "-ac", "2",
         "-movflags", "+faststart",
         "-shortest",
-        str(FINAL_MP4),
+        str(final_mp4),
     ]
 
     print(f"[Render] Launching Chrome -> {total_frames} frames ({total_dur:.2f}s @ {FPS}fps)...")
@@ -93,7 +102,7 @@ def main() -> None:
             jpg = page.screenshot(type="jpeg", quality=92, animations="disabled")
             proc.stdin.write(jpg)
             if idx in qa_targets:
-                (QA_FRAMES_DIR / qa_targets[idx]).write_bytes(jpg)
+                (qa_frames_dir / qa_targets[idx]).write_bytes(jpg)
             if idx % 150 == 0 or idx == total_frames - 1:
                 print(f"[Render] Frame {idx+1}/{total_frames} ({(idx+1)/total_frames*100:.0f}%)")
 
@@ -104,8 +113,8 @@ def main() -> None:
     if rc != 0:
         raise RuntimeError(f"FFmpeg exited with code {rc}")
 
-    shutil.copy2(FINAL_MP4, FINAL_ALIAS)
-    print(f"[Render] Rendered: {FINAL_MP4} ({FINAL_MP4.stat().st_size:,} bytes)")
+    shutil.copy2(final_mp4, final_alias)
+    print(f"[Render] Rendered: {final_mp4} ({final_mp4.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":

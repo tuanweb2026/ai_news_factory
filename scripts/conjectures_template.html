@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<title>Lido AI Lab — Anthropic Claude Conjectures</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #070A0F;
+    color: #F3F7FA;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    background:
+      radial-gradient(circle at 80% 18%, rgba(84, 227, 154, 0.14), transparent 46%),
+      radial-gradient(circle at 20% 72%, rgba(77, 235, 255, 0.12), transparent 48%),
+      linear-gradient(180deg, #070A0F 0%, #0A111A 55%, #070A0F 100%);
+  }
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(84, 227, 154, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(84, 227, 154, 0.04) 1px, transparent 1px);
+    background-size: 72px 72px;
+    pointer-events: none;
+  }
+  .top-hud {
+    position: absolute;
+    top: 108px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    z-index: 10;
+  }
+  .brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: rgba(13, 18, 26, 0.9);
+    border: 1.5px solid rgba(77, 235, 255, 0.45);
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #4DEBFF;
+    white-space: nowrap;
+  }
+  .pulse-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #54E39A;
+    box-shadow: 0 0 14px #54E39A;
+  }
+  .source-pill {
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: rgba(13, 18, 26, 0.9);
+    border: 1.5px solid rgba(139, 152, 167, 0.35);
+    font-size: 20px;
+    font-weight: 600;
+    color: #C9D4E0;
+    white-space: nowrap;
+  }
+  .progress-track {
+    position: absolute;
+    top: 184px;
+    left: 64px;
+    right: 64px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+    z-index: 10;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #54E39A 0%, #4DEBFF 60%, #9B7CFF 100%);
+  }
+  .stage {
+    position: absolute;
+    top: 230px;
+    left: 64px;
+    right: 64px;
+    height: 1120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .scene { display: none; width: 100%; }
+  .scene.active { display: block; }
+
+  .kicker {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .kicker.green { background: rgba(84, 227, 154, 0.14); color: #54E39A; border: 1.5px solid rgba(84, 227, 154, 0.5); }
+  .kicker.cyan { background: rgba(77, 235, 255, 0.14); color: #4DEBFF; border: 1.5px solid rgba(77, 235, 255, 0.45); }
+  .kicker.violet { background: rgba(155, 124, 255, 0.16); color: #B9A3FF; border: 1.5px solid rgba(155, 124, 255, 0.5); }
+
+  .hero-title {
+    font-size: 74px;
+    font-weight: 900;
+    line-height: 1.07;
+    letter-spacing: -1.5px;
+    margin-bottom: 28px;
+  }
+  .accent-green { color: #54E39A; }
+  .accent-cyan { color: #4DEBFF; }
+  .accent-violet { color: #B9A3FF; }
+
+  .panel {
+    background: rgba(13, 18, 26, 0.92);
+    border: 2px solid rgba(84, 227, 154, 0.35);
+    border-radius: 28px;
+    padding: 36px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  }
+  .stat-hero {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-bottom: 26px;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 26px;
+  }
+  .stat-big { font-size: 92px; font-weight: 900; color: #54E39A; letter-spacing: -2px; }
+  .stat-sub { font-size: 28px; font-weight: 700; color: #C9D4E0; text-align: right; max-width: 440px; line-height: 1.3; }
+
+  .funnel-list { display: flex; flex-direction: column; gap: 20px; }
+  .f-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 32px;
+    border-radius: 22px;
+    background: rgba(13, 18, 26, 0.94);
+    border: 1.5px solid rgba(77, 235, 255, 0.28);
+  }
+  .f-row.highlight { border-color: rgba(84, 227, 154, 0.65); background: rgba(84, 227, 154, 0.08); }
+  .f-left h3 { font-size: 32px; font-weight: 800; margin-bottom: 6px; }
+  .f-left p { font-size: 24px; color: #9FB0C3; }
+  .f-val { font-size: 38px; font-weight: 900; color: #4DEBFF; white-space: nowrap; }
+  .f-row.highlight .f-val { color: #54E39A; }
+
+  .pipe-grid { display: flex; flex-direction: column; gap: 22px; }
+  .pipe-step {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 30px;
+    border-radius: 24px;
+    background: rgba(13, 18, 26, 0.95);
+    border: 2px solid rgba(77, 235, 255, 0.35);
+  }
+  .pipe-badge {
+    min-width: 148px;
+    padding: 16px 14px;
+    border-radius: 16px;
+    background: rgba(77, 235, 255, 0.14);
+    border: 1.5px solid #4DEBFF;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 900;
+    color: #4DEBFF;
+  }
+  .pipe-step h3 { font-size: 33px; font-weight: 800; margin-bottom: 6px; }
+  .pipe-step p { font-size: 24px; color: #C9D4E0; line-height: 1.35; }
+
+  .ev-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  .ev-card {
+    padding: 30px;
+    border-radius: 24px;
+    background: rgba(13, 18, 26, 0.94);
+    border: 2px solid rgba(155, 124, 255, 0.42);
+  }
+  .ev-card.wide {
+    grid-column: span 2;
+    border-color: rgba(84, 227, 154, 0.65);
+    background: rgba(84, 227, 154, 0.08);
+  }
+  .ev-card h3 { font-size: 30px; font-weight: 800; margin-bottom: 10px; color: #FFFFFF; }
+  .ev-card p { font-size: 24px; color: #B8C7D9; line-height: 1.35; }
+
+  .cta-card {
+    text-align: center;
+    padding: 64px 44px;
+    border-radius: 34px;
+    background: linear-gradient(160deg, rgba(13, 22, 34, 0.96), rgba(12, 24, 22, 0.96));
+    border: 2.5px solid rgba(84, 227, 154, 0.55);
+    box-shadow: 0 0 80px rgba(84, 227, 154, 0.14);
+  }
+  .cta-handle {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 16px 34px;
+    border-radius: 999px;
+    background: #4DEBFF;
+    color: #070A0F;
+    font-size: 34px;
+    font-weight: 900;
+  }
+
+  .captions-wrap {
+    position: absolute;
+    left: 64px;
+    right: 64px;
+    bottom: 340px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+  }
+  .caption-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 16px;
+    padding: 20px 32px;
+    border-radius: 24px;
+    background: rgba(7, 10, 15, 0.88);
+    border: 2px solid rgba(77, 235, 255, 0.32);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+    max-width: 940px;
+  }
+  .cap-word { font-size: 46px; font-weight: 900; line-height: 1.15; color: #E8F0F8; }
+  .cap-word.active { color: #54E39A; transform: scale(1.06); }
+  .cap-word.spoken { color: #FFFFFF; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="grid-bg"></div>
+  <div class="top-hud">
+    <div class="brand-pill"><span class="pulse-dot"></span>LIDO AI LAB • FRONTIER BRIEF</div>
+    <div class="source-pill" id="source-chip">SOURCE • Anthropic • Dec 17, 2026</div>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <div class="stage">
+    <!-- SHOT 1: HOOK -->
+    <div class="scene" id="scene-shot-1">
+      <div class="kicker green">ANTHROPIC • CLAUDE CONJECTURES</div>
+      <div class="hero-title"><span class="accent-green">$100M</span> TO TEST<br/>AI-DISCOVERED BIOLOGY</div>
+      <div class="panel">
+        <div class="stat-hero">
+          <div class="stat-big">$100M</div>
+          <div class="stat-sub">Grants for wet-lab scientists to test Claude-generated biological conjectures</div>
+        </div>
+        <svg viewBox="0 0 880 190" width="100%" height="190">
+          <rect x="10" y="25" width="250" height="140" rx="20" fill="#0B1622" stroke="#4DEBFF" stroke-width="3"/>
+          <text x="135" y="85" fill="#4DEBFF" font-size="24" font-weight="800" text-anchor="middle">CLAUDE AGENTS</text>
+          <text x="135" y="124" fill="#FFFFFF" font-size="24" font-weight="600" text-anchor="middle">Scan Public DNA</text>
+          <line x1="270" y1="95" x2="345" y2="95" stroke="#4DEBFF" stroke-width="4" stroke-dasharray="8 6"/>
+          <rect x="355" y="25" width="210" height="140" rx="20" fill="#101B28" stroke="#9B7CFF" stroke-width="3"/>
+          <text x="460" y="85" fill="#B9A3FF" font-size="24" font-weight="800" text-anchor="middle">OPEN CATALOG</text>
+          <text x="460" y="124" fill="#FFFFFF" font-size="24" font-weight="600" text-anchor="middle">Curated Leads</text>
+          <line x1="575" y1="95" x2="645" y2="95" stroke="#54E39A" stroke-width="4" stroke-dasharray="8 6"/>
+          <rect x="655" y="25" width="215" height="140" rx="20" fill="#0D1F18" stroke="#54E39A" stroke-width="3"/>
+          <text x="762" y="85" fill="#54E39A" font-size="24" font-weight="800" text-anchor="middle">WET LABS</text>
+          <text x="762" y="124" fill="#FFFFFF" font-size="24" font-weight="600" text-anchor="middle">Physical Proof</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- SHOT 2: CONTEXT -->
+    <div class="scene" id="scene-shot-2">
+      <div class="kicker cyan">SCALE OF DISCOVERY • 2 MONTHS</div>
+      <div class="hero-title">THOUSANDS OF AGENTS<br/>SCAN <span class="accent-cyan">PUBLIC GENOMES</span></div>
+      <div class="funnel-list">
+        <div class="f-row">
+          <div class="f-left">
+            <h3>Claude Agent Teams</h3>
+            <p>Analyzed public genomics &amp; protein-structure databases</p>
+          </div>
+          <div class="f-val">1,000s</div>
+        </div>
+        <div class="f-row">
+          <div class="f-left">
+            <h3>Candidate Discoveries</h3>
+            <p>Flagged novel patterns across the tree of life</p>
+          </div>
+          <div class="f-val">10,000s</div>
+        </div>
+        <div class="f-row highlight">
+          <div class="f-left">
+            <h3>Human-Refined Catalog</h3>
+            <p>Curated by Anthropic molecular biologists for testing</p>
+          </div>
+          <div class="f-val">OPEN</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHOT 3: MECHANISM -->
+    <div class="scene" id="scene-shot-3">
+      <div class="kicker cyan">THE MECHANISM • GENOME GAZING</div>
+      <div class="hero-title">HOW CLAUDE READS<br/><span class="accent-cyan">64,000 DNA LETTERS</span></div>
+      <div class="pipe-grid">
+        <div class="pipe-step">
+          <div class="pipe-badge">STEP 01</div>
+          <div>
+            <h3>Raw Sequence Input</h3>
+            <p>Claude scans up to 64,000 raw DNA letters at once without specialist software.</p>
+          </div>
+        </div>
+        <div class="pipe-step">
+          <div class="pipe-badge">STEP 02</div>
+          <div>
+            <h3>Agent Critique &amp; Literature Check</h3>
+            <p>Other Claude agents challenge novelty and verify citations in open papers.</p>
+          </div>
+        </div>
+        <div class="pipe-step">
+          <div class="pipe-badge">STEP 03</div>
+          <div>
+            <h3>Reproducibility Pass</h3>
+            <p>Independent agents attempt to reproduce the analysis before human review.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHOT 4: EVIDENCE -->
+    <div class="scene" id="scene-shot-4">
+      <div class="kicker violet">EARLY LAB EVIDENCE • EXAMPLES</div>
+      <div class="hero-title">FROM <span class="accent-violet">8-LETTER CODES</span><br/>TO HUMAN BRAIN GENES</div>
+      <div class="ev-grid">
+        <div class="ev-card">
+          <h3>Human Brain Gene</h3>
+          <p>Previously overlooked gene active in the human brain.</p>
+        </div>
+        <div class="ev-card">
+          <h3>8-Letter DNA Code</h3>
+          <p>Codes read 8 letters at a time instead of standard 3.</p>
+        </div>
+        <div class="ev-card wide">
+          <h3 style="color:#54E39A;">4 Conjectures Backed in Early Lab Tests</h3>
+          <p>Anthropic's own lab already reports preliminary experimental support for 4 leads, including RNA-guided DNA-cutting enzymes.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHOT 5: CTA -->
+    <div class="scene" id="scene-shot-5">
+      <div class="cta-card">
+        <div class="kicker green">VERIFIED DAILY INTELLIGENCE</div>
+        <div class="hero-title" style="font-size: 72px; margin-bottom: 18px;">STAY AHEAD OF<br/><span class="accent-cyan">FRONTIER AI</span></div>
+        <p style="font-size: 32px; color: #B8C7D9; line-height: 1.4;">Primary-source AI research, safety shifts, and model releases — verified daily.</p>
+        <div class="cta-handle">SUBSCRIBE • @LIDOAILAB</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="captions-wrap">
+    <div class="caption-pill" id="caption-pill" style="display:none;"></div>
+  </div>
+</div>
+
+<script>
+const MANIFEST = window.__MANIFEST__;
+
+window.renderAt = function(t) {
+  const total = MANIFEST.total_duration || 33.0;
+  const pct = Math.max(0, Math.min(100, (t / total) * 100));
+  document.getElementById("progress-fill").style.width = pct.toFixed(2) + "%";
+
+  const shots = MANIFEST.shot_timings;
+  let activeShot = shots[shots.length - 1];
+  for (const s of shots) {
+    if (t >= s.start && t < s.end) {
+      activeShot = s;
+      break;
+    }
+  }
+  for (const s of shots) {
+    const el = document.getElementById("scene-" + s.shot_id);
+    if (el) el.classList.toggle("active", s.shot_id === activeShot.shot_id);
+  }
+  if (activeShot && activeShot.source_cue) {
+    document.getElementById("source-chip").textContent = "SOURCE • " + activeShot.source_cue;
+  }
+
+  const pill = document.getElementById("caption-pill");
+  const chunks = MANIFEST.caption_chunks || [];
+  let activeChunk = null;
+  for (const ch of chunks) {
+    if (t >= ch.start - 0.04 && t <= ch.end + 0.16) {
+      activeChunk = ch;
+      break;
+    }
+  }
+  if (!activeChunk) {
+    pill.style.display = "none";
+    pill.innerHTML = "";
+    return;
+  }
+  pill.style.display = "inline-flex";
+  pill.innerHTML = activeChunk.words.map(w => {
+    let cls = "cap-word";
+    if (t >= w.start && t <= w.end + 0.04) cls += " active";
+    else if (t > w.end) cls += " spoken";
+    return `<span class="${cls}">${w.text}</span>`;
+  }).join("");
+};
+</script>
+</body>
+</html>

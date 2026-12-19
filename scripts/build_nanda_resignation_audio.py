@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import asyncio
 import json
 import re
@@ -13,9 +14,7 @@ from typing import Any
 import edge_tts
 
 ROOT = Path(__file__).resolve().parents[1]
-STORY_ID = "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026"
-SCRIPT_PATH = ROOT / "data" / "scripts" / f"SCRIPT_{STORY_ID}.json"
-OUT_DIR = ROOT / "data" / "rendered" / STORY_ID / "audio" / "voice"
+DEFAULT_STORY_ID = "neel-nanda-resigns-deepmind-ai-chernobyl-warning-2026"
 
 VOICE = "en-US-AndrewNeural"
 RATE = "+4%"
@@ -146,8 +145,15 @@ def format_srt_ts(sec: float) -> str:
 
 
 async def main() -> None:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    script = json.loads(SCRIPT_PATH.read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--story-id", default=DEFAULT_STORY_ID)
+    args = ap.parse_args()
+    story_id = args.story_id
+    script_path = ROOT / "data" / "scripts" / f"SCRIPT_{story_id}.json"
+    out_dir = ROOT / "data" / "rendered" / story_id / "audio" / "voice"
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    script = json.loads(script_path.read_text(encoding="utf-8"))
     shots = script["shots"]
 
     shot_timings: list[dict[str, Any]] = []
@@ -161,8 +167,8 @@ async def main() -> None:
         text = shot["voice"].strip()
         total_script_words += len(re.findall(r"[A-Za-z0-9'-]+", text))
 
-        raw_mp3 = OUT_DIR / f"{idx:02d}_{sid}.mp3"
-        pad_wav = OUT_DIR / f"{idx:02d}_{sid}.wav"
+        raw_mp3 = out_dir / f"{idx:02d}_{sid}.mp3"
+        pad_wav = out_dir / f"{idx:02d}_{sid}.wav"
         words = await synth_shot(text, raw_mp3)
         pad_s = 0.75 if idx == len(shots) - 1 else PAUSE_BETWEEN_SHOTS_S
         dur = trim_and_pad_wav(raw_mp3, pad_wav, pad_s)
@@ -189,9 +195,9 @@ async def main() -> None:
         cursor += dur
         print(f"[Audio] {sid}: {dur:.2f}s ({len(words)} words synced)")
 
-    concat_list = OUT_DIR / "concat.txt"
+    concat_list = out_dir / "concat.txt"
     concat_list.write_text("".join(f"file '{p}'\n" for p in concat_wavs), encoding="utf-8")
-    voice_raw_wav = OUT_DIR / "voice_raw.wav"
+    voice_raw_wav = out_dir / "voice_raw.wav"
     subprocess.run(
         [
             "ffmpeg", "-y", "-v", "error",
@@ -203,10 +209,10 @@ async def main() -> None:
     )
 
     total_dur = ffprobe_duration(voice_raw_wav)
-    bed_wav = OUT_DIR / "ambient_bed.wav"
+    bed_wav = out_dir / "ambient_bed.wav"
     generate_ambient_bed(total_dur, bed_wav)
 
-    mixed_wav = OUT_DIR / "voice_mixed.wav"
+    mixed_wav = out_dir / "voice_mixed.wav"
     subprocess.run(
         [
             "ffmpeg", "-y", "-v", "error",
@@ -220,7 +226,7 @@ async def main() -> None:
         check=True,
     )
 
-    master_wav = OUT_DIR / "voice_master.wav"
+    master_wav = out_dir / "voice_master.wav"
     subprocess.run(
         [
             "ffmpeg", "-y", "-v", "error",
@@ -244,11 +250,11 @@ async def main() -> None:
     for i, ch in enumerate(chunks, 1):
         txt = " ".join(w["text"] for w in ch["words"])
         srt_lines.append(f"{i}\n{format_srt_ts(ch['start'])} --> {format_srt_ts(ch['end'])}\n{txt}\n")
-    srt_path = OUT_DIR / "en.srt"
+    srt_path = out_dir / "en.srt"
     srt_path.write_text("\n".join(srt_lines), encoding="utf-8")
 
     manifest = {
-        "story_id": STORY_ID,
+        "story_id": story_id,
         "voice": VOICE,
         "rate": RATE,
         "pitch": PITCH,
@@ -264,7 +270,7 @@ async def main() -> None:
         "shot_timings": shot_timings,
         "caption_chunks": chunks,
     }
-    manifest_path = OUT_DIR / "audio_manifest.json"
+    manifest_path = out_dir / "audio_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"[Audio] Master WAV ready: {master_wav} ({manifest['total_duration']:.2f}s, {measured_lufs:.1f} LUFS, sync={manifest['sync_ratio']*100:.1f}%)")
 

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-claude-conjectures-100m-biology-grants-2026",
+  "duration_target_seconds": 33,
+  "hook": "Anthropic is offering one hundred million dollars to test biology ideas discovered by AI.",
+  "spoken_script": "Anthropic is offering one hundred million dollars to test biology ideas discovered by AI. Over two months, thousands of Claude agents scanned public genomes and protein structures, generating tens of thousands of leads. Using a method called genome gazing, Claude reads sixty-four thousand raw DNA letters at once, while other agents critique and reproduce each lead. The catalog spans an overlooked human brain gene and eight-letter genetic codes — with lab tests already backing four leads. Subscribe to Lido AI Lab for daily frontier AI briefings.",
+  "cta": "Subscribe to Lido AI Lab for daily frontier AI briefings.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Anthropic is offering one hundred million dollars to test biology ideas discovered by AI.",
+      "on_screen_text": "$100M TO TEST AI BIOLOGY",
+      "visual_intent": "Bold $100M grant announcement card linking Claude agents to wet-lab verification",
+      "source_cue": "Anthropic • Dec 17, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.0,
+      "purpose": "CONTEXT",
+      "voice": "Over two months, thousands of Claude agents scanned public genomes and protein structures, generating tens of thousands of leads.",
+      "on_screen_text": "CLAUDE CONJECTURES • OPEN CATALOG",
+      "visual_intent": "Funnel stats card: 2 Months -> Thousands of Claude Agents -> Tens of Thousands of Leads -> Curated Open Catalog",
+      "source_cue": "anthropic.com/conjectures"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.0,
+      "end": 22.0,
+      "purpose": "MECHANISM",
+      "voice": "Using a method called genome gazing, Claude reads sixty-four thousand raw DNA letters at once, while other agents critique and reproduce each lead.",
+      "on_screen_text": "GENOME GAZING • 64,000 DNA LETTERS",
+      "visual_intent": "3-stage multi-agent verification flow: 64K Raw DNA -> Agent Critique & Literature Check -> Reproducibility Gate",
+      "source_cue": "Anthropic Biology Team"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 28.5,
+      "purpose": "EVIDENCE",
+      "voice": "The catalog spans an overlooked human brain gene and eight-letter genetic codes — with lab tests already backing four leads.",
+      "on_screen_text": "4 LEADS BACKED IN EARLY LAB TESTS",
+      "visual_intent": "Highlights grid: Overlooked Human Brain Gene, 8-Letter Genetic Codes, RNA-Guided Enzymes (4 preliminary lab validations)",
+      "source_cue": "Anthropic • Dec 17, 2026"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Subscribe to Lido AI Lab for daily frontier AI briefings.",
+      "on_screen_text": "LIDO AI LAB • DAILY BRIEFINGS",
+      "visual_intent": "Lido AI Lab dark-tech studio card with @LidoAILab subscribe badge",
+      "source_cue": "Lido AI Lab • @lidoailab"
+    }
+  ]
+}

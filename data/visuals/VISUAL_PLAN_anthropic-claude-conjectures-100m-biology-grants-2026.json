@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-claude-conjectures-100m-biology-grants-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_grant_card",
+      "visual_goal": "Immediate 0.5s hook highlighting Anthropic's $100M biology grant fund for AI-generated conjectures",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 17, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "$100M TO TEST AI BIOLOGY"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.0,
+      "shot_type": "context_funnel_card",
+      "visual_goal": "Show scale: 2 months, thousands of Claude agents, tens of thousands of candidate discoveries",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 17, 2026)"
+        }
+      ],
+      "animation": "funnel_progression",
+      "text": "CLAUDE CONJECTURES • OPEN CATALOG"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.0,
+      "end": 22.0,
+      "shot_type": "mechanism_diagram",
+      "visual_goal": "Illustrate 'genome gazing' on 64,000 raw DNA letters and multi-agent critique/reproduction",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 17, 2026)"
+        }
+      ],
+      "animation": "pipeline_flow",
+      "text": "GENOME GAZING • 64,000 DNA LETTERS"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 28.5,
+      "shot_type": "evidence_highlights",
+      "visual_goal": "Show curated examples and early wet-lab evidence for 4 conjectures",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Official (Dec 17, 2026)"
+        }
+      ],
+      "animation": "card_grid",
+      "text": "4 LEADS BACKED IN EARLY LAB TESTS"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.0,
+      "shot_type": "cta_brand_card",
+      "visual_goal": "Clean @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.youtube.com/@lidoailab",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "LIDO AI LAB • DAILY BRIEFINGS"
+    }
+  ]
+}
