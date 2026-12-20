@@ -1,0 +1,82 @@
+{
+  "status": "VERIFIED",
+  "story_id": "nvidia-nemotron-cascade-3-30b-a3b-2026",
+  "verified_at": "2026-12-20T08:05:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "NVIDIA Research released Nemotron-Labs Cascade-3-30B-A3B on December 18, 2026 (model card updated December 19, 2026), an open-weight 30B-class Mixture-of-Experts model with 31,577,937,344 total parameters and approximately 3B activated parameters per token.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding"
+      ],
+      "notes": "Confirmed directly in NVIDIA Research announcement (Dec 18, 2026), Hugging Face model card architecture table, and MindStudio review (Dec 19, 2026)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Nemotron-Labs Cascade-3-30B-A3B uses a 52-layer hybrid NemotronHForCausalLM architecture (23 Mamba, 23 MoE, and 6 attention layers), supports a 1,048,576-token context limit, and includes a single-GPU vLLM deployment configuration under the OpenMDW-1.1 license.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      ],
+      "notes": "Directly documented in the Model Architecture, Quick Start vLLM Setup (tensor-parallel-size 1), and License sections of the official Hugging Face model card."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "NVIDIA scaled nearly 1 million agentic environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation, training Cascade-3 with Cascade RL and multi-domain on-policy distillation (MOPD).",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding"
+      ],
+      "notes": "Stated verbatim in NVIDIA Research's official blog overview and corroborated by MindStudio."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "In NVIDIA's published benchmark results, Nemotron-Labs Cascade-3-30B-A3B scores 85.3 on Terminal Bench 2.1 (vs. 51.7 for Muse Glimmer-30B and 44.9 for Qwen3.6 35B-A3B), 75.7 on SWE Verified, 79.2 on SWE Pro V2 (Hard), 55.6 on NL2Repo, and 74.5 on CyberGym, while supporting mini-swe-agent, Claude Code, OpenCode, and OpenHands.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding"
+      ],
+      "notes": "Scores verified directly from the Benchmark Results table and Evaluation Setup section in the official Hugging Face README."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NVIDIA Research — Nemotron-Labs Cascade-3 Announcement",
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Hugging Face — nvidia/Nemotron-Labs-Cascade-3-30B-A3B Model Card",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "published_at": "2026-12-19",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "MindStudio — Nemotron Cascade-3: NVIDIA's 3B-Active Model Rivals Big Coding Agents",
+      "url": "https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding",
+      "published_at": "2026-12-19",
+      "role": "INDEPENDENT_CORROBORATION"
+    },
+    {
+      "name": "Hacker News — Nemotron-Labs Cascade-3-30B-A3B Discussion",
+      "url": "https://news.ycombinator.com/item?id=50960872",
+      "published_at": "2026-12-19",
+      "role": "INDEPENDENT_CORROBORATION"
+    }
+  ],
+  "uncertainties": [
+    "NVIDIA states that a full technical report covering data curation and model training details will be released soon.",
+    "Benchmark scores come from NVIDIA's model card evaluation table; on closed-book HLE (no tool), Cascade-3 scores 15.4 versus 30.0 for Qwen3.8 27B."
+  ]
+}

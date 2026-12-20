@@ -1,0 +1,19 @@
+{
+  "story_id": "nvidia-nemotron-cascade-3-30b-a3b-2026",
+  "youtube_metadata": {
+    "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
+    "description": "NVIDIA Research released Nemotron-Labs Cascade-3-30B-A3B, an open-weight hybrid Mamba-MoE coding model with 31.6B total parameters and only ~3B activated per token.\n\nKey Verified Specs & Benchmarks:\n• Architecture: 52 layers (23 Mamba, 23 MoE, 6 attention) with 1,048,576-token (1M) context limit\n• Training Scale: Nearly 1M agentic environments across SWE, terminal, front-end, cybersecurity, and 3D creation using Cascade RL + MOPD\n• Terminal Bench 2.1: 85.3 (vs. 51.7 for Muse Glimmer-30B and 44.9 for Qwen3.6 35B-A3B)\n• SWE Verified: 75.7 | SWE Pro V2 (Hard): 79.2 | NL2Repo: 55.6 | CyberGym: 74.5\n• Ecosystem: Single-GPU vLLM serving, Claude Code, OpenCode, OpenHands, mini-swe-agent (OpenMDW-1.1 license)\n\nPrimary & Corroborating Sources:\n- NVIDIA Research Blog: https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/\n- Hugging Face Model Card: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B\n- MindStudio Review: https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding\n\n---\n📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\nhttps://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nVerified AI Tool Benchmarks & Blueprints:\nhttps://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nDisclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you.\n\n#NVIDIA #Nemotron #Cascade3 #CodingAgents #OpenWeights #AINews #FlowBench #Shorts #LidoAILab",
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "Cascade3",
+      "CodingAgents",
+      "OpenWeights",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

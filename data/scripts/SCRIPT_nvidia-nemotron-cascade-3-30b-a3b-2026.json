@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "nvidia-nemotron-cascade-3-30b-a3b-2026",
+  "duration_target_seconds": 35,
+  "hook": "NVIDIA just dropped an open coding model that activates only 3 billion parameters and runs on a single GPU.",
+  "spoken_script": "NVIDIA just dropped an open coding model that activates only 3 billion parameters and runs on a single GPU. Called Nemotron-Labs Cascade-3, it packs 31.6 billion total parameters into a hybrid Mamba and Mixture-of-Experts architecture with a 1-million-token context window. On Terminal Bench 2.1, Cascade-3 scores 85.3, beating Muse Glimmer-30B at 51.7, while hitting 75.7 on SWE Verified and 79.2 on SWE Pro V2 Hard. Trained across nearly 1 million coding, terminal, and cybersecurity environments, it plugs straight into Claude Code, OpenCode, and vLLM under the OpenMDW license. Compare local versus API automation costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare local versus API automation costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.8,
+      "purpose": "HOOK",
+      "voice": "NVIDIA just dropped an open coding model that activates only 3 billion parameters and runs on a single GPU.",
+      "on_screen_text": "NVIDIA CASCADE-3: 3B ACTIVE PARAMS",
+      "visual_intent": "Urgent breaking release card highlighting NVIDIA Nemotron-Labs Cascade-3 running on one GPU with 3B active parameters",
+      "source_cue": "NVIDIA Research • Dec 18, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.8,
+      "end": 13.8,
+      "purpose": "ARCHITECTURE",
+      "voice": "Called Nemotron-Labs Cascade-3, it packs 31.6 billion total parameters into a hybrid Mamba and Mixture-of-Experts architecture with a 1-million-token context window.",
+      "on_screen_text": "HYBRID MAMBA-MOE • 1M CONTEXT",
+      "visual_intent": "Specs breakdown showing 31.6B total / 3B active parameters, 52 hybrid Mamba-MoE layers, and 1,048,576 context window",
+      "source_cue": "Hugging Face • Cascade-3-30B-A3B"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.8,
+      "end": 22.2,
+      "purpose": "BENCHMARKS",
+      "voice": "On Terminal Bench 2.1, Cascade-3 scores 85.3, beating Muse Glimmer-30B at 51.7, while hitting 75.7 on SWE Verified and 79.2 on SWE Pro V2 Hard.",
+      "on_screen_text": "85.3 TERMINAL BENCH • 75.7 SWE",
+      "visual_intent": "Verified NVIDIA benchmark results comparing Terminal Bench 2.1 (85.3 vs 51.7), SWE Verified (75.7), and SWE Pro V2 Hard (79.2)",
+      "source_cue": "NVIDIA Official Benchmarks"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.2,
+      "end": 29.2,
+      "purpose": "ECOSYSTEM",
+      "voice": "Trained across nearly 1 million coding, terminal, and cybersecurity environments, it plugs straight into Claude Code, OpenCode, and vLLM under the OpenMDW license.",
+      "on_screen_text": "1M ENVIRONMENTS • CLAUDE CODE & VLLM",
+      "visual_intent": "Training scale of nearly 1M agentic tasks and drop-in harness compatibility with Claude Code, OpenCode, and vLLM",
+      "source_cue": "NVIDIA & MindStudio • Dec 19"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.2,
+      "end": 35.0,
+      "purpose": "CTA",
+      "voice": "Compare local versus API automation costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "FlowBench calculator CTA card displaying flowbench-ai-lab.vercel.app/calculator",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

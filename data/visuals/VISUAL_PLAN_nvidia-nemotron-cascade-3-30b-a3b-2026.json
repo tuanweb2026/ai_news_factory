@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "nvidia-nemotron-cascade-3-30b-a3b-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.8,
+      "shot_type": "hook_card",
+      "visual_goal": "2-second hook highlighting NVIDIA releasing open-weight Cascade-3 with only 3B active parameters for single-GPU coding agents",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "NVIDIA Research (Dec 18, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "NVIDIA CASCADE-3: 3B ACTIVE PARAMS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.8,
+      "end": 13.8,
+      "shot_type": "architecture_card",
+      "visual_goal": "Display hybrid 52-layer Mamba-MoE specs (31.6B total, 3B active, 1,048,576 context window)",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "NVIDIA Hugging Face Model Card (Dec 19, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "HYBRID MAMBA-MOE • 1M CONTEXT"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.8,
+      "end": 22.2,
+      "shot_type": "benchmark_card",
+      "visual_goal": "Present verified Terminal Bench 2.1 (85.3 vs 51.7), SWE Verified (75.7), and SWE Pro V2 Hard (79.2) results",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "NVIDIA Official Benchmark Table"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "85.3 TERMINAL BENCH • 75.7 SWE"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.2,
+      "end": 29.2,
+      "shot_type": "ecosystem_card",
+      "visual_goal": "Highlight nearly 1M training environments and support for Claude Code, OpenCode, and vLLM single-GPU serving",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "NVIDIA Research & MindStudio (Dec 19, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "1M ENVIRONMENTS • CLAUDE CODE & VLLM"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.2,
+      "end": 35.0,
+      "shot_type": "cta_flowbench_card",
+      "visual_goal": "Display flowbench-ai-lab.vercel.app/calculator CTA card and @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab / FlowBench"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

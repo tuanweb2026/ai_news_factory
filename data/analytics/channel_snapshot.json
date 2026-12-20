@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-19T14:53:56.347102+00:00",
+  "collected_at": "2026-12-20T01:06:26.526331+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 5,
-  "total_views": 5470,
-  "video_count": 92,
-  "tracked_videos_count": 36,
+  "total_views": 3365,
+  "video_count": 94,
+  "tracked_videos_count": 37,
   "top_videos": [
     {
       "video_id": "CdUagNS18As",
@@ -15,7 +15,7 @@
       "views": 115,
       "likes": 2,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "4IZCc-lymgM",
@@ -25,7 +25,7 @@
       "views": 105,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "X6hdjfkKlv0",
@@ -35,7 +35,7 @@
       "views": 89,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "SXQ2vmfzSy4",
@@ -45,7 +45,7 @@
       "views": 88,
       "likes": 2,
       "comments": 1,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "DwOAAWF_FOY",
@@ -55,7 +55,7 @@
       "views": 82,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "eceZ-RMg_lU",
@@ -65,7 +65,7 @@
       "views": 66,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "uT7wAFH1LjA",
@@ -75,7 +75,7 @@
       "views": 61,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "daMg0g_oWVM",
@@ -95,7 +95,7 @@
       "views": 50,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "SvPemHskZv4",
@@ -105,7 +105,7 @@
       "views": 42,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "2jyAk8qgiB8",
@@ -115,7 +115,7 @@
       "views": 36,
       "likes": 2,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "C8g_7Gcslp8",
@@ -125,7 +125,7 @@
       "views": 35,
       "likes": 2,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "M9OhwNQkjA4",
@@ -135,7 +135,7 @@
       "views": 34,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "q5_bSUHzt5M",
@@ -145,7 +145,7 @@
       "views": 29,
       "likes": 1,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     },
     {
       "video_id": "yeTNlqPjgoI",
@@ -155,33 +155,8 @@
       "views": 27,
       "likes": 2,
       "comments": 0,
-      "has_flowbench_footer": false
+      "has_flowbench_footer": true
     }
   ],
-  "missing_flowbench_footer": [
-    "CdUagNS18As",
-    "4IZCc-lymgM",
-    "X6hdjfkKlv0",
-    "SXQ2vmfzSy4",
-    "DwOAAWF_FOY",
-    "eceZ-RMg_lU",
-    "uT7wAFH1LjA",
-    "0zs2ltaYDmg",
-    "SvPemHskZv4",
-    "2jyAk8qgiB8",
-    "C8g_7Gcslp8",
-    "M9OhwNQkjA4",
-    "q5_bSUHzt5M",
-    "yeTNlqPjgoI",
-    "l8vmB88NYYU",
-    "yJqO7lOvEwA",
-    "_8FWUghgQSU",
-    "IIcQFIgNYVs",
-    "vsD3XGMhWvM",
-    "mJ7MqIYi0c4",
-    "1PhJ53ZexCU",
-    "Ti7hnhyCBWE",
-    "BF7EcxBxRGE",
-    "-Agn64FE8g4"
-  ]
+  "missing_flowbench_footer": []
 }
