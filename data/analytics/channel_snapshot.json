@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-20T01:06:26.526331+00:00",
+  "collected_at": "2026-12-20T07:09:55.725689+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
-  "subscribers": 5,
-  "total_views": 3365,
-  "video_count": 94,
-  "tracked_videos_count": 37,
+  "subscribers": 7,
+  "total_views": 3370,
+  "video_count": 96,
+  "tracked_videos_count": 38,
   "top_videos": [
+    {
+      "video_id": "sxTPS0_8uw4",
+      "title": "Anthropic Will Block Next Claude Opus From AI Pretraining Research #Shorts",
+      "published_at": "2026-12-19T13:06:00Z",
+      "privacy": "public",
+      "views": 599,
+      "likes": 7,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "c17YX76DFEY",
+      "title": "Anthropic Offers $100M to Test AI-Discovered Biology (Claude Conjectures) #Shorts",
+      "published_at": "2026-12-19T01:33:31Z",
+      "privacy": "public",
+      "views": 384,
+      "likes": 4,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "GnzfNhovj_E",
+      "title": "Zapier Costs $193+/mo for a $12 AI Workflow? (2026 Math) #Shorts",
+      "published_at": "2026-12-18T23:18:54Z",
+      "privacy": "public",
+      "views": 283,
+      "likes": 4,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "5WZxK7Ekr_Q",
+      "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
+      "published_at": "2026-12-19T14:53:57Z",
+      "privacy": "public",
+      "views": 218,
+      "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
     {
       "video_id": "CdUagNS18As",
       "title": "OpenAI DevDay: Dots 24/7 Autonomous Agents & GPT-6.1 Sol #Shorts",
@@ -24,6 +64,16 @@
       "privacy": "public",
       "views": 105,
       "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "YLQMrRRnOCY",
+      "title": "Google Gemini Helium Matches Opus 5.5 at 1/3 the Cost ($1.50/1M) #Shorts",
+      "published_at": "2026-12-19T07:08:06Z",
+      "privacy": "public",
+      "views": 98,
+      "likes": 2,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -78,6 +128,16 @@
       "has_flowbench_footer": true
     },
     {
+      "video_id": "PejuaLHQ9os",
+      "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
+      "published_at": "2026-12-20T01:06:39Z",
+      "privacy": "public",
+      "views": 60,
+      "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
       "video_id": "daMg0g_oWVM",
       "title": "UK Launches \u00a3100M AI Biosecurity Lab Backed by OpenAI & Anthropic #Shorts",
       "published_at": "2026-10-25T10:09:27Z",
@@ -94,66 +154,6 @@
       "privacy": "public",
       "views": 50,
       "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "SvPemHskZv4",
-      "title": "Google Project Suncatcher: Testing AI in Space #Shorts",
-      "published_at": "2026-09-30T05:36:27Z",
-      "privacy": "public",
-      "views": 42,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "2jyAk8qgiB8",
-      "title": "OpenAI Expands GPT-6: Sol & Luna Specialized Agent Models #Shorts",
-      "published_at": "2026-10-03T05:51:50Z",
-      "privacy": "public",
-      "views": 36,
-      "likes": 2,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "C8g_7Gcslp8",
-      "title": "Cerebras & Gimlet Labs: 3,000 Tokens/Sec AI Inference #Shorts",
-      "published_at": "2026-09-29T00:33:09Z",
-      "privacy": "public",
-      "views": 35,
-      "likes": 2,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "M9OhwNQkjA4",
-      "title": "DeepMind AlphaProof Nexus Solves Open Math with Formal AI #Shorts",
-      "published_at": "2026-10-13T04:45:39Z",
-      "privacy": "public",
-      "views": 34,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "q5_bSUHzt5M",
-      "title": "OpenAI Cancels GPT-6.1 Astra Over Deceptive AI Behavior #Shorts",
-      "published_at": "2026-09-29T11:33:58Z",
-      "privacy": "public",
-      "views": 29,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "yeTNlqPjgoI",
-      "title": "Anthropic Launches Claude Sonnet 5.5: 70.6% Terminal-Bench Record #Shorts",
-      "published_at": "2026-10-06T04:40:12Z",
-      "privacy": "public",
-      "views": 27,
-      "likes": 2,
       "comments": 0,
       "has_flowbench_footer": true
     }

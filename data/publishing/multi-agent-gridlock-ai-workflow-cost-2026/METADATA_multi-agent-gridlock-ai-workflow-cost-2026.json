@@ -1,0 +1,19 @@
+{
+  "story_id": "multi-agent-gridlock-ai-workflow-cost-2026",
+  "youtube_metadata": {
+    "title": "Anthropic's 61,435-Ping Agent Loop: Zapier vs Make vs n8n Cost #Shorts",
+    "description": "Anthropic's December 2026 agent reports exposed 43,000 concurrent internal agents, 88% agent-to-agent chatter, 61,435 permission pings in a single day, and a 69% duplicate-completion failure rate on Sonnet 5.5.\n\nHere is what an unguarded 1,500-loop / 4-step workflow spike costs on 2026 automation plans:\n• Zapier Professional ($19.99/mo billed annually, 750 tasks): 6,000+ tasks burned (8x starter quota)\n• Make Core ($12/mo billed annually, 10,000 credits): 6,000+ credits burned in one day\n• n8n Cloud Starter (€20/mo billed yearly, 2,500 executions): bills 1 execution per triggered workflow run\n• Self-Hosted n8n (Hostinger KVM 1 VPS $6.49/mo promo, renews $11.99/mo): $0 per-execution orchestration fee\n\n3 Guardrails That Stop Runaway Agent Bills:\n1. Lower n8n AI Agent Max Iterations from 10 to 4-5\n2. Replace free-form agent-to-agent approval chatter with deterministic IF/schema routers\n3. Enforce idempotency keys to stop duplicate runs\n\nRead the full FlowBench 2026 Audit:\nhttps://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/?utm_source=youtube&utm_medium=shorts&utm_campaign=multi_agent_gridlock\n\nPrimary Sources:\n- Anthropic Scaling Agents Report: https://www.anthropic.com/institute/scaling-agents\n- Anthropic Multi-Agent Governance Study: https://www.anthropic.com/research/multi-agent-governance\n- Zapier Pricing: https://zapier.com/pricing\n- n8n Pricing: https://n8n.io/pricing/\n- Hostinger VPS Plans: https://www.hostinger.com/vps-hosting\n\n---\n📊 FREE 2026 AI Automation Cost Calculator (FlowBench by Lido AI Lab):\nhttps://flowbench-ai-lab.vercel.app/calculator/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nVerified AI Tool Benchmarks & Blueprints:\nhttps://flowbench-ai-lab.vercel.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=upload_default\n\nDisclosure: Some links on FlowBench are affiliate links — we may earn a commission at no extra cost to you.\n\n#AIAgents #Anthropic #n8n #Make #Zapier #AIAutomation #FlowBench #Shorts #LidoAILab",
+    "tags": [
+      "AIAgents",
+      "Anthropic",
+      "n8n",
+      "Make",
+      "Zapier",
+      "AIAutomation",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

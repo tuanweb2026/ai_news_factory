@@ -1,0 +1,96 @@
+{
+  "status": "VERIFIED",
+  "story_id": "multi-agent-gridlock-ai-workflow-cost-2026",
+  "verified_at": "2026-12-20T14:03:00+07:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "In Anthropic's December 15, 2026 'Evidence from Scaling Agents at Anthropic' report, Anthropic disclosed roughly 43,000 concurrent internal agents versus ~5,300 employees, with agent-to-agent messages reaching 88% of public internal messaging by October 2026 and one internal team pinging another agent for permission 61,435 times in a single day alongside 11 extra paperwork-processing agents.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/institute/scaling-agents",
+        "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/"
+      ],
+      "notes": "Directly verified in Anthropic's primary report text and Figure 4 data (88% in Oct 2026; 61,435 permission requests in one day; 11 extra agents)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "In Anthropic's December 9, 2026 'The Political Economy of Multi-Agent Governance' study, Sonnet 5.5's most common multi-agent failure mode was duplicating a completed request twice or more (69% of failures) rather than skipping it (11%), while plain prescriptive rules raised urgent-fix compliance from near 20% to 99% or higher.",
+      "status": "SUPPORTED",
+      "confidence": 1.0,
+      "sources": [
+        "https://www.anthropic.com/research/multi-agent-governance",
+        "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/"
+      ],
+      "notes": "Directly verified verbatim on Anthropic's research publication."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Zapier Professional starts at $19.99/month billed annually for 750 tasks, Make Core starts at $12/month billed annually for 10,000 credits, n8n Cloud Starter starts at EUR 20/month billed yearly for 2,500 full workflow executions, and self-hosted n8n Community Edition has $0 per-execution fees (runnable on a Hostinger KVM 1 VPS at $6.49/month 24-month promo, renewing at $11.99/month).",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://zapier.com/pricing",
+        "https://www.make.com/en/pricing",
+        "https://n8n.io/pricing/",
+        "https://www.hostinger.com/vps-hosting",
+        "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/"
+      ],
+      "notes": "Verified directly against Zapier, Hostinger, n8n pricing pages and Make Core pricing documentation."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "In FlowBench's December 19, 2026 benchmark model, a runaway 1,500-loop spike across a 4-step workflow consumes 6,000+ Zapier tasks or 6,000+ Make credits, whereas n8n bills 1 execution per triggered workflow run regardless of inner agent loops and allows capping AI Agent Max Iterations (default 10, recommended 4-5) alongside deterministic routers and idempotency keys.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/",
+        "https://n8n.io/pricing/"
+      ],
+      "notes": "FlowBench's 1,500-loop x 4-step calculation is explicitly framed as an engineering cost benchmark model derived from per-step vs per-execution billing rules."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic — Evidence from Scaling Agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "published_at": "2026-12-15",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Anthropic Research — The Political Economy of Multi-Agent Governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "published_at": "2026-12-09",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "FlowBench — Multi-Agent Gridlock in 2026: What Anthropic's 61,435-Ping Loop Costs You",
+      "url": "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/",
+      "published_at": "2026-12-19",
+      "role": "PRIMARY_BENCHMARK"
+    },
+    {
+      "name": "Zapier Pricing",
+      "url": "https://zapier.com/pricing",
+      "published_at": "2026-12-20",
+      "role": "PRIMARY_PRICING"
+    },
+    {
+      "name": "n8n Pricing",
+      "url": "https://n8n.io/pricing/",
+      "published_at": "2026-12-20",
+      "role": "PRIMARY_PRICING"
+    },
+    {
+      "name": "Hostinger VPS Hosting Pricing",
+      "url": "https://www.hostinger.com/vps-hosting",
+      "published_at": "2026-12-20",
+      "role": "PRIMARY_PRICING"
+    }
+  ],
+  "uncertainties": [
+    "The 1,500-loop / 4-step 6,000+ task/credit figure is FlowBench's analytical cost-model scenario illustrating per-step SaaS billing exposure under runaway agent retries.",
+    "Hostinger KVM 1's $6.49/month rate is a 24-month prepaid promotional price ($155.76 upfront) that renews at $11.99/month."
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "multi-agent-gridlock-ai-workflow-cost-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "shot_type": "hook_card",
+      "visual_goal": "2-second hook highlighting Anthropic's 61,435 permission-ping multi-agent loop in a single day",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/institute/scaling-agents",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Institute (Dec 15, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "61,435 AGENT PINGS IN ONE DAY"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 14.0,
+      "shot_type": "telemetry_card",
+      "visual_goal": "Display Anthropic internal telemetry: 43,000 agents, 88% agent-to-agent chatter, 69% duplicate completions",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Research (Dec 9 & 15, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "69% DUPLICATE RUNS • 88% CHATTER"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.5,
+      "shot_type": "cost_benchmark_card",
+      "visual_goal": "Compare 1,500-loop 4-step workflow cost across Zapier ($19.99/750 tasks), Make ($12/10K credits), and self-hosted n8n ($0/execution)",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "FlowBench Cost Audit (Dec 19, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "1,500 LOOPS = 6,000+ STEPS"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.5,
+      "end": 29.5,
+      "shot_type": "blueprint_card",
+      "visual_goal": "Show loop-cap engineering fixes: Max Iterations = 5, deterministic routers, and idempotency keys",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/posts/multi-agent-gridlock-ai-workflow-cost-2026/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "FlowBench Engineering Blueprint (Dec 19, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "MAX ITERATIONS = 5 • IDEMPOTENCY"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.5,
+      "end": 35.0,
+      "shot_type": "cta_flowbench_card",
+      "visual_goal": "Display flowbench-ai-lab.vercel.app/calculator CTA card and @LidoAILab subscribe callout",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator/",
+          "rights_status": "first_party_brand_asset",
+          "attribution": "Lido AI Lab / FlowBench"
+        }
+      ],
+      "animation": "cta_glow",
+      "text": "CAP YOUR AI BILL • FLOWBENCH"
+    }
+  ]
+}

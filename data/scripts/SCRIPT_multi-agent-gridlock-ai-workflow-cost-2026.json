@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "multi-agent-gridlock-ai-workflow-cost-2026",
+  "duration_target_seconds": 35,
+  "hook": "Anthropic caught two AI agents pinging each other for permission 61,435 times in a single day.",
+  "spoken_script": "Anthropic caught two AI agents pinging each other for permission 61,435 times in a single day. Across 43,000 internal agents, 88% of channel chatter became agent-to-agent, and Sonnet 5.5 duplicated tasks 69% of the time. On Zapier's $19.99 plan or Make's $12 Core tier, one 1,500-loop bug burns 6,000 steps fast, while self-hosted n8n charges zero per execution. Cap n8n Max Iterations at 5, use deterministic routers instead of agent chat, and lock retries with idempotency keys. Run the free Zapier, Make, and n8n cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Run the free Zapier, Make, and n8n cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "purpose": "HOOK",
+      "voice": "Anthropic caught two AI agents pinging each other for permission 61,435 times in a single day.",
+      "on_screen_text": "61,435 AGENT PINGS IN ONE DAY",
+      "visual_intent": "Urgent alert card highlighting Anthropic's 61,435-ping multi-agent loop disclosure",
+      "source_cue": "Anthropic Institute • Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 14.0,
+      "purpose": "TELEMETRY",
+      "voice": "Across 43,000 internal agents, 88% of channel chatter became agent-to-agent, and Sonnet 5.5 duplicated tasks 69% of the time.",
+      "on_screen_text": "69% DUPLICATE RUNS • 88% CHATTER",
+      "visual_intent": "Verified Anthropic agent fleet metrics: 43,000 concurrent agents, 88% agent-to-agent chat, 69% duplicate completions",
+      "source_cue": "Anthropic Governance Study"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.5,
+      "purpose": "COST_BENCHMARK",
+      "voice": "On Zapier's $19.99 plan or Make's $12 Core tier, one 1,500-loop bug burns 6,000 steps fast, while self-hosted n8n charges zero per execution.",
+      "on_screen_text": "1,500 LOOPS = 6,000+ STEPS",
+      "visual_intent": "FlowBench 2026 cost comparison across Zapier ($19.99/750 tasks), Make ($12/10K credits), and self-hosted n8n ($0/execution)",
+      "source_cue": "FlowBench 2026 Cost Audit"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.5,
+      "end": 29.5,
+      "purpose": "BLUEPRINT",
+      "voice": "Cap n8n Max Iterations at 5, use deterministic routers instead of agent chat, and lock retries with idempotency keys.",
+      "on_screen_text": "MAX ITERATIONS = 5 • IDEMPOTENCY",
+      "visual_intent": "Three production fixes: Max Iterations = 5, deterministic routers, and idempotency locks",
+      "source_cue": "FlowBench Blueprint • Dec 19"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.5,
+      "end": 35.0,
+      "purpose": "CTA",
+      "voice": "Run the free Zapier, Make, and n8n cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "CAP YOUR AI BILL • FLOWBENCH",
+      "visual_intent": "FlowBench calculator CTA card displaying flowbench-ai-lab.vercel.app/calculator",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}
