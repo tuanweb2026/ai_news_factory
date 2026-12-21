@@ -1,0 +1,64 @@
+{
+  "status": "VERIFIED",
+  "story_id": "mit-verifies-openai-bsd-lean-proof-2026",
+  "verified_at": "2026-12-21T13:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 19, 2026, OpenAI added Family 386 to github.com/openai/math, produced by an unreleased internal model, claiming proofs of the weak Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q, finiteness of Tate-Shafarevich groups, and the elliptic-curve Riemann hypothesis.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://github.com/openai/math",
+        "https://raw.githubusercontent.com/openai/math/main/history.md"
+      ],
+      "notes": "Verified directly against openai/math history.md (December 19, 2026 entry)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "On December 20, 2026, MIT mathematician Andrew Sutherland independently checked Lean 4.34.1 proof exports on isolated machines across six challenges (BSD.lean, ShaFiniteness.lean, ShaAV.lean, FunctionFieldBSD.lean, TateDivisorsSurface.lean, and extracted EllipticRH.lean), with all 48 of 48 kernel checks passing under standard axioms.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://math.mit.edu/~drew/openai-bsd/"
+      ],
+      "notes": "Verified directly against Andrew Sutherland's MIT report updated 2026-12-20 22:42 UTC."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "The WeakBSD Lean closure (BSD and EllipticRH) imports 14,694 modules and contains 1,623,746 lines of code (2,266,284 code lines across all six challenges in 19,775 modules).",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://math.mit.edu/~drew/openai-bsd/"
+      ],
+      "notes": "Exact module and code line counts verified from MIT verification table."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "The rank proof over Q leaves the leading coefficient undetermined in general, and OpenAI describes its manuscripts as raw research data rather than peer-reviewed academic papers.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://raw.githubusercontent.com/openai/math/main/README.md",
+        "https://raw.githubusercontent.com/openai/math/main/history.md"
+      ],
+      "notes": "Explicit caveat stated in both OpenAI math README.md and history.md."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Andrew Sutherland (MIT)",
+      "url": "https://math.mit.edu/~drew/openai-bsd/",
+      "published_at": "2026-12-20",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "OpenAI Math Repository (Family 386)",
+      "url": "https://github.com/openai/math",
+      "published_at": "2026-12-19",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

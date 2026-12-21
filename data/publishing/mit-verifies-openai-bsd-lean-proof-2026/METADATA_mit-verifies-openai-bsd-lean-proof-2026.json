@@ -1,0 +1,20 @@
+{
+  "story_id": "mit-verifies-openai-bsd-lean-proof-2026",
+  "youtube_metadata": {
+    "title": "MIT Verifies OpenAI's 1.6M-Line AI Proof on $1M Millennium Problem #Shorts",
+    "description": "On December 19, 2026, OpenAI's unreleased internal model published Family 386 in github.com/openai/math, claiming proofs of the weak Birch and Swinnerton-Dyer rank conjecture over Q, finiteness of Tate-Shafarevich groups, and the elliptic-curve Riemann hypothesis.\n\nOn December 20, 2026, MIT mathematician Andrew Sutherland ran independent Lean 4.34.1 kernel verification on isolated machines:\n• 48 of 48 kernel checks passed across 6 challenges (using only standard axioms)\n• 14,694 modules and 1,623,746 lines of Lean code for WeakBSD + EllipticRH\n• Caveat: Leaves the leading Taylor coefficient open, and human peer review is still pending\n\nPrimary Sources:\n- MIT Verification (Andrew Sutherland): https://math.mit.edu/~drew/openai-bsd/\n- OpenAI Math Repository: https://github.com/openai/math",
+    "tags": [
+      "OpenAI",
+      "MIT",
+      "BirchSwinnertonDyer",
+      "Lean4",
+      "MillenniumProblem",
+      "AIMath",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

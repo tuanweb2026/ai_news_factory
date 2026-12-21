@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "mit-verifies-openai-bsd-lean-proof-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "1.62M LINES VERIFIED BY MIT",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://math.mit.edu/~drew/openai-bsd/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Andrew Sutherland (MIT)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "1.62M LINES VERIFIED BY MIT"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "shot_type": "details_card",
+      "visual_goal": "MILLENNIUM RANK CONJECTURE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://github.com/openai/math",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Math Repository (Family 386)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "MILLENNIUM RANK CONJECTURE"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "shot_type": "proof_card",
+      "visual_goal": "48 / 48 LEAN CHECKS PASSED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://math.mit.edu/~drew/openai-bsd/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Andrew Sutherland (MIT)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "48 / 48 LEAN CHECKS PASSED"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 27.5,
+      "shot_type": "caveat_card",
+      "visual_goal": "FORMAL PROOF • NOT PEER REVIEWED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://github.com/openai/math",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Math Repository"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "FORMAL PROOF • NOT PEER REVIEWED"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

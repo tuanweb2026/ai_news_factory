@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "mit-verifies-openai-bsd-lean-proof-2026",
+  "duration_target_seconds": 32.5,
+  "hook": "An MIT mathematician just verified an OpenAI AI proof spanning 1.6 million lines of Lean code.",
+  "spoken_script": "An MIT mathematician just verified an OpenAI AI proof spanning 1.6 million lines of Lean code. On December 19, an unreleased OpenAI model dropped proofs for the Birch and Swinnerton-Dyer rank conjecture on GitHub. MIT's Andrew Sutherland ran isolated Lean kernel checks across six challenges, and all 48 checks passed. Still, the weak rank proof leaves the leading coefficient open, and human peer review is not finished yet. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "An MIT mathematician just verified an OpenAI AI proof spanning 1.6 million lines of Lean code.",
+      "on_screen_text": "1.62M LINES VERIFIED BY MIT",
+      "visual_intent": "HOOK card: 1.62M LINES VERIFIED BY MIT",
+      "source_cue": "MIT • Dec 20, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "On December 19, an unreleased OpenAI model dropped proofs for the Birch and Swinnerton-Dyer rank conjecture on GitHub.",
+      "on_screen_text": "MILLENNIUM RANK CONJECTURE",
+      "visual_intent": "DETAILS card: MILLENNIUM RANK CONJECTURE",
+      "source_cue": "github.com/openai/math"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "PROOF",
+      "voice": "MIT's Andrew Sutherland ran isolated Lean kernel checks across six challenges, and all 48 checks passed.",
+      "on_screen_text": "48 / 48 LEAN CHECKS PASSED",
+      "visual_intent": "PROOF card: 48 / 48 LEAN CHECKS PASSED",
+      "source_cue": "math.mit.edu/~drew/openai-bsd"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 27.5,
+      "purpose": "CAVEAT",
+      "voice": "Still, the weak rank proof leaves the leading coefficient open, and human peer review is not finished yet.",
+      "on_screen_text": "FORMAL PROOF • NOT PEER REVIEWED",
+      "visual_intent": "CAVEAT card: FORMAL PROOF • NOT PEER REVIEWED",
+      "source_cue": "OpenAI Math Repo"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

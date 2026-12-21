@@ -1,19 +1,19 @@
 {
-  "collected_at": "2026-12-21T07:07:49.498850+00:00",
+  "collected_at": "2026-12-21T13:10:30.365046+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
   "total_views": 7376,
-  "video_count": 98,
-  "tracked_videos_count": 39,
+  "video_count": 100,
+  "tracked_videos_count": 46,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
       "title": "Anthropic Will Block Next Claude Opus From AI Pretraining Research #Shorts",
       "published_at": "2026-12-19T13:06:00Z",
       "privacy": "public",
-      "views": 1202,
-      "likes": 7,
+      "views": 1206,
+      "likes": 9,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -42,7 +42,7 @@
       "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
       "published_at": "2026-12-19T14:53:57Z",
       "privacy": "public",
-      "views": 314,
+      "views": 316,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
@@ -52,7 +52,7 @@
       "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
       "published_at": "2026-12-20T01:06:39Z",
       "privacy": "public",
-      "views": 220,
+      "views": 233,
       "likes": 5,
       "comments": 0,
       "has_flowbench_footer": true
@@ -62,7 +62,7 @@
       "title": "Anthropic's 61,435-Ping Agent Loop: Zapier vs Make vs n8n Cost #Shorts",
       "published_at": "2026-12-20T07:09:26Z",
       "privacy": "public",
-      "views": 170,
+      "views": 171,
       "likes": 0,
       "comments": 0,
       "has_flowbench_footer": true
@@ -102,7 +102,7 @@
       "title": "ElevenLabs Real Cost Per Minute: $0.21 vs $0.73 Trap #Shorts",
       "published_at": "2026-12-20T14:00:21Z",
       "privacy": "public",
-      "views": 100,
+      "views": 101,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
