@@ -1,0 +1,19 @@
+{
+  "story_id": "openai-codex-oversight-gap-51-percent-2026",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "youtube_metadata": {
+    "title": "OpenAI Study: Researchers Track Codex Agent Decisions Only 51% of the Time #Shorts",
+    "description": "OpenAI published 'Staying in the loop' on December 18, 2026, measuring how well its own researchers oversee Codex coding agents.\n\n\u2022 94 researchers answered 540 questions on recent Codex sessions\n\u2022 On critical decisions, researchers got the answer right only 51% of the time (vs 33% random chance)\n\u2022 Codex research-design decisions jumped 16x from April to November across 150,000 internal context windows\n\nPrimary Source:\n- OpenAI: https://openai.com/index/staying-in-the-loop/\n- CASRAI: https://casrai.org/",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "AIAgents",
+      "AISafety",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

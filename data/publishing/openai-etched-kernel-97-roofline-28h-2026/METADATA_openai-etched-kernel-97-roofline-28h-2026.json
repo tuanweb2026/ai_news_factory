@@ -1,0 +1,20 @@
+{
+  "story_id": "openai-etched-kernel-97-roofline-28h-2026",
+  "publish_at": "2026-12-23T13:00:00Z",
+  "youtube_metadata": {
+    "title": "OpenAI Models Write Custom Chip Kernel to 97% Peak Speed in 28 Hours #Shorts",
+    "description": "In a joint announcement on December 18, 2026, OpenAI and AI chip startup Etched demonstrated AI models writing a numerically accurate Kimi-K3 Gated MLA kernel from scratch for custom hardware absent from their training data.\n\n\u2022 Reached 97% of theoretical hardware roofline efficiency in just 28 hours\n\u2022 Boosted Kimi-K3-2.8T prefill throughput by 14.2% and DeepSeek-V3.1 decode by up to 116% at high concurrency\n\nPrimary Source:\n- OpenAI: https://openai.com/",
+    "tags": [
+      "OpenAI",
+      "Etched",
+      "AIChips",
+      "Hardware",
+      "CUDA",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

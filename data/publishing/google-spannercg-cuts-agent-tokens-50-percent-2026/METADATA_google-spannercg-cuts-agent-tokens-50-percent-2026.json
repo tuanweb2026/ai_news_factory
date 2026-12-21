@@ -1,0 +1,19 @@
+{
+  "story_id": "google-spannercg-cuts-agent-tokens-50-percent-2026",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "youtube_metadata": {
+    "title": "Google SpannerCG Cuts AI Coding Agent Token Spend by 50% #Shorts",
+    "description": "Google Cloud released SpannerCG (Spanner Code Graph) in December 2026 \u2014 an open-source code-graph indexer and MCP tool for AI coding agents.\n\n\u2022 Up to 50% fewer tokens consumed\n\u2022 Up to 65% fewer tool calls in Google's internal multi-file A/B tests\n\u2022 Works with coding agents like Claude Code, Google Antigravity, and OpenAI Codex\n\nPrimary Source:\n- Google Cloud Blog: https://cloud.google.com/blog",
+    "tags": [
+      "GoogleCloud",
+      "SpannerCG",
+      "MCP",
+      "CodingAgents",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

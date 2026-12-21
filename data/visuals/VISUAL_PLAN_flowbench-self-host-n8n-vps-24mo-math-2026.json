@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-self-host-n8n-vps-24mo-math-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "\u20ac1,200 VS $210.96 (24 MONTHS)",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs & FlowBench Pricing Audit"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "\u20ac1,200 VS $210.96 (24 MONTHS)"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "shot_type": "details_card",
+      "visual_goal": "CLOUD BILLS BY EXECUTION",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs & FlowBench Pricing Audit"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CLOUD BILLS BY EXECUTION"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "shot_type": "numbers_card",
+      "visual_goal": "FLAT VPS: $155 TO $210",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs & FlowBench Pricing Audit"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "FLAT VPS: $155 TO $210"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.0,
+      "shot_type": "caveat_card",
+      "visual_goal": "BACKUP .N8N + POSTGRESQL",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs & FlowBench Pricing Audit"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "BACKUP .N8N + POSTGRESQL"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.0,
+      "end": 33.0,
+      "shot_type": "cta_card",
+      "visual_goal": "FREE CALCULATOR \u2022 FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs & FlowBench Pricing Audit"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "FREE CALCULATOR \u2022 FLOWBENCH"
+    }
+  ]
+}

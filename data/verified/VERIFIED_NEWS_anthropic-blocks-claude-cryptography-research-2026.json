@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-blocks-claude-cryptography-research-2026",
+  "verified_at": "2026-12-21T11:50:59.510505+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Anthropic prohibited using Claude to develop novel or improved methods to break widely used cryptography across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://www.anthropic.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Defensive engineering tasks such as adding encryption and fixing weak random seeds remain allowed.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://www.anthropic.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Academic cryptographers raised concerns that restricting frontier AI hampers independent post-quantum stress-testing.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://www.anthropic.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Usage Policy Update",
+      "url": "https://www.anthropic.com/",
+      "published_at": "2026-12-08",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

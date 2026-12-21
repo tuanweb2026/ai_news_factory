@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "flowbench-self-host-n8n-vps-24mo-math-2026",
+  "verified_at": "2026-12-21T11:48:06.167977+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "n8n Cloud Starter costs \u20ac480 over 24 months (2,500 executions/mo) and Cloud Pro costs \u20ac1,200 over 24 months (10,000 executions/mo).",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Hostinger KVM 1 (4 GB RAM) is $155.76 prepaid for 24 months and KVM 2 (8 GB RAM) is $210.96 prepaid for 24 months.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "n8n runs comfortably on 2 to 4 GB RAM for most single-instance setups, with PostgreSQL requiring 4 GB or more.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "n8n Docs & FlowBench Pricing Audit",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

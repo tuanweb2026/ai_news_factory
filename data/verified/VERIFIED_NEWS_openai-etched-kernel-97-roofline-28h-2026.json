@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "openai-etched-kernel-97-roofline-28h-2026",
+  "verified_at": "2026-12-21T11:55:40.377556+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "OpenAI models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched's custom chip architecture, which was absent from training data.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Using measured performance feedback, the models reached 97% of hardware roofline efficiency in 28 hours.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "The same workflow improved Kimi-K3-2.8T prefill throughput by 14.2% and DeepSeek-V3.1 decode performance by up to 116% at high concurrency.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI & Etched Joint Release",
+      "url": "https://openai.com/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

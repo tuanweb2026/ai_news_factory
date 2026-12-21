@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "google-spannercg-cuts-agent-tokens-50-percent-2026",
+  "duration_target_seconds": 32.5,
+  "hook": "Google just cut AI coding agent token bills in half with one open-source tool.",
+  "spoken_script": "Google just cut AI coding agent token bills in half with one open-source tool. It's called SpannerCG \u2014 an open-source code-graph indexer and MCP server built for huge repositories. Instead of burning tokens on endless grep and find loops, agents query symbols and call paths straight from a graph. Google's internal A/B tests show up to 50 percent fewer tokens and 65 percent fewer tool calls. Track real AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Track real AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Google just cut AI coding agent token bills in half with one open-source tool.",
+      "on_screen_text": "50% FEWER AGENT TOKENS",
+      "visual_intent": "HOOK card: 50% FEWER AGENT TOKENS",
+      "source_cue": "Google Cloud \u2022 Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "It's called SpannerCG \u2014 an open-source code-graph indexer and MCP server built for huge repositories.",
+      "on_screen_text": "SPANNERCG \u2022 OPEN-SOURCE MCP",
+      "visual_intent": "DETAILS card: SPANNERCG \u2022 OPEN-SOURCE MCP",
+      "source_cue": "Google Cloud"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "MECHANISM",
+      "voice": "Instead of burning tokens on endless grep and find loops, agents query symbols and call paths straight from a graph.",
+      "on_screen_text": "GRAPH QUERY VS GREP LOOPS",
+      "visual_intent": "MECHANISM card: GRAPH QUERY VS GREP LOOPS",
+      "source_cue": "SpannerCG"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 27.5,
+      "purpose": "RESULTS",
+      "voice": "Google's internal A/B tests show up to 50 percent fewer tokens and 65 percent fewer tool calls.",
+      "on_screen_text": "\u221250% TOKENS \u2022 \u221265% CALLS",
+      "visual_intent": "RESULTS card: \u221250% TOKENS \u2022 \u221265% CALLS",
+      "source_cue": "Google A/B Test"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "purpose": "CTA",
+      "voice": "Track real AI tool costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "FREE CALCULATOR \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: FREE CALCULATOR \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

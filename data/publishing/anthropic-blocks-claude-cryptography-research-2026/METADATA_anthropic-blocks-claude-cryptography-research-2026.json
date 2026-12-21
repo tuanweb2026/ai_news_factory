@@ -1,0 +1,19 @@
+{
+  "story_id": "anthropic-blocks-claude-cryptography-research-2026",
+  "publish_at": "2026-12-22T13:00:00Z",
+  "youtube_metadata": {
+    "title": "Anthropic Bans Claude From Breaking Cryptography \u2014 Researchers Push Back #Shorts",
+    "description": "In December 2026, Anthropic updated its Usage Policy and live model safeguards to prohibit using Claude to develop novel methods to break widely used cryptography, including legacy and post-quantum systems.\n\n\u2022 Applies globally to all users across Claude Opus 5.5, Fable 5.2, and Mythos 5.2\n\u2022 Defensive tasks (adding encryption, fixing implementation bugs, replacing outdated ciphers) remain allowed\n\u2022 Academic cryptographers warn the ban limits independent testing of next-gen post-quantum defenses\n\nPrimary Sources:\n- Anthropic: https://www.anthropic.com/\n- Claude Usage Policy: https://claude.com/",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Cryptography",
+      "Cybersecurity",
+      "AISafety",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

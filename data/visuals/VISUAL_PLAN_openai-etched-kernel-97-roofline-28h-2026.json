@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "openai-etched-kernel-97-roofline-28h-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "97% PEAK SPEED IN 28 HOURS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI & Etched Joint Release"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "97% PEAK SPEED IN 28 HOURS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "shot_type": "details_card",
+      "visual_goal": "ZERO TRAINING DATA ON CHIP",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI & Etched Joint Release"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "ZERO TRAINING DATA ON CHIP"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 20.5,
+      "shot_type": "mechanism_card",
+      "visual_goal": "AUTOMATED KERNEL TUNING",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI & Etched Joint Release"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "AUTOMATED KERNEL TUNING"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.5,
+      "end": 27.5,
+      "shot_type": "impact_card",
+      "visual_goal": "UP TO +116% DECODE SPEED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI & Etched Joint Release"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "UP TO +116% DECODE SPEED"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS \u2022 FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI & Etched Joint Release"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS \u2022 FLOWBENCH"
+    }
+  ]
+}

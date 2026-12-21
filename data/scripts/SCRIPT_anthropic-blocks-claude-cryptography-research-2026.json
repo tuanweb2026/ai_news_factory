@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-blocks-claude-cryptography-research-2026",
+  "duration_target_seconds": 32.5,
+  "hook": "Anthropic just banned Claude users from doing cryptography-breaking research.",
+  "spoken_script": "Anthropic just banned Claude users from doing cryptography-breaking research. Live on Opus 5.5, Fable 5.2, and Mythos 5.2, Claude blocks novel attacks on both legacy and post-quantum encryption. Defensive work is still allowed: adding encryption, fixing weak random seeds, and upgrading outdated cipher suites. Now academic cryptographers warn the blanket ban slows independent defenders testing next-gen security. Compare frontier AI specs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare frontier AI specs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Anthropic just banned Claude users from doing cryptography-breaking research.",
+      "on_screen_text": "CLAUDE BLOCKS CRYPTANALYSIS",
+      "visual_intent": "HOOK card: CLAUDE BLOCKS CRYPTANALYSIS",
+      "source_cue": "Anthropic \u2022 Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "Live on Opus 5.5, Fable 5.2, and Mythos 5.2, Claude blocks novel attacks on both legacy and post-quantum encryption.",
+      "on_screen_text": "GLOBAL BAN \u2022 ALL USERS",
+      "visual_intent": "DETAILS card: GLOBAL BAN \u2022 ALL USERS",
+      "source_cue": "Claude Policy"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 20.5,
+      "purpose": "ALLOWED",
+      "voice": "Defensive work is still allowed: adding encryption, fixing weak random seeds, and upgrading outdated cipher suites.",
+      "on_screen_text": "DEFENSE OK \u2022 ATTACKS BLOCKED",
+      "visual_intent": "ALLOWED card: DEFENSE OK \u2022 ATTACKS BLOCKED",
+      "source_cue": "Anthropic"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.5,
+      "end": 27.5,
+      "purpose": "TRADEOFF",
+      "voice": "Now academic cryptographers warn the blanket ban slows independent defenders testing next-gen security.",
+      "on_screen_text": "DEFENDERS CAPPED TOO?",
+      "visual_intent": "TRADEOFF card: DEFENDERS CAPPED TOO?",
+      "source_cue": "Cybersecurity Debate"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "purpose": "CTA",
+      "voice": "Compare frontier AI specs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

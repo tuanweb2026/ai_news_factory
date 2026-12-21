@@ -1,0 +1,15 @@
+{
+  "job_id": "job-buffer-openai-etched-kernel",
+  "story_id": "openai-etched-kernel-97-roofline-28h-2026",
+  "status": "SCHEDULED",
+  "video_id": "6WULlGhhrno",
+  "video_url": "https://www.youtube.com/watch?v=6WULlGhhrno",
+  "shorts_url": "https://www.youtube.com/shorts/6WULlGhhrno",
+  "privacy_status": "scheduled",
+  "publish_at": "2026-12-23T13:00:00Z",
+  "publish_at_ict": "2026-12-23 20:00 ICT",
+  "title": "OpenAI Models Write Custom Chip Kernel to 97% Peak Speed in 28 Hours #Shorts",
+  "production_version": "unified_buffer_v1",
+  "master_file": "/Users/abc/Documents/Ai_NEWS_FACTORY/ai_news_factory/data/rendered/openai-etched-kernel-97-roofline-28h-2026/video/final.mp4",
+  "uploaded_at": "2026-12-21T18:59:55+0700"
+}

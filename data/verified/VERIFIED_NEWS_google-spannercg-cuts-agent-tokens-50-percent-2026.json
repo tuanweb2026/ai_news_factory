@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "google-spannercg-cuts-agent-tokens-50-percent-2026",
+  "verified_at": "2026-12-21T11:52:32.488060+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Google Cloud introduced SpannerCG, an open-source code-graph indexer and MCP tool for AI coding agents.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://cloud.google.com/blog"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "In Google's internal A/B tests across multi-file repositories, SpannerCG cut token usage by up to 50%.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://cloud.google.com/blog"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "It also reduced tool calls by up to 65% by replacing repeated grep and find loops with graph queries.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://cloud.google.com/blog"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Cloud (SpannerCG Release)",
+      "url": "https://cloud.google.com/blog",
+      "published_at": "2026-12-19",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

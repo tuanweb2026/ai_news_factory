@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "story_id": "openai-codex-oversight-gap-51-percent-2026",
+  "generated_at": "2026-12-21T11:48:01.632627+00:00",
+  "publish_authorized": true,
+  "blockers": [],
+  "scores": {
+    "factual": 10,
+    "visual": 10,
+    "editorial": 10,
+    "production": 10
+  },
+  "checks": [
+    {
+      "gate_id": "GATE-01",
+      "name": "ENGLISH_ONLY_POLICY",
+      "gate_name": "ENGLISH_ONLY_POLICY",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Clean English",
+      "notes": "Clean English",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-02",
+      "name": "SCHEMA_VALIDATION",
+      "gate_name": "SCHEMA_VALIDATION",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Schemas valid",
+      "notes": "Schemas valid",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-03",
+      "name": "FRESHNESS_WINDOW",
+      "gate_name": "FRESHNESS_WINDOW",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Source dates: ['2026-12-18']",
+      "notes": "Source dates: ['2026-12-18']",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-04",
+      "name": "FACT_ACCURACY_AND_CORROBORATION",
+      "gate_name": "FACT_ACCURACY_AND_CORROBORATION",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "3 supported claims",
+      "notes": "3 supported claims",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-05",
+      "name": "SCIENTIFIC_BOUNDARY_AND_SCRIPT",
+      "gate_name": "SCIENTIFIC_BOUNDARY_AND_SCRIPT",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "5 shots",
+      "notes": "5 shots",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-06",
+      "name": "VISUAL_TRUTH_AND_RIGHTS_CLEARANCE",
+      "gate_name": "VISUAL_TRUTH_AND_RIGHTS_CLEARANCE",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "5 shots with provenance",
+      "notes": "5 shots with provenance",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-07",
+      "name": "VOICE_POLICY_AND_RATE",
+      "gate_name": "VOICE_POLICY_AND_RATE",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "voice=en-US-AndrewNeural rate=+4%",
+      "notes": "voice=en-US-AndrewNeural rate=+4%",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-08",
+      "name": "WORD_BOUNDARY_CAPTION_SYNC",
+      "gate_name": "WORD_BOUNDARY_CAPTION_SYNC",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "94.7%",
+      "notes": "94.7%",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-09",
+      "name": "RENDER_MEDIA_SPECS",
+      "gate_name": "RENDER_MEDIA_SPECS",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "1080x1920 h264 32.12s",
+      "notes": "1080x1920 h264 32.12s",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-10",
+      "name": "AUDIO_LOUDNESS_LUFS",
+      "gate_name": "AUDIO_LOUDNESS_LUFS",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "-16.1 LUFS",
+      "notes": "-16.1 LUFS",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-11",
+      "name": "ASSET_VISUAL_RICHNESS",
+      "gate_name": "ASSET_VISUAL_RICHNESS",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "3 frames verified",
+      "notes": "3 frames verified",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-12",
+      "name": "RENDER_FRAME_INTEGRITY",
+      "gate_name": "RENDER_FRAME_INTEGRITY",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Zero decode errors",
+      "notes": "Zero decode errors",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-13",
+      "name": "YOUTUBE_METADATA_INTEGRITY",
+      "gate_name": "YOUTUBE_METADATA_INTEGRITY",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "len=82 | OpenAI Study: Researchers Track Codex Agent Decisions Only 51% of the Time #Shorts",
+      "notes": "len=82 | OpenAI Study: Researchers Track Codex Agent Decisions Only 51% of the Time #Shorts",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    },
+    {
+      "gate_id": "GATE-14",
+      "name": "DUPLICATE_UPLOAD_GUARD",
+      "gate_name": "DUPLICATE_UPLOAD_GUARD",
+      "status": "PASS",
+      "findings": "Compliant",
+      "evidence": "Unique story",
+      "notes": "Unique story",
+      "affected_artifacts": [],
+      "recommended_fix": null
+    }
+  ]
+}

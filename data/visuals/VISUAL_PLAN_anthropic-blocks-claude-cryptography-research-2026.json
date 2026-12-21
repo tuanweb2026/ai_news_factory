@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-blocks-claude-cryptography-research-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "CLAUDE BLOCKS CRYPTANALYSIS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Usage Policy Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CLAUDE BLOCKS CRYPTANALYSIS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "shot_type": "details_card",
+      "visual_goal": "GLOBAL BAN \u2022 ALL USERS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Usage Policy Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "GLOBAL BAN \u2022 ALL USERS"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 20.5,
+      "shot_type": "allowed_card",
+      "visual_goal": "DEFENSE OK \u2022 ATTACKS BLOCKED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Usage Policy Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "DEFENSE OK \u2022 ATTACKS BLOCKED"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.5,
+      "end": 27.5,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "DEFENDERS CAPPED TOO?",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Usage Policy Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "DEFENDERS CAPPED TOO?"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS \u2022 FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Usage Policy Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS \u2022 FLOWBENCH"
+    }
+  ]
+}

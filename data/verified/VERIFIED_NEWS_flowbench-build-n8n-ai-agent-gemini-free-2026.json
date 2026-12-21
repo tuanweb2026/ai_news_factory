@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "flowbench-build-n8n-ai-agent-gemini-free-2026",
+  "verified_at": "2026-12-21T11:54:06.130901+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "A starter n8n AI agent requires four nodes (Chat Trigger, AI Agent, Gemini Chat Model, Simple Memory) plus at least one tool such as Calculator.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://n8n.io/workflows/6270-build-your-first-ai-agent/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "A single chat message can trigger three to four model calls because the agent plans, calls a tool, and reads the result.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://n8n.io/workflows/6270-build-your-first-ai-agent/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Google's Gemini free tier uses submitted content to improve its products, so real customer data should stay off the free tier.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://n8n.io/workflows/6270-build-your-first-ai-agent/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "n8n Docs & Google AI Studio",
+      "url": "https://n8n.io/workflows/6270-build-your-first-ai-agent/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

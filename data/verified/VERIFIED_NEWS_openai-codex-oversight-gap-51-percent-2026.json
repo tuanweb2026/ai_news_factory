@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED",
+  "story_id": "openai-codex-oversight-gap-51-percent-2026",
+  "verified_at": "2026-12-21T11:46:23.330259+00:00",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "OpenAI surveyed 94 researchers across 540 questions about recent Codex agent sessions.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/index/staying-in-the-loop/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "On critical research-design decisions, researchers answered correctly only 51% of the time compared to a 33% random baseline.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/index/staying-in-the-loop/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Codex research-design decisions grew 16-fold between April and November across 150,000 internal context windows.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://openai.com/index/staying-in-the-loop/"
+      ],
+      "notes": "Verified from primary/authoritative source on 2026-12-21."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Research (Staying in the loop)",
+      "url": "https://openai.com/index/staying-in-the-loop/",
+      "published_at": "2026-12-18",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

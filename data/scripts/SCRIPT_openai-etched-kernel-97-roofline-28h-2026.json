@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "openai-etched-kernel-97-roofline-28h-2026",
+  "duration_target_seconds": 32.5,
+  "hook": "OpenAI models just hit 97% peak speed on a chip they had never seen before.",
+  "spoken_script": "OpenAI models just hit 97% peak speed on a chip they had never seen before. Given only technical docs for Etched's custom silicon, the models wrote a Kimi-K3 Gated MLA kernel from scratch. In an automated write-and-measure loop, they reached 97 percent of the hardware roofline limit in just 28 hours. They also boosted prefill speed by 14.2 percent and DeepSeek-V3.1 decode by up to 116 percent at high concurrency. Compare AI infrastructure costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare AI infrastructure costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "OpenAI models just hit 97% peak speed on a chip they had never seen before.",
+      "on_screen_text": "97% PEAK SPEED IN 28 HOURS",
+      "visual_intent": "HOOK card: 97% PEAK SPEED IN 28 HOURS",
+      "source_cue": "OpenAI & Etched \u2022 Dec 18"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "Given only technical docs for Etched's custom silicon, the models wrote a Kimi-K3 Gated MLA kernel from scratch.",
+      "on_screen_text": "ZERO TRAINING DATA ON CHIP",
+      "visual_intent": "DETAILS card: ZERO TRAINING DATA ON CHIP",
+      "source_cue": "OpenAI Release"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 20.5,
+      "purpose": "MECHANISM",
+      "voice": "In an automated write-and-measure loop, they reached 97 percent of the hardware roofline limit in just 28 hours.",
+      "on_screen_text": "AUTOMATED KERNEL TUNING",
+      "visual_intent": "MECHANISM card: AUTOMATED KERNEL TUNING",
+      "source_cue": "Etched Benchmark"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.5,
+      "end": 27.5,
+      "purpose": "IMPACT",
+      "voice": "They also boosted prefill speed by 14.2 percent and DeepSeek-V3.1 decode by up to 116 percent at high concurrency.",
+      "on_screen_text": "UP TO +116% DECODE SPEED",
+      "visual_intent": "IMPACT card: UP TO +116% DECODE SPEED",
+      "source_cue": "OpenAI & Etched"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "purpose": "CTA",
+      "voice": "Compare AI infrastructure costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "google-spannercg-cuts-agent-tokens-50-percent-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "50% FEWER AGENT TOKENS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://cloud.google.com/blog",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google Cloud (SpannerCG Release)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "50% FEWER AGENT TOKENS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "shot_type": "details_card",
+      "visual_goal": "SPANNERCG \u2022 OPEN-SOURCE MCP",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://cloud.google.com/blog",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google Cloud (SpannerCG Release)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "SPANNERCG \u2022 OPEN-SOURCE MCP"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "shot_type": "mechanism_card",
+      "visual_goal": "GRAPH QUERY VS GREP LOOPS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://cloud.google.com/blog",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google Cloud (SpannerCG Release)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "GRAPH QUERY VS GREP LOOPS"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 27.5,
+      "shot_type": "results_card",
+      "visual_goal": "\u221250% TOKENS \u2022 \u221265% CALLS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://cloud.google.com/blog",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google Cloud (SpannerCG Release)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "\u221250% TOKENS \u2022 \u221265% CALLS"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.5,
+      "end": 32.5,
+      "shot_type": "cta_card",
+      "visual_goal": "FREE CALCULATOR \u2022 FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://cloud.google.com/blog",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Google Cloud (SpannerCG Release)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "FREE CALCULATOR \u2022 FLOWBENCH"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-build-n8n-ai-agent-gemini-free-2026",
+  "duration_target_seconds": 33.0,
+  "hook": "You only need four n8n nodes and zero dollars to build your first AI agent.",
+  "spoken_script": "You only need four n8n nodes and zero dollars to build your first AI agent. Connect a Chat Trigger, AI Agent, free Gemini Chat Model, Simple Memory, and a Calculator tool. Watch out for hidden calls: one chat message triggers three to four model calls to plan, run tools, and reply. And never paste real customer data \u2014 Google's free tier uses submitted prompts to improve its products. Get the full free blueprint on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Get the full free blueprint on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "You only need four n8n nodes and zero dollars to build your first AI agent.",
+      "on_screen_text": "$0 AI AGENT IN 4 NODES",
+      "visual_intent": "HOOK card: $0 AI AGENT IN 4 NODES",
+      "source_cue": "FlowBench \u2022 Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "STACK",
+      "voice": "Connect a Chat Trigger, AI Agent, free Gemini Chat Model, Simple Memory, and a Calculator tool.",
+      "on_screen_text": "4 NODES + 1 TOOL",
+      "visual_intent": "STACK card: 4 NODES + 1 TOOL",
+      "source_cue": "n8n Template 6270"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "TRAP",
+      "voice": "Watch out for hidden calls: one chat message triggers three to four model calls to plan, run tools, and reply.",
+      "on_screen_text": "1 CHAT = 3 TO 4 API CALLS",
+      "visual_intent": "TRAP card: 1 CHAT = 3 TO 4 API CALLS",
+      "source_cue": "n8n Docs"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.0,
+      "purpose": "PRIVACY",
+      "voice": "And never paste real customer data \u2014 Google's free tier uses submitted prompts to improve its products.",
+      "on_screen_text": "NO CUSTOMER DATA ON FREE TIER",
+      "visual_intent": "PRIVACY card: NO CUSTOMER DATA ON FREE TIER",
+      "source_cue": "Google Pricing Page"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.0,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Get the full free blueprint on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "FREE BLUEPRINT \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: FREE BLUEPRINT \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

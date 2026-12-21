@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "openai-codex-oversight-gap-51-percent-2026",
+  "duration_target_seconds": 33.0,
+  "hook": "OpenAI's own researchers only tracked what their coding agents did 51% of the time.",
+  "spoken_script": "OpenAI's own researchers only tracked what their coding agents did 51% of the time. In a December 18 study of 94 researchers and 540 questions, random guessing scores 33 percent. Between April and November, Codex research-design decisions jumped 16x across 150,000 context windows. Yet researchers said not sure only 9 percent of the time, revealing a growing blind spot in oversight. Compare AI agent costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare AI agent costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "OpenAI's own researchers only tracked what their coding agents did 51% of the time.",
+      "on_screen_text": "51% HUMAN OVERSIGHT",
+      "visual_intent": "HOOK card: 51% HUMAN OVERSIGHT",
+      "source_cue": "OpenAI \u2022 Dec 18, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "In a December 18 study of 94 researchers and 540 questions, random guessing scores 33 percent.",
+      "on_screen_text": "94 RESEARCHERS \u2022 540 QUESTIONS",
+      "visual_intent": "DETAILS card: 94 RESEARCHERS \u2022 540 QUESTIONS",
+      "source_cue": "openai.com"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "WHY",
+      "voice": "Between April and November, Codex research-design decisions jumped 16x across 150,000 context windows.",
+      "on_screen_text": "16X MORE AGENT DECISIONS",
+      "visual_intent": "WHY card: 16X MORE AGENT DECISIONS",
+      "source_cue": "OpenAI Study"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.0,
+      "purpose": "TRADEOFF",
+      "voice": "Yet researchers said not sure only 9 percent of the time, revealing a growing blind spot in oversight.",
+      "on_screen_text": "CONFIDENT \u2022 BUT BLIND 49%",
+      "visual_intent": "TRADEOFF card: CONFIDENT \u2022 BUT BLIND 49%",
+      "source_cue": "OpenAI \u2022 Dec 2026"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.0,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Compare AI agent costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-self-host-n8n-vps-24mo-math-2026",
+  "duration_target_seconds": 33.0,
+  "hook": "Why pay \u20ac1,200 for hosted n8n when a flat VPS covers unlimited executions?",
+  "spoken_script": "Why pay \u20ac1,200 for hosted n8n when a flat VPS covers unlimited executions? Over 24 months, n8n Cloud Starter costs \u20ac480 and Cloud Pro costs \u20ac1,200 for ten thousand executions a month. On a 24-month VPS term, Hostinger KVM 1 with 4 gigabytes RAM is $155.76 prepaid, and KVM 2 with 8 gigabytes is $210.96. Just remember: always back up both PostgreSQL and your .n8n volume so you never lose saved credentials. Run the 24-month cost calculator free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Run the 24-month cost calculator free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Why pay \u20ac1,200 for hosted n8n when a flat VPS covers unlimited executions?",
+      "on_screen_text": "\u20ac1,200 VS $210.96 (24 MONTHS)",
+      "visual_intent": "HOOK card: \u20ac1,200 VS $210.96 (24 MONTHS)",
+      "source_cue": "FlowBench \u2022 Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "Over 24 months, n8n Cloud Starter costs \u20ac480 and Cloud Pro costs \u20ac1,200 for ten thousand executions a month.",
+      "on_screen_text": "CLOUD BILLS BY EXECUTION",
+      "visual_intent": "DETAILS card: CLOUD BILLS BY EXECUTION",
+      "source_cue": "n8n Pricing"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "NUMBERS",
+      "voice": "On a 24-month VPS term, Hostinger KVM 1 with 4 gigabytes RAM is $155.76 prepaid, and KVM 2 with 8 gigabytes is $210.96.",
+      "on_screen_text": "FLAT VPS: $155 TO $210",
+      "visual_intent": "NUMBERS card: FLAT VPS: $155 TO $210",
+      "source_cue": "Hostinger Pricing"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.0,
+      "purpose": "CAVEAT",
+      "voice": "Just remember: always back up both PostgreSQL and your .n8n volume so you never lose saved credentials.",
+      "on_screen_text": "BACKUP .N8N + POSTGRESQL",
+      "visual_intent": "CAVEAT card: BACKUP .N8N + POSTGRESQL",
+      "source_cue": "n8n Docs"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.0,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Run the 24-month cost calculator free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "FREE CALCULATOR \u2022 FLOWBENCH",
+      "visual_intent": "CTA card: FREE CALCULATOR \u2022 FLOWBENCH",
+      "source_cue": "FlowBench \u2022 @LidoAILab"
+    }
+  ]
+}

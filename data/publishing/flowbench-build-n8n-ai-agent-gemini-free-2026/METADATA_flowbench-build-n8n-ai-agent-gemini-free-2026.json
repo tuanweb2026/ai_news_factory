@@ -1,0 +1,19 @@
+{
+  "story_id": "flowbench-build-n8n-ai-agent-gemini-free-2026",
+  "publish_at": "2026-12-23T07:00:00Z",
+  "youtube_metadata": {
+    "title": "Build a Working n8n AI Agent for $0 (4 Nodes + Free Gemini Key) #Shorts",
+    "description": "You only need four connected nodes and one tool to build a working AI agent in n8n using a free Gemini API key.\n\n\u2022 Nodes: Chat Trigger, AI Agent, Gemini Chat Model, Simple Memory + Calculator tool\n\u2022 Warning: One chat message can trigger 3\u20134 model calls under the hood\n\u2022 Privacy rule: Google's free tier uses submitted content to improve products \u2014 never send real customer data\n\nFull Walkthrough:\n- https://flowbench-ai-lab.vercel.app/posts/build-first-ai-agent-n8n-gemini-free-tier-2026/\n- n8n Template: https://n8n.io/workflows/6270-build-your-first-ai-agent/",
+    "tags": [
+      "n8n",
+      "GeminiAPI",
+      "AIAgent",
+      "FreeAI",
+      "AIAutomation",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
