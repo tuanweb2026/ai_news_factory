@@ -1,18 +1,18 @@
 {
-  "collected_at": "2026-12-20T07:09:55.725689+00:00",
+  "collected_at": "2026-12-21T07:07:49.498850+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 3370,
-  "video_count": 96,
-  "tracked_videos_count": 38,
+  "total_views": 7376,
+  "video_count": 98,
+  "tracked_videos_count": 39,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
       "title": "Anthropic Will Block Next Claude Opus From AI Pretraining Research #Shorts",
       "published_at": "2026-12-19T13:06:00Z",
       "privacy": "public",
-      "views": 599,
+      "views": 1202,
       "likes": 7,
       "comments": 0,
       "has_flowbench_footer": true
@@ -22,8 +22,8 @@
       "title": "Anthropic Offers $100M to Test AI-Discovered Biology (Claude Conjectures) #Shorts",
       "published_at": "2026-12-19T01:33:31Z",
       "privacy": "public",
-      "views": 384,
-      "likes": 4,
+      "views": 714,
+      "likes": 3,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -32,8 +32,8 @@
       "title": "Zapier Costs $193+/mo for a $12 AI Workflow? (2026 Math) #Shorts",
       "published_at": "2026-12-18T23:18:54Z",
       "privacy": "public",
-      "views": 283,
-      "likes": 4,
+      "views": 460,
+      "likes": 3,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -42,8 +42,38 @@
       "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
       "published_at": "2026-12-19T14:53:57Z",
       "privacy": "public",
-      "views": 218,
+      "views": 314,
       "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "PejuaLHQ9os",
+      "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
+      "published_at": "2026-12-20T01:06:39Z",
+      "privacy": "public",
+      "views": 220,
+      "likes": 5,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "p5LHXPoWTY4",
+      "title": "Anthropic's 61,435-Ping Agent Loop: Zapier vs Make vs n8n Cost #Shorts",
+      "published_at": "2026-12-20T07:09:26Z",
+      "privacy": "public",
+      "views": 170,
+      "likes": 0,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "YLQMrRRnOCY",
+      "title": "Google Gemini Helium Matches Opus 5.5 at 1/3 the Cost ($1.50/1M) #Shorts",
+      "published_at": "2026-12-19T07:08:06Z",
+      "privacy": "public",
+      "views": 162,
+      "likes": 3,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -68,12 +98,12 @@
       "has_flowbench_footer": true
     },
     {
-      "video_id": "YLQMrRRnOCY",
-      "title": "Google Gemini Helium Matches Opus 5.5 at 1/3 the Cost ($1.50/1M) #Shorts",
-      "published_at": "2026-12-19T07:08:06Z",
+      "video_id": "16sHd13tqjI",
+      "title": "ElevenLabs Real Cost Per Minute: $0.21 vs $0.73 Trap #Shorts",
+      "published_at": "2026-12-20T14:00:21Z",
       "privacy": "public",
-      "views": 98,
-      "likes": 2,
+      "views": 100,
+      "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -123,36 +153,6 @@
       "published_at": "2026-09-28T11:13:57Z",
       "privacy": "public",
       "views": 61,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "PejuaLHQ9os",
-      "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
-      "published_at": "2026-12-20T01:06:39Z",
-      "privacy": "public",
-      "views": 60,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "daMg0g_oWVM",
-      "title": "UK Launches \u00a3100M AI Biosecurity Lab Backed by OpenAI & Anthropic #Shorts",
-      "published_at": "2026-10-25T10:09:27Z",
-      "privacy": "public",
-      "views": 59,
-      "likes": 2,
-      "comments": 1,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "0zs2ltaYDmg",
-      "title": "NVIDIA Buys Hugging Face for $12.9B: Open-Source AI Protected? #Shorts",
-      "published_at": "2026-10-03T23:56:28Z",
-      "privacy": "public",
-      "views": 50,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
