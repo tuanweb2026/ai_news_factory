@@ -1,18 +1,18 @@
 {
-  "collected_at": "2026-12-21T13:10:30.365046+00:00",
+  "collected_at": "2026-12-22T07:06:00.446428+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 7376,
-  "video_count": 100,
-  "tracked_videos_count": 46,
+  "total_views": 7604,
+  "video_count": 105,
+  "tracked_videos_count": 47,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
       "title": "Anthropic Will Block Next Claude Opus From AI Pretraining Research #Shorts",
       "published_at": "2026-12-19T13:06:00Z",
       "privacy": "public",
-      "views": 1206,
+      "views": 1209,
       "likes": 9,
       "comments": 0,
       "has_flowbench_footer": true
@@ -42,7 +42,7 @@
       "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
       "published_at": "2026-12-19T14:53:57Z",
       "privacy": "public",
-      "views": 316,
+      "views": 317,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
@@ -52,7 +52,7 @@
       "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
       "published_at": "2026-12-20T01:06:39Z",
       "privacy": "public",
-      "views": 233,
+      "views": 241,
       "likes": 5,
       "comments": 0,
       "has_flowbench_footer": true
@@ -128,6 +128,16 @@
       "has_flowbench_footer": true
     },
     {
+      "video_id": "rBy77wwx7Pk",
+      "title": "MIT Verifies OpenAI's 1.6M-Line AI Proof on $1M Millennium Problem #Shorts",
+      "published_at": "2026-12-21T13:10:32Z",
+      "privacy": "public",
+      "views": 82,
+      "likes": 0,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
       "video_id": "DwOAAWF_FOY",
       "title": "OpenAI Drops 722 AI Mathematical Proofs on GitHub #Shorts",
       "published_at": "2026-10-07T15:07:49Z",
@@ -143,16 +153,6 @@
       "published_at": "2026-10-05T08:36:05Z",
       "privacy": "public",
       "views": 66,
-      "likes": 1,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "uT7wAFH1LjA",
-      "title": "Meta Connect 2026: Muse AI Agent in Smart Glasses #Shorts",
-      "published_at": "2026-09-28T11:13:57Z",
-      "privacy": "public",
-      "views": 61,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true

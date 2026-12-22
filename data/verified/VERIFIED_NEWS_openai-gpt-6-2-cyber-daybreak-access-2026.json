@@ -1,0 +1,63 @@
+{
+  "status": "VERIFIED",
+  "story_id": "openai-gpt-6-2-cyber-daybreak-access-2026",
+  "verified_at": "2026-12-22T07:03:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 21, 2026, OpenAI introduced GPT-6.2 Cyber, its strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches, gated behind vetted organizational Daybreak Red access.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://openai.com/daybreak/access/"
+      ],
+      "notes": "Verified directly against OpenAI December 21, 2026 announcement and Daybreak access tier table (Standard and Daybreak Blue: Unavailable; Daybreak Red: Additional approval required)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "On ExploitBench Plus, GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than Gemini Titanium.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      ],
+      "notes": "Exact benchmark figures verified verbatim from OpenAI primary announcement."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "GPT-6.2 Cyber can identify vulnerabilities in compiled software and firmware without source code, patch binaries directly, and test fixes on physical devices or self-built emulators.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      ],
+      "notes": "Verified directly from OpenAI 'Scan what you ship' section."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "OpenAI co-founder Greg Brockman used GPT-6.2 Cyber during internal testing to discover exploitable vulnerability chains in a popular operating system and hardware security device, plus remotely exploitable flaws in a router and mobile phone.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      ],
+      "notes": "Verified directly from OpenAI internal qualitative testing report."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Announcement (GPT-6.2 Cyber)",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "published_at": "2026-12-21",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "OpenAI Daybreak Trusted Access",
+      "url": "https://openai.com/daybreak/access/",
+      "published_at": "2026-12-21",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

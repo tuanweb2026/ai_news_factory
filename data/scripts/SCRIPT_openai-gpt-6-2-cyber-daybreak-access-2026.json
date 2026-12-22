@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "openai-gpt-6-2-cyber-daybreak-access-2026",
+  "duration_target_seconds": 33.0,
+  "hook": "OpenAI just launched an exploit-finding AI so powerful the public cannot access it.",
+  "spoken_script": "OpenAI just launched an exploit-finding AI so powerful the public cannot access it. On December 21, OpenAI released GPT 6.2 Cyber, hitting 82.7 percent arbitrary code execution on ExploitBench Plus. It scans compiled binaries and router firmware without source code, beating Gemini Titanium at 63.5 percent with five times fewer tokens. Greg Brockman used it to find live phone and OS exploit chains, so OpenAI locked it behind vetted Daybreak Red access. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "OpenAI just launched an exploit-finding AI so powerful the public cannot access it.",
+      "on_screen_text": "PUBLIC BLOCKED • DAYBREAK RED ONLY",
+      "visual_intent": "HOOK card: PUBLIC BLOCKED • DAYBREAK RED ONLY",
+      "source_cue": "OpenAI • Dec 21, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 12.5,
+      "purpose": "DETAILS",
+      "voice": "On December 21, OpenAI released GPT 6.2 Cyber, hitting 82.7 percent arbitrary code execution on ExploitBench Plus.",
+      "on_screen_text": "82.7% EXPLOITBENCH PLUS",
+      "visual_intent": "DETAILS card: 82.7% EXPLOITBENCH PLUS",
+      "source_cue": "openai.com"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.5,
+      "end": 21.0,
+      "purpose": "WHY",
+      "voice": "It scans compiled binaries and router firmware without source code, beating Gemini Titanium at 63.5 percent with five times fewer tokens.",
+      "on_screen_text": "NO SOURCE CODE NEEDED",
+      "visual_intent": "WHY card: NO SOURCE CODE NEEDED",
+      "source_cue": "GPT-6.2 Cyber Release"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.0,
+      "purpose": "TRADEOFF",
+      "voice": "Greg Brockman used it to find live phone and OS exploit chains, so OpenAI locked it behind vetted Daybreak Red access.",
+      "on_screen_text": "VETTED DEFENDERS ONLY",
+      "visual_intent": "TRADEOFF card: VETTED DEFENDERS ONLY",
+      "source_cue": "openai.com/daybreak"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.0,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

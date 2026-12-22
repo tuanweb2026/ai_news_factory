@@ -1,0 +1,19 @@
+{
+  "story_id": "openai-gpt-6-2-cyber-daybreak-access-2026",
+  "youtube_metadata": {
+    "title": "OpenAI Locks GPT-6.2 Cyber Behind Vetted Daybreak Red Access #Shorts",
+    "description": "On December 21, 2026, OpenAI introduced GPT-6.2 Cyber — its strongest model for finding exploits, patching vulnerabilities, and red-teaming its own fixes — while gating access behind vetted Daybreak Red organizations.\n\n• 82.7% arbitrary code execution on ExploitBench Plus (vs 63.5% for Gemini Titanium and 36.5% for Mythos 5.2), using more than 5x fewer output tokens than Gemini Titanium\n• Analyzes compiled binaries and router firmware without source code and patches binaries directly\n• Unavailable on standard access and Daybreak Blue; requires Daybreak Red organizational vetting, MFA/SSO, and IP allowlisting\n\nPrimary Sources:\n- OpenAI Announcement: https://openai.com/index/introducing-gpt-6-2-cyber/\n- OpenAI Daybreak Access Tiers: https://openai.com/daybreak/access/",
+    "tags": [
+      "OpenAI",
+      "GPT62Cyber",
+      "Daybreak",
+      "Cybersecurity",
+      "AISafety",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
