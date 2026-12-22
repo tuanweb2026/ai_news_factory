@@ -1,0 +1,56 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-14-day-speed-limit-ai-self-improvement-2026",
+  "verified_at": "2026-12-22T13:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 21, 2026, Anthropic published results from its first 14-day waiting period pilot ('speed limit' on recursive self-improvement) after finishing training of internal frontier Model 8 on December 3, 2026.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "notes": "Verified directly from Anthropic's December 21, 2026 policy announcement ('Piloting a speed limit on AI self-improvement')."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Although Model 8 matched Model 7 on most early overall evaluations, it was slightly better at machine learning research and substantially better at writing AI chip kernels, prompting Anthropic to pause capabilities research for 14 days while permitting safety and alignment work.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "notes": "Verified directly from the 'Decision' and 'Operationalizing the waiting period into an internal policy' sections."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "During the 14-day waiting period, an estimated 0.3% of Model 8's compute usage went to the paused capabilities research (compute multipliers, training speedups, RL capability environments, and directing other models on them), down roughly 98% from 12% during the first 14 days of Model 7.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "notes": "Exact compute share figures (0.3% vs 12%, ~98% reduction) verified verbatim from 'Introduction' and 'Results from the pilot'."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "Anthropic enforced the 14-day pause through researcher attestations, a dedicated adjudication team answering over 95% of policy questions within 24 hours, and internal AI agents that flagged non-compliant tasks and told researchers to switch models.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "notes": "Verified directly from the 'Implementing the policy' section."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Policy Post (Piloting a speed limit on AI self-improvement)",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published_at": "2026-12-21",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

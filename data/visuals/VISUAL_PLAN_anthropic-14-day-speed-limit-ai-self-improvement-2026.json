@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-14-day-speed-limit-ai-self-improvement-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "shot_type": "hook_card",
+      "visual_goal": "SAFETY ALLOWED • SELF-TRAINING PAUSED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Policy Post (Piloting a speed limit on AI self-improvement)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "SAFETY ALLOWED • SELF-TRAINING PAUSED"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.5,
+      "shot_type": "details_card",
+      "visual_goal": "MODEL 8 • 14-DAY PAUSE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Policy Post (Piloting a speed limit on AI self-improvement)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "MODEL 8 • 14-DAY PAUSE"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.5,
+      "end": 21.5,
+      "shot_type": "why_card",
+      "visual_goal": "CHIP KERNELS TRIGGERED THE LOCK",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Policy Post (Piloting a speed limit on AI self-improvement)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CHIP KERNELS TRIGGERED THE LOCK"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 29.0,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "12% TO 0.3% CAPABILITIES USE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Policy Post (Piloting a speed limit on AI self-improvement)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "12% TO 0.3% CAPABILITIES USE"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.0,
+      "end": 34.0,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

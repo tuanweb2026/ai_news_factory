@@ -1,0 +1,19 @@
+{
+  "story_id": "anthropic-14-day-speed-limit-ai-self-improvement-2026",
+  "youtube_metadata": {
+    "title": "Anthropic Puts a 14-Day Speed Limit on AI Self-Improvement #Shorts",
+    "description": "On December 21, 2026, Anthropic published results from piloting a 14-day waiting period on its internal frontier Model 8 to slow recursive self-improvement (RSI).\n\n• Finished training Model 8 on December 3, 2026; stronger ML research and AI chip kernel writing triggered the 14-day pause\n• Capabilities research dropped to 0.3% of Model 8 compute usage — a ~98% reduction vs 12% for Model 7 — while safety and alignment work continued\n• Enforced using employee attestations and internal AI agents flagging non-compliant research tasks\n\nPrimary Source:\n- Anthropic Policy Post: https://www.anthropic.com/news/piloting-a-speed-limit",
+    "tags": [
+      "Anthropic",
+      "AISafety",
+      "RecursiveSelfImprovement",
+      "Model8",
+      "AINews",
+      "AIResearch",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

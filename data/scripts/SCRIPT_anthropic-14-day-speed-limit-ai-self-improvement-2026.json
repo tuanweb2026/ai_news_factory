@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-14-day-speed-limit-ai-self-improvement-2026",
+  "duration_target_seconds": 34.0,
+  "hook": "Anthropic just forced a 14-day speed limit to stop its newest AI from improving itself.",
+  "spoken_script": "Anthropic just forced a 14-day speed limit to stop its newest AI from improving itself. On December 21, Anthropic revealed it finished training Model 8 on December 3, then banned staff from using it to build smarter models. Model 8 jumped ahead at writing AI chip kernels, so Anthropic paused compute multiplier and RL capabilities work while allowing safety testing. Only 0.3 percent of compute went to capabilities research, down 98 percent from Model 7, enforced by AI agents policing researchers. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "purpose": "HOOK",
+      "voice": "Anthropic just forced a 14-day speed limit to stop its newest AI from improving itself.",
+      "on_screen_text": "SAFETY ALLOWED • SELF-TRAINING PAUSED",
+      "visual_intent": "HOOK card: SAFETY ALLOWED • SELF-TRAINING PAUSED",
+      "source_cue": "Anthropic • Dec 21, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.5,
+      "purpose": "DETAILS",
+      "voice": "On December 21, Anthropic revealed it finished training Model 8 on December 3, then banned staff from using it to build smarter models.",
+      "on_screen_text": "MODEL 8 • 14-DAY PAUSE",
+      "visual_intent": "DETAILS card: MODEL 8 • 14-DAY PAUSE",
+      "source_cue": "anthropic.com"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.5,
+      "end": 21.5,
+      "purpose": "WHY",
+      "voice": "Model 8 jumped ahead at writing AI chip kernels, so Anthropic paused compute multiplier and RL capabilities work while allowing safety testing.",
+      "on_screen_text": "CHIP KERNELS TRIGGERED THE LOCK",
+      "visual_intent": "WHY card: CHIP KERNELS TRIGGERED THE LOCK",
+      "source_cue": "Recursive Self-Improvement"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 29.0,
+      "purpose": "TRADEOFF",
+      "voice": "Only 0.3 percent of compute went to capabilities research, down 98 percent from Model 7, enforced by AI agents policing researchers.",
+      "on_screen_text": "12% TO 0.3% CAPABILITIES USE",
+      "visual_intent": "TRADEOFF card: 12% TO 0.3% CAPABILITIES USE",
+      "source_cue": "98% Drop vs Model 7"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.0,
+      "end": 34.0,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}
