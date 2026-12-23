@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "openai-control-room-safety-cases-41-pauses-2026",
+  "duration_target_seconds": 34.0,
+  "hook": "OpenAI just built a 35-second fail-closed kill switch after halting its frontier AI models 41 times.",
+  "spoken_script": "OpenAI just built a 35-second fail-closed kill switch after halting its frontier AI models 41 times. On December 22, OpenAI revealed Control Room, a gatekeeper that blocks any internal research run without an approved safety case. From September through November, OpenAI logged 41 model pauses across frontier training, including 33 monitoring failures and 8 behavior probes. If Control Room goes down or gets tampered with, all GPUs deny inference, after a six-week freeze on 10,000-agent swarms. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "purpose": "HOOK",
+      "voice": "OpenAI just built a 35-second fail-closed kill switch after halting its frontier AI models 41 times.",
+      "on_screen_text": "35s KILL SWITCH • 41 AI PAUSES",
+      "visual_intent": "HOOK card: 35s KILL SWITCH • 41 AI PAUSES",
+      "source_cue": "OpenAI • Dec 22, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.0,
+      "purpose": "DETAILS",
+      "voice": "On December 22, OpenAI revealed Control Room, a gatekeeper that blocks any internal research run without an approved safety case.",
+      "on_screen_text": "CONTROL ROOM BLOCKS UNAPPROVED RUNS",
+      "visual_intent": "DETAILS card: CONTROL ROOM BLOCKS UNAPPROVED RUNS",
+      "source_cue": "openai.com/index/control-room"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.0,
+      "end": 20.8,
+      "purpose": "WHY",
+      "voice": "From September through November, OpenAI logged 41 model pauses across frontier training, including 33 monitoring failures and 8 behavior probes.",
+      "on_screen_text": "33 MONITOR FAILS • 8 BEHAVIOR PROBES",
+      "visual_intent": "WHY card: 33 MONITOR FAILS • 8 BEHAVIOR PROBES",
+      "source_cue": "OpenAI Safety Cases Update"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.8,
+      "end": 28.8,
+      "purpose": "TRADEOFF",
+      "voice": "If Control Room goes down or gets tampered with, all GPUs deny inference, after a six-week freeze on 10,000-agent swarms.",
+      "on_screen_text": "FAIL-CLOSED • 6-WEEK SWARM FREEZE",
+      "visual_intent": "TRADEOFF card: FAIL-CLOSED • 6-WEEK SWARM FREEZE",
+      "source_cue": "10,000 Agents -> 64 Cap"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.8,
+      "end": 34.0,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

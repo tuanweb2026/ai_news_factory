@@ -1,0 +1,63 @@
+{
+  "status": "VERIFIED",
+  "story_id": "openai-control-room-safety-cases-41-pauses-2026",
+  "verified_at": "2026-12-23T01:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 22, 2026, OpenAI announced that every research job involving inference across its infrastructure must be covered by an approved safety case enforced automatically by Control Room.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://openai.com/index/openai-safety-cases-update/",
+        "https://openai.com/index/control-room/"
+      ],
+      "notes": "Verified directly from OpenAI's December 22, 2026 post 'An update on OpenAI's approach to safety cases' and the companion Control Room technical post."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Control Room sits in the inference layer, checks authorization on every inference request, fails closed by denying all inference requests if Control Room goes down or is tampered with, and halts model output within 35 seconds of a stop decision.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://openai.com/index/control-room/"
+      ],
+      "notes": "Exact 35-second stop lag and fail-closed inference-layer behavior verified verbatim from OpenAI's Control Room post."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "From September through November 2026, OpenAI documented at least 41 pauses in model output across mainline frontier reinforcement learning and post-training runs, with 33 caused by failures of monitoring or other controls and 8 from seven investigations into model behavior.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://openai.com/index/openai-safety-cases-update/"
+      ],
+      "notes": "Exact counts (41 pauses, 33 monitoring/control failures, 8 from seven behavior investigations) verified verbatim from 'Sharing a redacted safety case for our frontier reinforcement learning training run'."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "After running roughly 10,000 collaborating agents on September 8, 2026, OpenAI paused agent-fleet research for nearly six weeks (September 10 to October 20) before resuming with a 64-agent cap (later raised to 2,048), and published a redacted safety case for unreleased Internal Model 2 (IM2).",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://openai.com/index/openai-safety-cases-update/"
+      ],
+      "notes": "Verified directly from 'Pausing experiments with large teams of agents' and the IM2 safety case disclosure."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI — An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "published_at": "2026-12-22",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "OpenAI — Control Room: A central system to track and stop model workloads",
+      "url": "https://openai.com/index/control-room/",
+      "published_at": "2026-12-22",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

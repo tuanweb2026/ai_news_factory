@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "openai-control-room-safety-cases-41-pauses-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.5,
+      "shot_type": "hook_card",
+      "visual_goal": "35s KILL SWITCH • 41 AI PAUSES",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/control-room/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Control Room & Safety Cases Update (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "35s KILL SWITCH • 41 AI PAUSES"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.5,
+      "end": 13.0,
+      "shot_type": "details_card",
+      "visual_goal": "CONTROL ROOM BLOCKS UNAPPROVED RUNS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/control-room/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Control Room Technical Post"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CONTROL ROOM BLOCKS UNAPPROVED RUNS"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.0,
+      "end": 20.8,
+      "shot_type": "why_card",
+      "visual_goal": "33 MONITOR FAILS • 8 BEHAVIOR PROBES",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/openai-safety-cases-update/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Safety Cases Update (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "33 MONITOR FAILS • 8 BEHAVIOR PROBES"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.8,
+      "end": 28.8,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "FAIL-CLOSED • 6-WEEK SWARM FREEZE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/openai-safety-cases-update/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Safety Cases Update (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "FAIL-CLOSED • 6-WEEK SWARM FREEZE"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.8,
+      "end": 34.0,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}

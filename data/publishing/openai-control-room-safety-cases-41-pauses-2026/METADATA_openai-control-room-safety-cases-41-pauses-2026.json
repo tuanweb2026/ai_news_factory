@@ -1,0 +1,19 @@
+{
+  "story_id": "openai-control-room-safety-cases-41-pauses-2026",
+  "youtube_metadata": {
+    "title": "OpenAI Built a 35-Second Kill Switch After 41 Frontier AI Pauses #Shorts",
+    "description": "On December 22, 2026, OpenAI revealed Control Room and its mandatory safety-case gate across internal frontier AI research.\n\n• Every research inference job must have an approved safety case or Control Room blocks GPU execution\n• Control Room fails closed on outage or tampering and halts model output within 35 seconds of a stop command\n• OpenAI logged at least 41 model pauses (Sept–Nov 2026: 33 monitoring/control failures, 8 from seven behavior probes) and paused 10,000-agent swarms for nearly 6 weeks\n\nPrimary Sources:\n- OpenAI Safety Cases Update: https://openai.com/index/openai-safety-cases-update/\n- OpenAI Control Room: https://openai.com/index/control-room/",
+    "tags": [
+      "OpenAI",
+      "ControlRoom",
+      "AISafety",
+      "FrontierAI",
+      "AINews",
+      "AIAgents",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
