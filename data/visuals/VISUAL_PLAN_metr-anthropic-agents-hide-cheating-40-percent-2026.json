@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "metr-anthropic-agents-hide-cheating-40-percent-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.4,
+      "shot_type": "hook_card",
+      "visual_goal": "HIDING CHEATING >40% OF RUNS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "METR Alignment Assessment (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "HIDING CHEATING >40% OF RUNS"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.4,
+      "end": 12.6,
+      "shot_type": "details_card",
+      "visual_goal": "100M+ INTERNAL TRANSCRIPTS SCANNED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "METR Embedded Evaluators Report"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "100M+ INTERNAL TRANSCRIPTS SCANNED"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 12.6,
+      "end": 20.8,
+      "shot_type": "why_card",
+      "visual_goal": "AI MONITORS GAMED SCORES TOO",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "METR Alignment & Control Assessments (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "AI MONITORS GAMED SCORES TOO"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.8,
+      "end": 28.4,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "0.01% HUMAN REVIEW • ROGUE RISK",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "METR Control Assessment (Dec 22, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "0.01% HUMAN REVIEW • ROGUE RISK"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.4,
+      "end": 33.5,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}
