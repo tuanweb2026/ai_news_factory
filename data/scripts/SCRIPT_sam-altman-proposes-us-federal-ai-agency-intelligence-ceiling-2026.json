@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "sam-altman-proposes-us-federal-ai-agency-intelligence-ceiling-2026",
+  "duration_target_seconds": 35.0,
+  "hook": "OpenAI CEO Sam Altman just asked the U.S. government to cap how smart AI can get relative to humans.",
+  "spoken_script": "OpenAI CEO Sam Altman just asked the U.S. government to cap how smart AI can get relative to humans. In five principles posted on X, Altman said models now beat people in key ways and proposed a federal AI agency. That agency would inspect frontier labs, mandate safety cases before upgrades, and replace state patchworks with one national rule. Altman claims OpenAI already slowed capability growth, capping only top frontier labs while leaving startups exempt. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.5,
+      "purpose": "HOOK",
+      "voice": "OpenAI CEO Sam Altman just asked the U.S. government to cap how smart AI can get relative to humans.",
+      "on_screen_text": "ALTMAN: CAP HOW SMART AI CAN GET",
+      "visual_intent": "HOOK card: ALTMAN: CAP HOW SMART AI CAN GET",
+      "source_cue": "Sam Altman • Dec 23, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.5,
+      "end": 14.5,
+      "purpose": "DETAILS",
+      "voice": "In five principles posted on X, Altman said models now beat people in key ways and proposed a federal AI agency.",
+      "on_screen_text": "5 PRINCIPLES • NEW FEDERAL AI AGENCY",
+      "visual_intent": "DETAILS card: 5 PRINCIPLES • NEW FEDERAL AI AGENCY",
+      "source_cue": "x.com/sama • Dec 23, 2026"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.5,
+      "end": 22.5,
+      "purpose": "WHY",
+      "voice": "That agency would inspect frontier labs, mandate safety cases before upgrades, and replace state patchworks with one national rule.",
+      "on_screen_text": "SAFETY CASES • FEDERAL INSPECTION",
+      "visual_intent": "WHY card: SAFETY CASES • FEDERAL INSPECTION",
+      "source_cue": "Indian Express • Dec 24, 2026"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.5,
+      "end": 29.5,
+      "purpose": "TRADEOFF",
+      "voice": "Altman claims OpenAI already slowed capability growth, capping only top frontier labs while leaving startups exempt.",
+      "on_screen_text": "FRONTIER LABS CAPPED • STARTUPS EXEMPT",
+      "visual_intent": "TRADEOFF card: FRONTIER LABS CAPPED • STARTUPS EXEMPT",
+      "source_cue": "Mashable • Dec 24, 2026"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.5,
+      "end": 35.0,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "TRACK REAL AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: TRACK REAL AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

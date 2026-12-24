@@ -1,0 +1,74 @@
+{
+  "status": "VERIFIED",
+  "story_id": "sam-altman-proposes-us-federal-ai-agency-intelligence-ceiling-2026",
+  "verified_at": "2026-12-24T07:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 23, 2026, OpenAI CEO Sam Altman published five principles on X proposing a U.S. federal AI agency with a dual mandate to protect people from serious AI harms and ensure broad access to AI benefits, stating that models are now smarter than people in some important ways.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://x.com/sama/status/2135841878721589325",
+        "https://indianexpress.com/article/world/artificial-intelligence-sam-altman-openai-us-federal-agency-superintelligence-ai-regulation-11018938/",
+        "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation"
+      ],
+      "notes": "Verbatim quote and 5-principle federal agency framework corroborated across primary X post, Indian Express (Dec 24, 2026), and Mashable (Dec 24, 2026)."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Altman's third principle states that the proposed federal agency will eventually have to place limits on how smart AI can be relative to people to ensure people stay in control of the future, with limits allowed to rise over time as human capability increases.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://x.com/sama/status/2135841878721589325",
+        "https://indianexpress.com/article/world/artificial-intelligence-sam-altman-openai-us-federal-agency-superintelligence-ai-regulation-11018938/"
+      ],
+      "notes": "Verbatim Principle 3 quote confirmed in both primary post and Indian Express."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "The proposed framework calls for focusing exclusively on the handful of companies developing the most advanced systems capable of catastrophic harm, setting common capability limits with mandatory safety cases, granting federal inspection rights, and establishing a unified national framework over state-by-state rules.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://x.com/sama/status/2135841878721589325",
+        "https://indianexpress.com/article/world/artificial-intelligence-sam-altman-openai-us-federal-agency-superintelligence-ai-regulation-11018938/",
+        "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation"
+      ],
+      "notes": "Principles 1, 2, and 4 verified verbatim."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "Altman stated that OpenAI has, on its own initiative, substantially slowed the rate of its capability improvement to focus on safety and security.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://x.com/sama/status/2135841878721589325",
+        "https://indianexpress.com/article/world/artificial-intelligence-sam-altman-openai-us-federal-agency-superintelligence-ai-regulation-11018938/"
+      ],
+      "notes": "Direct statement from Altman's Dec 23, 2026 X thread corroborated in Dec 24 coverage."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sam Altman (@sama) on X — Five Principles for a Federal AI Agency",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "published_at": "2026-12-23",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "The Indian Express — Sam Altman proposes US federal agency, limits on AI capability",
+      "url": "https://indianexpress.com/article/world/artificial-intelligence-sam-altman-openai-us-federal-agency-superintelligence-ai-regulation-11018938/",
+      "published_at": "2026-12-24",
+      "role": "CORROBORATING"
+    },
+    {
+      "name": "Mashable — Sam Altman warns AI models smarter than people in important ways",
+      "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
+      "published_at": "2026-12-24",
+      "role": "CORROBORATING"
+    }
+  ],
+  "uncertainties": []
+}
