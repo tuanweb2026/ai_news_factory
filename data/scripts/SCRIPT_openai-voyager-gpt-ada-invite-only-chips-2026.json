@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "openai-voyager-gpt-ada-invite-only-chips-2026",
+  "duration_target_seconds": 33.5,
+  "hook": "OpenAI locked an unreleased model called GPT-Ada behind an invite-only program that designs computer chips from scratch.",
+  "spoken_script": "OpenAI locked an unreleased model called GPT-Ada behind an invite-only program that designs computer chips from scratch. On December 23, OpenAI expanded its Voyager showcase, revealing how GPT-Ada writes code to build editable 3D worlds and production systems for select partners like AMD and Shopify. Inside OpenAI, one engineer built a JavaScript engine in two days, while 90 percent of GPT-Ada's 64-bit RISC-V chip designs booted Linux at 5x baseline speed. SemiAnalysis-validated tests also show its GPU kernels could cut a 100 million dollar hardware bill to 28 million, while everyday builders remain locked out. Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.6,
+      "purpose": "HOOK",
+      "voice": "OpenAI locked an unreleased model called GPT-Ada behind an invite-only program that designs computer chips from scratch.",
+      "on_screen_text": "INVITE-ONLY GPT-ADA • PUBLIC LOCKED OUT",
+      "visual_intent": "HOOK card: INVITE-ONLY GPT-ADA • PUBLIC LOCKED OUT",
+      "source_cue": "OpenAI Voyager • Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.6,
+      "end": 13.4,
+      "purpose": "DETAILS",
+      "voice": "On December 23, OpenAI expanded its Voyager showcase, revealing how GPT-Ada writes code to build editable 3D worlds and production systems for select partners like AMD and Shopify.",
+      "on_screen_text": "VOYAGER PARTNERS • CHIPS TO 3D WORLDS",
+      "visual_intent": "DETAILS card: VOYAGER PARTNERS • CHIPS TO 3D WORLDS",
+      "source_cue": "openai.com • Dec 23, 2026"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.4,
+      "end": 21.8,
+      "purpose": "WHY",
+      "voice": "Inside OpenAI, one engineer built a JavaScript engine in two days, while 90 percent of GPT-Ada's 64-bit RISC-V chip designs booted Linux at 5x baseline speed.",
+      "on_screen_text": "90% BOOTED LINUX • 5.0X CPU THROUGHPUT",
+      "visual_intent": "WHY card: 90% BOOTED LINUX • 5.0X CPU THROUGHPUT",
+      "source_cue": "RISC-V Eval • 2-Day JS Engine"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.8,
+      "end": 29.0,
+      "purpose": "TRADEOFF",
+      "voice": "SemiAnalysis-validated tests also show its GPU kernels could cut a 100 million dollar hardware bill to 28 million, while everyday builders remain locked out.",
+      "on_screen_text": "$100M HARDWARE -> $28M VIA AI KERNELS",
+      "visual_intent": "TRADEOFF card: $100M HARDWARE -> $28M VIA AI KERNELS",
+      "source_cue": "SemiAnalysis • AgentX 1.0"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.0,
+      "end": 34.0,
+      "purpose": "CTA",
+      "voice": "Compare real AI model and workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "TRACK REAL AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: TRACK REAL AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

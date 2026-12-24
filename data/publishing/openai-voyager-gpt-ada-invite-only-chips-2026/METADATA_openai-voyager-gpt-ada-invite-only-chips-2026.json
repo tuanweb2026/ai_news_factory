@@ -1,0 +1,19 @@
+{
+  "story_id": "openai-voyager-gpt-ada-invite-only-chips-2026",
+  "youtube_metadata": {
+    "title": "OpenAI Locks Unreleased GPT-Ada Behind Invite-Only Voyager Program #Shorts",
+    "description": "On December 23, 2026, OpenAI expanded its invite-only Voyager showcase for GPT-Ada, an unreleased frontier model built for silicon design, GPU kernel tuning, and editable 3D simulation.\n\n• Access gap: Select corporate partners (AMD, Shopify, Epic Games, Higgsfield, Diode Computers) get Voyager access while general builders remain locked out\n• Chip design: 90% of GPT-Ada's from-scratch 64-bit RISC-V CPU cores booted Linux in simulation at 5.0x reference throughput (vs 2.1x for GPT-6.3 Astra)\n• Software & compute savings: One engineer built a production-bound JavaScript engine in 2 days; SemiAnalysis-validated kernel tests project cutting a $100M hardware bill to $28M\n\nPrimary Sources:\n- OpenAI Animating Worlds (Dec 23, 2026): https://openai.com/index/animating-worlds/\n- OpenAI Introducing Voyager: https://openai.com/index/voyager/\n- OpenAI GPT-Ada Physics (Dec 21, 2026): https://openai.com/index/gpt-ada-physics/",
+    "tags": [
+      "OpenAI",
+      "GPTAda",
+      "OpenAIVoyager",
+      "AIChips",
+      "RISCV",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

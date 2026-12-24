@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "openai-voyager-gpt-ada-invite-only-chips-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.6,
+      "shot_type": "hook_card",
+      "visual_goal": "INVITE-ONLY GPT-ADA • PUBLIC LOCKED OUT",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/voyager/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Voyager Program Announcement (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "INVITE-ONLY GPT-ADA • PUBLIC LOCKED OUT"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.6,
+      "end": 13.4,
+      "shot_type": "details_card",
+      "visual_goal": "VOYAGER PARTNERS • CHIPS TO 3D WORLDS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/animating-worlds/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI Animating Worlds Showcase (Dec 23, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "VOYAGER PARTNERS • CHIPS TO 3D WORLDS"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.4,
+      "end": 21.8,
+      "shot_type": "why_card",
+      "visual_goal": "90% BOOTED LINUX • 5.0X CPU THROUGHPUT",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/voyager/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI RISC-V CPU & Internal JS Engine Results"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "90% BOOTED LINUX • 5.0X CPU THROUGHPUT"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.8,
+      "end": 29.0,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "$100M HARDWARE -> $28M VIA AI KERNELS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://openai.com/index/voyager/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "OpenAI AgentX 1.0 Kernel Optimization (SemiAnalysis)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "$100M HARDWARE -> $28M VIA AI KERNELS"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.0,
+      "end": 34.0,
+      "shot_type": "cta_card",
+      "visual_goal": "TRACK REAL AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "TRACK REAL AI COSTS • FLOWBENCH"
+    }
+  ]
+}

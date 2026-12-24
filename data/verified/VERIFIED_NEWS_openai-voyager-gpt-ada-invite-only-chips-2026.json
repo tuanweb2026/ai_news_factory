@@ -1,0 +1,70 @@
+{
+  "status": "VERIFIED",
+  "story_id": "openai-voyager-gpt-ada-invite-only-chips-2026",
+  "verified_at": "2026-12-24T01:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "OpenAI introduced OpenAI Voyager, an invite-only partner program granting select companies and research organizations (including AMD, Shopify, Epic Games, Higgsfield, and Diode Computers) early access to its unreleased frontier model GPT-Ada.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://openai.com/index/voyager/",
+        "https://openai.com/index/animating-worlds/"
+      ],
+      "notes": "Verified directly on OpenAI's official Voyager announcement page and December 23, 2026 Animating Worlds follow-up."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "On December 23, 2026, OpenAI published Animating Worlds, demonstrating how GPT-Ada writes code and drives 3D physics simulations to create fully editable animated scenes and playable games.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://openai.com/index/animating-worlds/",
+        "https://openai.com/index/voyager/"
+      ],
+      "notes": "Publication date December 23, 2026 and GPT-Ada editable 3D/game workflow verified directly from openai.com/index/animating-worlds/."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Inside OpenAI, a single engineer used GPT-Ada to build a JavaScript engine in two days for production preparation, while in chip design 90% of GPT-Ada's from-scratch 64-bit RISC-V CPU cores booted Linux in simulation at 5.0x reference core throughput (versus 2.1x for GPT-6.3 Astra).",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://openai.com/index/voyager/"
+      ],
+      "notes": "Exact 2-day JS engine, 90% RISC-V pass rate, Linux boot, and 5.0x vs 2.1x throughput numbers verified verbatim on openai.com/index/voyager/."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "On the AgentX 1.0 GPU kernel optimization benchmark validated by SemiAnalysis, GPT-Ada's parallel agent workflow rewrote kernels on NVIDIA GB300 NVL72 and AMD Instinct MI355X, projected to cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://openai.com/index/voyager/"
+      ],
+      "notes": "Exact $100M to $28M SemiAnalysis-validated kernel optimization projection verified verbatim on openai.com/index/voyager/."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI — Animating Worlds (GPT-Ada in Voyager)",
+      "url": "https://openai.com/index/animating-worlds/",
+      "published_at": "2026-12-23",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "OpenAI — Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "published_at": "2026-12-21",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "OpenAI — GPT-Ada Helps Physicists Make Progress on Decades-Old Problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "published_at": "2026-12-21",
+      "role": "PRIMARY"
+    }
+  ],
+  "uncertainties": []
+}

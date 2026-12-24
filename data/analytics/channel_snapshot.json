@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-23T13:09:53.723706+00:00",
+  "collected_at": "2026-12-24T01:07:50.348184+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 7837,
-  "video_count": 115,
-  "tracked_videos_count": 50,
+  "total_views": 7870,
+  "video_count": 117,
+  "tracked_videos_count": 51,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
@@ -88,16 +88,6 @@
       "has_flowbench_footer": true
     },
     {
-      "video_id": "RCjjWXJTTDQ",
-      "title": "Anthropic Bans Claude From Breaking Cryptography \u2014 Researchers Push Back #Shorts",
-      "published_at": "2026-12-22T13:00:31Z",
-      "privacy": "public",
-      "views": 113,
-      "likes": 0,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
       "video_id": "4IZCc-lymgM",
       "title": "OpenAI Agents Generate Navier-Stokes Millennium Problem Proof #Shorts",
       "published_at": "2026-10-02T04:11:56Z",
@@ -154,6 +144,16 @@
       "privacy": "public",
       "views": 82,
       "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
+      "video_id": "RCjjWXJTTDQ",
+      "title": "Anthropic Bans Claude From Breaking Cryptography \u2014 Researchers Push Back #Shorts",
+      "published_at": "2026-12-22T13:00:31Z",
+      "privacy": "public",
+      "views": 81,
+      "likes": 0,
       "comments": 0,
       "has_flowbench_footer": true
     }
