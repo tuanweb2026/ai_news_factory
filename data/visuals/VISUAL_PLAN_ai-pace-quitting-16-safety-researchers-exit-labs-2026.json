@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "ai-pace-quitting-16-safety-researchers-exit-labs-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.8,
+      "shot_type": "hook_card",
+      "visual_goal": "16+ RESEARCHERS QUIT OVER AI SPEED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "TechCrunch Report on AI Pace-Quitting (Dec 25, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "16+ RESEARCHERS QUIT OVER AI SPEED"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.8,
+      "end": 14.5,
+      "shot_type": "details_card",
+      "visual_goal": "CLAUDE R&D SHARE: 1% TO 26%",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://x.com/gavinlweinberg/status/2130010968424157291",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Gavin Weinberg (@gavinlweinberg) Resignation Statement on X"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CLAUDE R&D SHARE: 1% TO 26%"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.5,
+      "end": 22.8,
+      "shot_type": "why_card",
+      "visual_goal": "LAB INSIDERS JOIN METR & ENCODE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://x.com/JoshAEngels/status/2098890712830169115",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Josh Engels (@JoshAEngels) Statement on X"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "LAB INSIDERS JOIN METR & ENCODE"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.8,
+      "end": 29.8,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "INSIDE: SPEED RACE • OUTSIDE: CAPS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Transformer News Analysis on Frontier Pacing (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "INSIDE: SPEED RACE • OUTSIDE: CAPS"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.8,
+      "end": 35.0,
+      "shot_type": "cta_card",
+      "visual_goal": "TRACK REAL AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "TRACK REAL AI COSTS • FLOWBENCH"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-24T07:10:47.346073+00:00",
+  "collected_at": "2026-12-26T07:07:37.219503+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 7870,
-  "video_count": 118,
-  "tracked_videos_count": 52,
+  "total_views": 7923,
+  "video_count": 119,
+  "tracked_videos_count": 53,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
@@ -52,7 +52,7 @@
       "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
       "published_at": "2026-12-20T01:06:39Z",
       "privacy": "public",
-      "views": 244,
+      "views": 246,
       "likes": 5,
       "comments": 0,
       "has_flowbench_footer": true
@@ -88,21 +88,21 @@
       "has_flowbench_footer": true
     },
     {
-      "video_id": "4IZCc-lymgM",
-      "title": "OpenAI Agents Generate Navier-Stokes Millennium Problem Proof #Shorts",
-      "published_at": "2026-10-02T04:11:56Z",
+      "video_id": "16sHd13tqjI",
+      "title": "ElevenLabs Real Cost Per Minute: $0.21 vs $0.73 Trap #Shorts",
+      "published_at": "2026-12-20T14:00:21Z",
       "privacy": "public",
-      "views": 105,
+      "views": 106,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
     },
     {
-      "video_id": "16sHd13tqjI",
-      "title": "ElevenLabs Real Cost Per Minute: $0.21 vs $0.73 Trap #Shorts",
-      "published_at": "2026-12-20T14:00:21Z",
+      "video_id": "4IZCc-lymgM",
+      "title": "OpenAI Agents Generate Navier-Stokes Millennium Problem Proof #Shorts",
+      "published_at": "2026-10-02T04:11:56Z",
       "privacy": "public",
-      "views": 102,
+      "views": 105,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true

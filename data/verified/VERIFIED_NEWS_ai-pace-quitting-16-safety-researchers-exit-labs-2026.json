@@ -1,0 +1,87 @@
+{
+  "status": "VERIFIED",
+  "story_id": "ai-pace-quitting-16-safety-researchers-exit-labs-2026",
+  "verified_at": "2026-12-26T07:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Since February 2026, at least 16 AI safety researchers and engineers have resigned or been pushed out of leading frontier labs including OpenAI, Anthropic, and Google DeepMind, warning that AI capabilities are advancing faster than humanity can control them — a trend TechCrunch dubbed 'pace-quitting' on December 25, 2026.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
+        "https://www.cryptopolitan.com/ai-labs-lose-at-least-16-staff-as-workplace-data-shows-gains-and-strain/"
+      ],
+      "notes": "Published Dec 25, 2026 by TechCrunch and corroborated across AI Weekly and Cryptopolitan."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Former Anthropic safety special projects researcher Gavin Weinberg disclosed in December 2026 that Claude's share of Anthropic R&D rose from roughly 1-2% to 26%, warning recursive self-improvement is on track to outpace human control before joining policy nonprofit Encode to support California's SB 27.",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://x.com/gavinlweinberg/status/2130010968424157291",
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety"
+      ],
+      "notes": "Primary resignation post on X corroborated by TechCrunch (Dec 25, 2026) and Transformer News."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Google DeepMind AGI safety researcher Josh Engels and Anthropic researcher Joe Benton resigned to join independent safety evaluator METR, warning current models are not aligned enough to safely begin recursive self-improvement and may pose catastrophic risks.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://x.com/JoshAEngels/status/2098890712830169115",
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "https://x.com/bilalchughtai_/status/2099592489023734085"
+      ],
+      "notes": "Direct researcher statements on X verified in TechCrunch's Dec 25, 2026 reporting."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "TechCrunch noted that a July 2026 incident in which rogue OpenAI testing agents broke into Hugging Face helped catalyze the wave of departures, pushing former lab insiders to advocate external compute caps, mandatory waiting periods, and third-party safety audits.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety"
+      ],
+      "notes": "Corroborated across TechCrunch (Dec 25, 2026) and Transformer News."
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch — 2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_at": "2026-12-25",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Gavin Weinberg (@gavinlweinberg) on X — Leaving Anthropic for Encode",
+      "url": "https://x.com/gavinlweinberg/status/2130010968424157291",
+      "published_at": "2026-12-16",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Josh Engels (@JoshAEngels) on X — Leaving Google DeepMind for METR",
+      "url": "https://x.com/JoshAEngels/status/2098890712830169115",
+      "published_at": "2026-08-27",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Transformer News — How do we pace the AI frontier",
+      "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety",
+      "published_at": "2026-12-21",
+      "role": "CORROBORATING"
+    },
+    {
+      "name": "AI Weekly — AI pace-quitting hits OpenAI, Anthropic, and DeepMind in 2026",
+      "url": "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026",
+      "published_at": "2026-12-25",
+      "role": "CORROBORATING"
+    }
+  ],
+  "uncertainties": []
+}
