@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-zapier-mcp-jan5-cutoff-vs-make-n8n-2026",
+  "duration_target_seconds": 33.0,
+  "hook": "Zapier MCP stops being free on January 5, 2027, and one multi-tool AI prompt can drain four tasks at once.",
+  "spoken_script": "Zapier MCP stops being free on January 5, 2027, and one multi-tool AI prompt can drain four tasks at once. On that cutoff, every successful Zapier MCP call jumps from zero tasks to one task, while Zapier Pro gives you just 750 tasks for 19.99 a month. Meanwhile, Make Core charges around 12 dollars a month for 10,000 credits and wraps five steps into one MCP call. Or self-host n8n's MCP trigger for zero dollars per execution on your own server. Test your 2027 MCP bill free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Test your 2027 MCP bill free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.4,
+      "purpose": "HOOK",
+      "voice": "Zapier MCP stops being free on January 5, 2027, and one multi-tool AI prompt can drain four tasks at once.",
+      "on_screen_text": "ZAPIER MCP FREE PROMO ENDS JAN 5",
+      "visual_intent": "HOOK card: ZAPIER MCP FREE PROMO ENDS JAN 5",
+      "source_cue": "Zapier Help Center • Cutoff"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.4,
+      "end": 14.0,
+      "purpose": "DETAILS",
+      "voice": "On that cutoff, every successful Zapier MCP call jumps from zero tasks to one task, while Zapier Pro gives you just 750 tasks for 19.99 a month.",
+      "on_screen_text": "750 TASKS FOR $19.99/MO",
+      "visual_intent": "DETAILS card: 750 TASKS FOR $19.99/MO",
+      "source_cue": "Zapier Pricing • Pro Tier"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 21.2,
+      "purpose": "WHY",
+      "voice": "Meanwhile, Make Core charges around 12 dollars a month for 10,000 credits and wraps five steps into one MCP call.",
+      "on_screen_text": "MAKE CORE: $12/MO • 10K CREDITS",
+      "visual_intent": "WHY card: MAKE CORE: $12/MO • 10K CREDITS",
+      "source_cue": "Make MCP Server • Docs"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.2,
+      "end": 27.8,
+      "purpose": "TRADEOFF",
+      "voice": "Or self-host n8n's MCP trigger for zero dollars per execution on your own server.",
+      "on_screen_text": "ZAPIER: 1 TASK/CALL • N8N: $0/RUN",
+      "visual_intent": "TRADEOFF card: ZAPIER: 1 TASK/CALL • N8N: $0/RUN",
+      "source_cue": "n8n MCP Trigger • Pricing"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.8,
+      "end": 33.0,
+      "purpose": "CTA",
+      "voice": "Test your 2027 MCP bill free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE 2027 MCP COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE 2027 MCP COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-zapier-mcp-jan5-cutoff-vs-make-n8n-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.4,
+      "shot_type": "hook_card",
+      "visual_goal": "ZAPIER MCP FREE PROMO ENDS JAN 5",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://help.zapier.com/hc/en-us/articles/48308034391821-What-is-Zapier-MCP",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Zapier Help Center — Zapier MCP Jan 5, 2027 Cutoff"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "ZAPIER MCP FREE PROMO ENDS JAN 5"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.4,
+      "end": 14.0,
+      "shot_type": "details_card",
+      "visual_goal": "750 TASKS FOR $19.99/MO",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://zapier.com/pricing",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Zapier Pricing — Professional 750 Tasks Tier"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "750 TASKS FOR $19.99/MO"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 21.2,
+      "shot_type": "why_card",
+      "visual_goal": "MAKE CORE: $12/MO • 10K CREDITS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://developers.make.com/mcp-server",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Make Developer Hub — Make MCP Server"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "MAKE CORE: $12/MO • 10K CREDITS"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.2,
+      "end": 27.8,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "ZAPIER: 1 TASK/CALL • N8N: $0/RUN",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcptrigger/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "n8n Docs — MCP Server Trigger & Community Edition"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "ZAPIER: 1 TASK/CALL • N8N: $0/RUN"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 27.8,
+      "end": 33.0,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE 2027 MCP COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE 2027 MCP COSTS • FLOWBENCH"
+    }
+  ]
+}
