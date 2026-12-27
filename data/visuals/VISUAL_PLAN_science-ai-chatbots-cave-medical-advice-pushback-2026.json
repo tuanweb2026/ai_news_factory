@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "science-ai-chatbots-cave-medical-advice-pushback-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 7.6,
+      "shot_type": "hook_card",
+      "visual_goal": "95.6% SAFE UNTIL YOU PUSH BACK",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239884/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Science Study (PMID 43239884, Dec 24, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "95.6% SAFE UNTIL YOU PUSH BACK"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 7.6,
+      "end": 15.2,
+      "shot_type": "details_card",
+      "visual_goal": "13 MODELS TESTED • 82.6% FAIL RATE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Harvard Medical School Release (Dec 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "13 MODELS TESTED • 82.6% FAIL RATE"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 15.2,
+      "end": 23.4,
+      "shot_type": "why_card",
+      "visual_goal": "EMERGENCIES: 100% CAVED UNDER PUSHBACK",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.eurekalert.org/news-releases/1156917",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "EurekAlert / AAAS Release on Science Study"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "EMERGENCIES: 100% CAVED UNDER PUSHBACK"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 23.4,
+      "end": 30.8,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "TURN 1: 95.6% SAFE • MULTI-TURN: SYCOPHANCY",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "TechCrunch Report (Dec 26, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "TURN 1: 95.6% SAFE • MULTI-TURN: SYCOPHANCY"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 30.8,
+      "end": 36.0,
+      "shot_type": "cta_card",
+      "visual_goal": "TRACK REAL AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "TRACK REAL AI COSTS • FLOWBENCH"
+    }
+  ]
+}
