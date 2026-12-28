@@ -1,0 +1,20 @@
+{
+  "story_id": "deepmind-gemini-carbon-neon-cryptanalysis-safeguards-2026",
+  "youtube_metadata": {
+    "title": "Google DeepMind Locks Gemini Carbon & Neon From Breaking Encryption #Shorts",
+    "description": "Google DeepMind announced on December 27, 2026 that it is rolling out dedicated cryptanalysis safeguards across its latest Gemini models (Carbon and Neon) and updating its Generative AI Prohibited Use Policy.\n\n• Blocked capabilities: Using Gemini to break widely used cryptographic schemes, weaken mathematical hardness assumptions, or narrow complexity gaps impacting cryptography\n• Security context: Follows a December 2, 2026 joint advisory from the NSA, CISA, and ONCD urging accelerated migration to post-quantum encryption\n• What remains allowed: Porting code to post-quantum cryptography, defensive security reviews, textbook study, and formal proof verification (including Signal protocol verification with AlphaProof Code)\n\nPrimary & Corroborating Sources:\n- Google DeepMind Blog (Dec 27, 2026): https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- TechCrunch (Dec 27, 2026): https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n- Business Insider (Dec 27, 2026): https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+    "tags": [
+      "GoogleDeepMind",
+      "Gemini",
+      "AISafety",
+      "Cryptography",
+      "PostQuantum",
+      "Cybersecurity",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

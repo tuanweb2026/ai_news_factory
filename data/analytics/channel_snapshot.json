@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-26T13:01:12.747548+00:00",
+  "collected_at": "2026-12-28T13:05:39.771665+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 7923,
-  "video_count": 120,
-  "tracked_videos_count": 53,
+  "total_views": 7944,
+  "video_count": 121,
+  "tracked_videos_count": 55,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
@@ -32,7 +32,7 @@
       "title": "Zapier Costs $193+/mo for a $12 AI Workflow? (2026 Math) #Shorts",
       "published_at": "2026-12-18T23:18:54Z",
       "privacy": "public",
-      "views": 460,
+      "views": 461,
       "likes": 3,
       "comments": 0,
       "has_flowbench_footer": true
@@ -42,7 +42,7 @@
       "title": "Google DeepMind Gemini Live Duplex 1: Full-Duplex AI That Sees & Talks Live #Shorts",
       "published_at": "2026-12-19T14:53:57Z",
       "privacy": "public",
-      "views": 317,
+      "views": 318,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
@@ -92,7 +92,7 @@
       "title": "ElevenLabs Real Cost Per Minute: $0.21 vs $0.73 Trap #Shorts",
       "published_at": "2026-12-20T14:00:21Z",
       "privacy": "public",
-      "views": 106,
+      "views": 108,
       "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
@@ -138,22 +138,22 @@
       "has_flowbench_footer": true
     },
     {
+      "video_id": "DwOAAWF_FOY",
+      "title": "OpenAI Drops 722 AI Mathematical Proofs on GitHub #Shorts",
+      "published_at": "2026-10-07T15:07:49Z",
+      "privacy": "public",
+      "views": 83,
+      "likes": 1,
+      "comments": 0,
+      "has_flowbench_footer": true
+    },
+    {
       "video_id": "RCjjWXJTTDQ",
       "title": "Anthropic Bans Claude From Breaking Cryptography \u2014 Researchers Push Back #Shorts",
       "published_at": "2026-12-22T13:00:31Z",
       "privacy": "public",
       "views": 82,
       "likes": 0,
-      "comments": 0,
-      "has_flowbench_footer": true
-    },
-    {
-      "video_id": "DwOAAWF_FOY",
-      "title": "OpenAI Drops 722 AI Mathematical Proofs on GitHub #Shorts",
-      "published_at": "2026-10-07T15:07:49Z",
-      "privacy": "public",
-      "views": 82,
-      "likes": 1,
       "comments": 0,
       "has_flowbench_footer": true
     }

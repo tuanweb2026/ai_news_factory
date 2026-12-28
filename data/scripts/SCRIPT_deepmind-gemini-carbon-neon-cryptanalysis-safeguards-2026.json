@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "deepmind-gemini-carbon-neon-cryptanalysis-safeguards-2026",
+  "duration_target_seconds": 34.0,
+  "hook": "Google DeepMind just locked its newest Gemini models, Carbon and Neon, from breaking internet encryption.",
+  "spoken_script": "Google DeepMind just locked its newest Gemini models, Carbon and Neon, from breaking internet encryption. On December 27, DeepMind rolled out dedicated cryptanalysis guardrails and updated its Prohibited Use Policy. AI cryptanalysis is advancing so fast that the NSA and CISA urged an urgent move to post-quantum encryption. Defenders can still use Gemini to port code to post-quantum crypto and verify proofs like Signal with AlphaProof Code. Compare frontier AI model and automation workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare frontier AI model and automation workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.4,
+      "purpose": "HOOK",
+      "voice": "Google DeepMind just locked its newest Gemini models, Carbon and Neon, from breaking internet encryption.",
+      "on_screen_text": "DEEPMIND LOCKS GEMINI ON CRYPTO",
+      "visual_intent": "HOOK card: DEEPMIND LOCKS GEMINI ON CRYPTO",
+      "source_cue": "DeepMind Blog • Dec 27, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.4,
+      "end": 13.4,
+      "purpose": "DETAILS",
+      "voice": "On December 27, DeepMind rolled out dedicated cryptanalysis guardrails and updated its Prohibited Use Policy.",
+      "on_screen_text": "CARBON & NEON BLOCK CRYPTO ATTACKS",
+      "visual_intent": "DETAILS card: CARBON & NEON BLOCK CRYPTO ATTACKS",
+      "source_cue": "Prohibited Use Policy • 2026"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.4,
+      "end": 20.6,
+      "purpose": "WHY",
+      "voice": "AI cryptanalysis is advancing so fast that the NSA and CISA urged an urgent move to post-quantum encryption.",
+      "on_screen_text": "NSA & CISA POST-QUANTUM WARNING",
+      "visual_intent": "WHY card: NSA & CISA POST-QUANTUM WARNING",
+      "source_cue": "NSA • CISA • Dec 2 Advisory"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 20.6,
+      "end": 28.2,
+      "purpose": "TRADEOFF",
+      "voice": "Defenders can still use Gemini to port code to post-quantum crypto and verify proofs like Signal with AlphaProof Code.",
+      "on_screen_text": "DEFENSE ALLOWED • ATTACKS BLOCKED",
+      "visual_intent": "TRADEOFF card: DEFENSE ALLOWED • ATTACKS BLOCKED",
+      "source_cue": "TechCrunch • Dec 27, 2026"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.2,
+      "end": 34.0,
+      "purpose": "CTA",
+      "voice": "Compare frontier AI model and automation workflow costs free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE 2026 AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE 2026 AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

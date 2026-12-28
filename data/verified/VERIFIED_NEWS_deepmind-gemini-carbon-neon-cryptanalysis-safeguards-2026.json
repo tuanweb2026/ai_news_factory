@@ -1,0 +1,72 @@
+{
+  "status": "VERIFIED",
+  "story_id": "deepmind-gemini-carbon-neon-cryptanalysis-safeguards-2026",
+  "verified_at": "2026-12-28T13:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 27, 2026, Google DeepMind announced it has started rolling out dedicated cryptanalysis safeguards on its latest Gemini models, Carbon and Neon, to prevent using Gemini to break widely used cryptographic schemes, weaken underlying hardness assumptions, or narrow computational complexity gaps affecting cryptography.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12"
+      ],
+      "notes": "Verified directly from Google DeepMind's official December 27, 2026 blog post and corroborated by TechCrunch and Business Insider."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Google DeepMind stated it is updating its Generative AI Prohibited Use Policy to explicitly prohibit using its models to reduce the security of widely used cryptography, consistent with existing bans on cyberattacks and CBRN misuse.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ],
+      "notes": "Directly stated in the Google DeepMind announcement and TechCrunch report."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Google DeepMind linked the policy and safeguard rollout to accelerating AI-driven cryptanalysis risks and a December 2, 2026 joint advisory from the NSA, CISA, and the Office of the National Cyber Director urging accelerated migration to post-quantum encryption, noting Google joined seven other AI labs and internet companies in supporting the transition.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "notes": "Verified directly against the primary Google DeepMind announcement."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "Google DeepMind confirmed defenders can still use Gemini to port code to post-quantum cryptography, run defensive security reviews, study textbook cryptography and cryptanalysis, and check mathematical proofs such as formal verification of the Signal protocol with AlphaProof Code.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ],
+      "notes": "Defensive and academic exceptions verified directly in the Google DeepMind post."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google DeepMind — Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "TechCrunch — Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-27",
+      "role": "CORROBORATING"
+    },
+    {
+      "name": "Business Insider — Google Gemini cryptography research restrictions",
+      "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+      "published_at": "2026-12-27",
+      "role": "CORROBORATING"
+    }
+  ],
+  "uncertainties": []
+}
