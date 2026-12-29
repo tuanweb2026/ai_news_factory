@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-make-dec-credit-hike-vs-zapier-5x-n8n-byok-2026",
+  "duration_target_seconds": 33.5,
+  "hook": "Your AI automation bill may have just jumped up to 4x without changing a single workflow.",
+  "spoken_script": "Your AI automation bill may have just jumped up to 4x without changing a single workflow. On December 10, Make moved its Large AI Provider tier onto GPT-6.1 Terra, jumping a standard run from 6 to 20 credits and adding a 10-credit search fee. Meanwhile, Zapier defaults new paid AI steps to its 5x Premium tier, turning a two-tool agent run into 15 Zapier tasks. Bringing your own API key cuts Zapier back to 1x, drops Make to 3 credits per run, and self-hosted n8n charges zero execution fees. Plug your monthly runs into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Plug your monthly runs into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "purpose": "HOOK",
+      "voice": "Your AI automation bill may have just jumped up to 4x without changing a single workflow.",
+      "on_screen_text": "AI CREDITS JUMPED UP TO 4X",
+      "visual_intent": "HOOK card: AI CREDITS JUMPED UP TO 4X",
+      "source_cue": "Make & Zapier • Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 13.0,
+      "purpose": "DETAILS",
+      "voice": "On December 10, Make moved its Large AI Provider tier onto GPT-6.1 Terra, jumping a standard run from 6 to 20 credits and adding a 10-credit search fee.",
+      "on_screen_text": "MAKE: 6 → 20 CREDITS + 10 FEE",
+      "visual_intent": "DETAILS card: MAKE: 6 → 20 CREDITS + 10 FEE",
+      "source_cue": "help.make.com • Dec 10, 2026"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.0,
+      "end": 21.0,
+      "purpose": "TRAP",
+      "voice": "Meanwhile, Zapier defaults new paid AI steps to its 5x Premium tier, turning a two-tool agent run into 15 Zapier tasks.",
+      "on_screen_text": "ZAPIER: 5X DEFAULT = 15 TASKS",
+      "visual_intent": "TRAP card: ZAPIER: 5X DEFAULT = 15 TASKS",
+      "source_cue": "help.zapier.com • Dec 10, 2026"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.5,
+      "purpose": "SOLUTION",
+      "voice": "Bringing your own API key cuts Zapier back to 1x, drops Make to 3 credits per run, and self-hosted n8n charges zero execution fees.",
+      "on_screen_text": "BYOK: MAKE 3 CREDITS • N8N $0",
+      "visual_intent": "SOLUTION card: BYOK: MAKE 3 CREDITS • N8N $0",
+      "source_cue": "FlowBench Dec 28 Benchmark"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.5,
+      "purpose": "CTA",
+      "voice": "Plug your monthly runs into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE AI COSTS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE AI COSTS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

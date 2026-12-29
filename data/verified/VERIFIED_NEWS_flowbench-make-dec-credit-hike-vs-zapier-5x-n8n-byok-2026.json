@@ -1,0 +1,73 @@
+{
+  "status": "VERIFIED",
+  "story_id": "flowbench-make-dec-credit-hike-vs-zapier-5x-n8n-byok-2026",
+  "verified_at": "2026-12-29T13:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 10, 2026, Make replaced retired OpenAI models in Make AI Provider, moving Large-tier runs from gpt-5-mini to gpt-6.1-terra (2.5x to 4x more credits up to 272,000 input tokens, jumping a 14,000-input / 750-output token run from about 6 credits to about 20 credits).",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+        "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/"
+      ],
+      "notes": "Confirmed verbatim in Make's official December 10, 2026 release notes."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Make AI Web Search added a flat 10-credit search charge per module per run on December 10, 2026, increasing short lookups (~4,600 input and 240 output tokens) from about 5 credits to about 11 credits.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+        "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/"
+      ],
+      "notes": "Confirmed verbatim in Make's official Help Center documentation."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Zapier's AI by Zapier model tier pricing (updated December 10, 2026) defaults new steps on paid plans to the 5x Premium multiplier, where Tasks = (1 x model rate) + (tool calls x model rate), so a 2-tool-call step consumes 15 Zapier tasks per run.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://help.zapier.com/hc/en-us/articles/46425475442829-AI-by-Zapier-model-tier-pricing",
+        "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/"
+      ],
+      "notes": "Confirmed directly on Zapier Help Center article 46425475442829."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "Bringing Your Own API Key (BYOK) cuts Zapier AI steps from 5x to 1x (3 tasks for a 2-tool run), exempts Make scenarios from Make AI Provider markups (3 credits for 1 AI step + 2 tool modules), and self-hosted n8n on a Docker VPS charges $0 per execution plus direct API tokens.",
+      "status": "SUPPORTED",
+      "confidence": 0.96,
+      "sources": [
+        "https://help.zapier.com/hc/en-us/articles/46425475442829-AI-by-Zapier-model-tier-pricing",
+        "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+        "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/"
+      ],
+      "notes": "Verified across Zapier BYOK 1x table, Make BYOK exemption note, and FlowBench Dec 28 benchmark."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FlowBench by Lido AI Lab — Make Dec 2026 AI Credit Hike vs Zapier 5x vs n8n BYOK",
+      "url": "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/",
+      "published_at": "2026-12-28",
+      "role": "PRIMARY_BENCHMARK"
+    },
+    {
+      "name": "Make Help Center — Make AI credit usage and models update on Dec 10",
+      "url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+      "published_at": "2026-12-10",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Zapier Help Center — AI by Zapier model tier pricing",
+      "url": "https://help.zapier.com/hc/en-us/articles/46425475442829-AI-by-Zapier-model-tier-pricing",
+      "published_at": "2026-12-10",
+      "role": "PRIMARY_DOCUMENTATION"
+    }
+  ],
+  "uncertainties": []
+}

@@ -1,0 +1,20 @@
+{
+  "story_id": "flowbench-make-dec-credit-hike-vs-zapier-5x-n8n-byok-2026",
+  "youtube_metadata": {
+    "title": "Make Hiked AI Credits Up to 4x — Zapier 5x vs n8n BYOK Math #Shorts",
+    "description": "Did your AI automation bill jump in December 2026? Both Make and Zapier updated built-in AI pricing on December 10, 2026:\n\n• Make AI Provider Large (gpt-5-mini to gpt-6.1-terra): 2.5x to 4x higher credit burn (a 14K input / 750 output run jumped from ~6 to ~20 credits) + a flat 10-credit fee per Make AI Web Search run\n• Zapier AI by Zapier: New paid steps default to the 5x Premium tier — turning a 2-tool-call run into 15 Zapier tasks ((1 x 5) + (2 x 5))\n• Bring Your Own Key (BYOK): Cuts Zapier back to 1x (3 tasks), drops Make to 3 credits/run, and self-hosted n8n charges $0 execution fees\n\nFull Benchmark & Sources:\n- FlowBench Benchmark (Dec 28, 2026): https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/\n- Make Help Center: https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10\n- Zapier Help Center: https://help.zapier.com/hc/en-us/articles/46425475442829-AI-by-Zapier-model-tier-pricing",
+    "tags": [
+      "Make",
+      "Zapier",
+      "n8n",
+      "AIAutomation",
+      "BYOK",
+      "AICost",
+      "WorkflowAutomation",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

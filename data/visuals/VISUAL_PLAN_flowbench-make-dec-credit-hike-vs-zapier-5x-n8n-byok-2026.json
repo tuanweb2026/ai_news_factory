@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-make-dec-credit-hike-vs-zapier-5x-n8n-byok-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.0,
+      "shot_type": "hook_card",
+      "visual_goal": "AI CREDITS JUMPED UP TO 4X",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab — Dec 2026 AI Cost Benchmark"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "AI CREDITS JUMPED UP TO 4X"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.0,
+      "end": 13.0,
+      "shot_type": "details_card",
+      "visual_goal": "MAKE: 6 → 20 CREDITS + 10 FEE",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Make Help Center — Dec 10, 2026 AI Credit & Model Update"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "MAKE: 6 → 20 CREDITS + 10 FEE"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.0,
+      "end": 21.0,
+      "shot_type": "trap_card",
+      "visual_goal": "ZAPIER: 5X DEFAULT = 15 TASKS",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://help.zapier.com/hc/en-us/articles/46425475442829-AI-by-Zapier-model-tier-pricing",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Zapier Help Center — AI by Zapier Model Tier Pricing (Dec 10, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "ZAPIER: 5X DEFAULT = 15 TASKS"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.0,
+      "end": 28.5,
+      "shot_type": "solution_card",
+      "visual_goal": "BYOK: MAKE 3 CREDITS • N8N $0",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/posts/make-ai-credit-update-vs-zapier-5x-vs-n8n-byok-2026/",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab — Make vs Zapier vs n8n BYOK Math"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "BYOK: MAKE 3 CREDITS • N8N $0"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 28.5,
+      "end": 33.5,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE AI COSTS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE AI COSTS • FLOWBENCH"
+    }
+  ]
+}
