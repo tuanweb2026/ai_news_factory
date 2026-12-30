@@ -1,0 +1,21 @@
+{
+  "story_id": "flowbench-activepieces-vs-n8n-vs-make-2027-pricing-mcp",
+  "youtube_metadata": {
+    "title": "Activepieces vs n8n vs Make (2027): MIT $0 Self-Host vs $12-$54 Cost Math #Shorts",
+    "description": "Same 5-step AI workflow, 10,000 runs/month — massive 2027 cost gap between Make, Activepieces, and n8n:\n\n• Make Core ($12/mo yearly, 10K credits): Bills per module step — 10,000 5-step runs burn 50,000 credits (~$53-$60/mo)\n• Activepieces Plus ($20/mo, 10K flow-run credits): 1 credit per standard flow run + 770+ MCP tools + MIT-licensed Community Edition\n• n8n Cloud Starter (€20/mo, 2,500 whole-workflow executions; Pro €50/mo for 10K) — or self-host n8n / Activepieces on a $6.49/mo promo VPS for $0 execution fees\n\nFull 2027 Benchmark & Sources:\n- FlowBench Benchmark (Dec 29, 2026): https://flowbench-ai-lab.vercel.app/posts/activepieces-vs-n8n-vs-make-pricing-mcp-2027/\n- Activepieces Pricing & MCP: https://www.activepieces.com/pricing | https://www.activepieces.com/mcp\n- n8n Pricing: https://n8n.io/pricing/\n- Make Pricing: https://www.make.com/en/pricing\n- Hostinger Self-Hosted VPS: https://www.hostinger.com/self-hosted-n8n",
+    "tags": [
+      "Activepieces",
+      "n8n",
+      "Make",
+      "MCP",
+      "AIAutomation",
+      "WorkflowAutomation",
+      "AICost",
+      "SelfHosted",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}

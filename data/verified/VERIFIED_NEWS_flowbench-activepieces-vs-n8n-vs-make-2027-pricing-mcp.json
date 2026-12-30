@@ -1,0 +1,81 @@
+{
+  "status": "VERIFIED",
+  "story_id": "flowbench-activepieces-vs-n8n-vs-make-2027-pricing-mcp",
+  "verified_at": "2026-12-30T13:02:30Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Make Core starts at $12/month billed yearly for 10,000 credits, but meters almost every executed action module at 1 credit, scaling a 5-step workflow at 10,000 monthly runs (50,000 actions) to roughly $53-$60/month.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://www.make.com/en/pricing",
+        "https://flowbench-ai-lab.vercel.app/posts/activepieces-vs-n8n-vs-make-pricing-mcp-2027/"
+      ],
+      "notes": "Verified directly against Make official pricing ($12/mo Core 10,000 credits billed annually) and FlowBench 2027 benchmark table."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Activepieces Plus costs $20/month for 10,000 whole-flow credits (1 credit per standard run regardless of step count, with BYOK support), exposes 770+ integrations as MCP tools, and offers an MIT-licensed open-source Community Edition.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://www.activepieces.com/pricing",
+        "https://www.activepieces.com/mcp",
+        "https://flowbench-ai-lab.vercel.app/posts/activepieces-vs-n8n-vs-make-pricing-mcp-2027/"
+      ],
+      "notes": "Confirmed via Activepieces official pricing and MCP documentation."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "n8n Cloud Starter costs €20/month billed yearly for 2,500 whole-workflow executions (Pro is €50/month for 10,000 executions), while self-hosting n8n Community Edition (Sustainable Use License) or Activepieces Community Edition on a $6.49/month promo Hostinger KVM 1 VPS eliminates per-execution software fees ($0/execution).",
+      "status": "SUPPORTED",
+      "confidence": 0.97,
+      "sources": [
+        "https://n8n.io/pricing/",
+        "https://www.hostinger.com/self-hosted-n8n",
+        "https://flowbench-ai-lab.vercel.app/posts/activepieces-vs-n8n-vs-make-pricing-mcp-2027/"
+      ],
+      "notes": "Verified against n8n official pricing, Hostinger KVM 1 VPS specifications, and FlowBench Dec 29, 2026 benchmark."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FlowBench by Lido AI Lab — Activepieces vs n8n vs Make (2027): MIT Self-Hosting, MCP & Cost Math",
+      "url": "https://flowbench-ai-lab.vercel.app/posts/activepieces-vs-n8n-vs-make-pricing-mcp-2027/",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_BENCHMARK"
+    },
+    {
+      "name": "Activepieces Official Pricing — Free, Plus, Team & MIT Community Edition",
+      "url": "https://www.activepieces.com/pricing",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Activepieces MCP — 770+ Integrations Exposed as Native MCP Tools",
+      "url": "https://www.activepieces.com/mcp",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "n8n Official Pricing — Cloud Executions & Sustainable Use License",
+      "url": "https://n8n.io/pricing/",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Make Official Pricing — Free, Core, Pro & Teams Plans",
+      "url": "https://www.make.com/en/pricing",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Hostinger — Self-Hosted n8n KVM VPS Plans",
+      "url": "https://www.hostinger.com/self-hosted-n8n",
+      "published_at": "2026-12-29",
+      "role": "PRIMARY_DOCUMENTATION"
+    }
+  ],
+  "uncertainties": []
+}

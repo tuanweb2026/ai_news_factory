@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-activepieces-vs-n8n-vs-make-2027-pricing-mcp",
+  "duration_target_seconds": 35.0,
+  "hook": "Paying 20 dollars a month for AI workflows can buy 2,500 runs on n8n or 10,000 on Activepieces.",
+  "spoken_script": "Paying 20 dollars a month for AI workflows can buy 2,500 runs on n8n or 10,000 on Activepieces. Entering 2027, Make Core starts at 12 dollars yearly for 10,000 credits, but every module step burns a credit, pushing 10,000 five-step runs to around 53 to 60 dollars. Activepieces Plus charges 20 dollars for 10,000 whole flow runs with 770 built-in MCP tools, and its Community Edition is open source under the MIT license. Meanwhile, n8n Cloud Starter caps at 2,500 runs for 20 euros, yet self-hosting n8n or Activepieces on a 6 dollar 49 VPS cuts execution fees to zero. Plug your exact workflow steps into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Plug your exact workflow steps into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.2,
+      "purpose": "HOOK",
+      "voice": "Paying 20 dollars a month for AI workflows can buy 2,500 runs on n8n or 10,000 on Activepieces.",
+      "on_screen_text": "$20/MO: 2,500 VS 10,000 RUNS",
+      "visual_intent": "HOOK card: $20/MO: 2,500 VS 10,000 RUNS",
+      "source_cue": "FlowBench • 2027 Benchmark"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.2,
+      "end": 14.0,
+      "purpose": "DETAILS",
+      "voice": "Entering 2027, Make Core starts at 12 dollars yearly for 10,000 credits, but every module step burns a credit, pushing 10,000 five-step runs to around 53 to 60 dollars.",
+      "on_screen_text": "MAKE: $12 BASE → $53+ AT 50K OPS",
+      "visual_intent": "DETAILS card: MAKE: $12 BASE → $53+ AT 50K OPS",
+      "source_cue": "make.com/en/pricing • Dec 2026"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 22.0,
+      "purpose": "WHY",
+      "voice": "Activepieces Plus charges 20 dollars for 10,000 whole flow runs with 770 built-in MCP tools, and its Community Edition is open source under the MIT license.",
+      "on_screen_text": "ACTIVEPIECES: MIT + 770 MCP TOOLS",
+      "visual_intent": "WHY card: ACTIVEPIECES: MIT + 770 MCP TOOLS",
+      "source_cue": "activepieces.com • MIT & MCP"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 29.8,
+      "purpose": "TRADEOFF",
+      "voice": "Meanwhile, n8n Cloud Starter caps at 2,500 runs for 20 euros, yet self-hosting n8n or Activepieces on a 6 dollar 49 VPS cuts execution fees to zero.",
+      "on_screen_text": "CLOUD €20 CAP • VPS SELF-HOST $0",
+      "visual_intent": "TRADEOFF card: CLOUD €20 CAP • VPS SELF-HOST $0",
+      "source_cue": "n8n.io/pricing • Hostinger KVM 1"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.8,
+      "end": 35.0,
+      "purpose": "CTA",
+      "voice": "Plug your exact workflow steps into the free cost calculator on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE 2027 STACKS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE 2027 STACKS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}
