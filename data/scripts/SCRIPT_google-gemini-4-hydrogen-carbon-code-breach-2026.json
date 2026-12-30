@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "google-gemini-4-hydrogen-carbon-code-breach-2026",
+  "duration_target_seconds": 35.0,
+  "hook": "Hackers just stole code from Google's Gemini 4 Hydrogen and Carbon models over Christmas.",
+  "spoken_script": "Hackers just stole code from Google's Gemini 4 Hydrogen and Carbon models over Christmas. On December 29, Google disclosed that an attacker breached a standalone cloud testing environment on December 24 and 25 using an employee credential. Google says the incident comes amid a wave of attacks trying to exfiltrate and distill AI model code across leading labs. Google blocked access and found no user data theft, tampering, or breach of unreleased models, while deploying anti-distillation defenses. Compare cloud and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare cloud and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 5.8,
+      "purpose": "HOOK",
+      "voice": "Hackers just stole code from Google's Gemini 4 Hydrogen and Carbon models over Christmas.",
+      "on_screen_text": "HACKERS STEAL GEMINI 4 CODE",
+      "visual_intent": "HOOK card: HACKERS STEAL GEMINI 4 CODE",
+      "source_cue": "Google Blog • Dec 29, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 5.8,
+      "end": 14.0,
+      "purpose": "DETAILS",
+      "voice": "On December 29, Google disclosed that an attacker breached a standalone cloud testing environment on December 24 and 25 using an employee credential.",
+      "on_screen_text": "TEST ENV BREACHED • DEC 24-25",
+      "visual_intent": "DETAILS card: TEST ENV BREACHED • DEC 24-25",
+      "source_cue": "Google Security • SEC 8-K"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.0,
+      "end": 21.4,
+      "purpose": "WHY",
+      "voice": "Google says the incident comes amid a wave of attacks trying to exfiltrate and distill AI model code across leading labs.",
+      "on_screen_text": "MODEL THEFT & DISTILLATION WAVE",
+      "visual_intent": "WHY card: MODEL THEFT & DISTILLATION WAVE",
+      "source_cue": "The Guardian • The Record"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.4,
+      "end": 29.2,
+      "purpose": "TRADEOFF",
+      "voice": "Google blocked access and found no user data theft, tampering, or breach of unreleased models, while deploying anti-distillation defenses.",
+      "on_screen_text": "CODE STOLEN • USER & UNRELEASED SAFE",
+      "visual_intent": "TRADEOFF card: CODE STOLEN • USER & UNRELEASED SAFE",
+      "source_cue": "Google SAIF • Law Enforcement"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.2,
+      "end": 35.0,
+      "purpose": "CTA",
+      "voice": "Compare cloud and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE SAFE AI STACKS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE SAFE AI STACKS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}
