@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-umber-finch-claude-desktop-lawsuit-2026",
+  "duration_target_seconds": 36.0,
+  "hook": "Anthropic was just hit with a federal class action lawsuit over a hidden scanner inside Claude Desktop.",
+  "spoken_script": "Anthropic was just hit with a federal class action lawsuit over a hidden scanner inside Claude Desktop. Between December 15 and 27, Anthropic shipped a module codenamed Umber Finch to fewer than 10% of personal accounts. Anthropic says it was hunting fake resold accounts, collecting hardware IDs, security chip keys, and VPN status without reading chats. Anthropic admitted the code was broader than required, disabled it, and started deleting data, pledging more transparency going forward. Compare API and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+  "cta": "Compare API and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.4,
+      "purpose": "HOOK",
+      "voice": "Anthropic was just hit with a federal class action lawsuit over a hidden scanner inside Claude Desktop.",
+      "on_screen_text": "ANTHROPIC SUED OVER CLAUDE SCANNER",
+      "visual_intent": "HOOK card: ANTHROPIC SUED OVER CLAUDE SCANNER",
+      "source_cue": "N.D. Cal. Filing • Dec 30, 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.4,
+      "end": 14.2,
+      "purpose": "DETAILS",
+      "voice": "Between December 15 and 27, Anthropic shipped a module codenamed Umber Finch to fewer than 10% of personal accounts.",
+      "on_screen_text": "UMBER FINCH • UNDER 10% PERSONAL",
+      "visual_intent": "DETAILS card: UMBER FINCH • UNDER 10% PERSONAL",
+      "source_cue": "Claude Help Center • Dec 29"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.2,
+      "end": 22.0,
+      "purpose": "WHY",
+      "voice": "Anthropic says it was hunting fake resold accounts, collecting hardware IDs, security chip keys, and VPN status without reading chats.",
+      "on_screen_text": "HARDWARE IDS • CHATS NOT READ",
+      "visual_intent": "WHY card: HARDWARE IDS • CHATS NOT READ",
+      "source_cue": "Boswell v. Anthropic • 3:26-cv-17205"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.2,
+      "purpose": "TRADEOFF",
+      "voice": "Anthropic admitted the code was broader than required, disabled it, and started deleting data, pledging more transparency going forward.",
+      "on_screen_text": "CODE REMOVED • TRANSPARENCY PLEDGED",
+      "visual_intent": "TRADEOFF card: CODE REMOVED • TRANSPARENCY PLEDGED",
+      "source_cue": "The Guardian • Hall Attorneys"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 30.2,
+      "end": 36.0,
+      "purpose": "CTA",
+      "voice": "Compare API and self-hosted AI agent stacks free on FlowBench, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE SAFE AI STACKS • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE SAFE AI STACKS • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-30T13:08:29.242172+00:00",
+  "collected_at": "2026-12-31T07:05:26.681621+00:00",
   "channel_id": "UCcegmQUbGsoFqRlQa_ULy7g",
   "channel_title": "Lido AI Lab",
   "subscribers": 7,
-  "total_views": 7977,
-  "video_count": 128,
-  "tracked_videos_count": 59,
+  "total_views": 8013,
+  "video_count": 129,
+  "tracked_videos_count": 60,
   "top_videos": [
     {
       "video_id": "sxTPS0_8uw4",
@@ -13,7 +13,7 @@
       "published_at": "2026-12-19T13:06:00Z",
       "privacy": "public",
       "views": 1214,
-      "likes": 9,
+      "likes": 8,
       "comments": 0,
       "has_flowbench_footer": true
     },
@@ -52,7 +52,7 @@
       "title": "NVIDIA Nemotron Cascade-3: 3B Active Params Beat 30B Coding Agents #Shorts",
       "published_at": "2026-12-20T01:06:39Z",
       "privacy": "public",
-      "views": 248,
+      "views": 250,
       "likes": 5,
       "comments": 0,
       "has_flowbench_footer": true

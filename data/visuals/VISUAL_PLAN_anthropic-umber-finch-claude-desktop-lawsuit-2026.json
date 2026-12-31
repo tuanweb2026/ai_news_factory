@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "story_id": "anthropic-umber-finch-claude-desktop-lawsuit-2026",
+  "style_bible_version": "1.0",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.4,
+      "shot_type": "hook_card",
+      "visual_goal": "ANTHROPIC SUED OVER CLAUDE SCANNER",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.hallattorneys.com/anthropic",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Hall Attorneys, P.C. — Boswell et al. v. Anthropic, PBC (Dec 30, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "ANTHROPIC SUED OVER CLAUDE SCANNER"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.4,
+      "end": 14.2,
+      "shot_type": "details_card",
+      "visual_goal": "UMBER FINCH • UNDER 10% PERSONAL",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Claude Help Center — Removing a fraud prevention test from Claude (Dec 29, 2026)"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "UMBER FINCH • UNDER 10% PERSONAL"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 14.2,
+      "end": 22.0,
+      "shot_type": "why_card",
+      "visual_goal": "HARDWARE IDS • CHATS NOT READ",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "Anthropic Disclosure & Boswell v. Anthropic Complaint"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "HARDWARE IDS • CHATS NOT READ"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 22.0,
+      "end": 30.2,
+      "shot_type": "tradeoff_card",
+      "visual_goal": "CODE REMOVED • TRANSPARENCY PLEDGED",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "The Guardian & Anthropic Official Statement"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "CODE REMOVED • TRANSPARENCY PLEDGED"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 30.2,
+      "end": 36.0,
+      "shot_type": "cta_card",
+      "visual_goal": "COMPARE SAFE AI STACKS • FLOWBENCH",
+      "asset_plan": [
+        {
+          "asset_type": "html5_svg_procedural",
+          "source_url": "https://flowbench-ai-lab.vercel.app/calculator",
+          "rights_status": "first_party_procedural_render",
+          "attribution": "FlowBench by Lido AI Lab"
+        }
+      ],
+      "animation": "smooth_reveal",
+      "text": "COMPARE SAFE AI STACKS • FLOWBENCH"
+    }
+  ]
+}

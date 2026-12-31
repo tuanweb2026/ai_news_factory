@@ -1,0 +1,74 @@
+{
+  "status": "VERIFIED",
+  "story_id": "anthropic-umber-finch-claude-desktop-lawsuit-2026",
+  "verified_at": "2026-12-31T07:10:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "On December 30, 2026, Hall Attorneys, P.C. and Cutter Law, P.C. filed a proposed federal class action lawsuit (Boswell et al. v. Anthropic, PBC, Case No. 3:26-cv-17205) in the U.S. District Court for the Northern District of California over an undisclosed device-checking program called Umber Finch inside Claude Desktop.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://www.hallattorneys.com/anthropic",
+        "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      ],
+      "notes": "Case number, court, filing date (Dec 30, 2026), counsel, and Umber Finch allegations verified directly on Hall Attorneys' official case announcement; Umber Finch discovery corroborated by The Guardian."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Anthropic confirmed it ran a fraud-prevention test in Claude Desktop from December 15 to December 27, 2026 across fewer than 10% of Free, Pro, Max, and Ultra personal accounts, and did not run it on Team, Enterprise, API, or terminal Claude Code accounts.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      ],
+      "notes": "Verified verbatim in Anthropic's official Claude Help Center disclosure and corroborated by The Guardian."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "Anthropic stated the test aimed to curb bulk fake account creation and reselling, collected device identifiers (machine IDs, hardware serial numbers, TPM security chip public keys), hardware specs, OS/encryption/antivirus status, and VPN/proxy status, and did not read chats, documents, or typed text.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.hallattorneys.com/anthropic"
+      ],
+      "notes": "Explicitly itemized in Anthropic's official disclosure and cited in the class action summary."
+    },
+    {
+      "claim_id": "claim-04",
+      "claim": "Anthropic admitted the code was broader than the test required, ended the test for all users, began deleting the collected data, released a Claude Desktop update removing the inactive code, and pledged greater transparency for future tests.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      ],
+      "notes": "Verified verbatim in Anthropic's Claude Help Center post and quoted by The Guardian."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic Claude Help Center — Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "published_at": "2026-12-29T00:52:55Z",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "Hall Attorneys, P.C. — Anthropic Claude Desktop Privacy Class Action (Boswell et al. v. Anthropic, PBC)",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "published_at": "2026-12-30",
+      "role": "PRIMARY"
+    },
+    {
+      "name": "The Guardian — Anthropic turns off cybersecurity test after AI scanned users' desktops",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "published_at": "2026-12-29T21:57:00Z",
+      "role": "CORROBORATING"
+    }
+  ],
+  "uncertainties": [
+    "Boswell et al. v. Anthropic, PBC is a proposed class action; no class has been certified and allegations have not been adjudicated in court."
+  ]
+}

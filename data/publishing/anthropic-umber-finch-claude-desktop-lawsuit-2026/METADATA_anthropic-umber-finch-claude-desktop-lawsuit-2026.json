@@ -1,0 +1,20 @@
+{
+  "story_id": "anthropic-umber-finch-claude-desktop-lawsuit-2026",
+  "youtube_metadata": {
+    "title": "Anthropic Sued Over Hidden Claude Desktop 'Umber Finch' Scan #Shorts",
+    "description": "On December 30, 2026, a proposed federal class action lawsuit (Boswell et al. v. Anthropic, PBC, Case No. 3:26-cv-17205) was filed in the Northern District of California over an undisclosed device-checking module codenamed 'Umber Finch' inside the Claude Desktop app.\n\n• Test window & scope: Anthropic confirmed it ran the fraud-prevention test from December 15 to 27, 2026 on fewer than 10% of Free, Pro, Max, and Ultra personal accounts—never on Team, Enterprise, API, or terminal Claude Code accounts\n• What was checked: Hardware specs, machine IDs, hardware serial numbers, TPM security chip public keys, OS/antivirus/encryption status, and VPN/proxy status—while Anthropic states it did not read chats, documents, or anything typed\n• Outcome: Anthropic admitted the code was 'broader than the test required,' ended the test, began deleting the collected data, removed the inactive code in an app update, and pledged greater transparency\n\nVerified Sources (Dec 29–30, 2026):\n- Anthropic Claude Help Center: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n- Hall Attorneys Filing Announcement: https://www.hallattorneys.com/anthropic\n- The Guardian: https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "tags": [
+      "Anthropic",
+      "ClaudeDesktop",
+      "UmberFinch",
+      "AIPrivacy",
+      "Cybersecurity",
+      "Claude",
+      "AINews",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
