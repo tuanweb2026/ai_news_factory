@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "story_id": "flowbench-zapier-chatbots-forms-shutdown-2027-migration-cost",
+  "duration_target_seconds": 36.0,
+  "hook": "Zapier is shutting down Chatbots and Forms on March 15, 2027, and wiping data one month later.",
+  "spoken_script": "Zapier is shutting down Chatbots and Forms on March 15, 2027, and wiping data one month later. Zapier Tables stays active, but Chatbot exports only save 60 days of history, and Pro runs 19 dollar 99 yearly for just 750 tasks. For forms, pairing Tally Free with Make Core costs 12 dollars yearly for 10,000 credits, covering 5,000 two-step runs. For AI chatbots, n8n Cloud bills 20 euros per 2,500 turns, while self-hosting n8n in Docker on a 6 dollar 49 VPS cuts turn fees to zero. Compare your exact migration stack free on the FlowBench calculator, and subscribe to Lido AI Lab.",
+  "cta": "Compare your exact migration stack free on the FlowBench calculator, and subscribe to Lido AI Lab.",
+  "shots": [
+    {
+      "shot_id": "shot-1",
+      "start": 0.0,
+      "end": 6.0,
+      "purpose": "HOOK",
+      "voice": "Zapier is shutting down Chatbots and Forms on March 15, 2027, and wiping data one month later.",
+      "on_screen_text": "ZAPIER CHATBOTS & FORMS SHUTDOWN",
+      "visual_intent": "HOOK card: ZAPIER CHATBOTS & FORMS SHUTDOWN",
+      "source_cue": "Zapier Help Center • Dec 2026"
+    },
+    {
+      "shot_id": "shot-2",
+      "start": 6.0,
+      "end": 13.5,
+      "purpose": "DETAILS",
+      "voice": "Zapier Tables stays active, but Chatbot exports only save 60 days of history, and Pro runs 19 dollar 99 yearly for just 750 tasks.",
+      "on_screen_text": "60-DAY EXPORT CAP • $19.99/MO PRO",
+      "visual_intent": "DETAILS card: 60-DAY EXPORT CAP • $19.99/MO PRO",
+      "source_cue": "zapier.com/pricing • 60-Day Limit"
+    },
+    {
+      "shot_id": "shot-3",
+      "start": 13.5,
+      "end": 21.5,
+      "purpose": "WHY",
+      "voice": "For forms, pairing Tally Free with Make Core costs 12 dollars yearly for 10,000 credits, covering 5,000 two-step runs.",
+      "on_screen_text": "TALLY $0 + MAKE CORE $12/MO",
+      "visual_intent": "WHY card: TALLY $0 + MAKE CORE $12/MO",
+      "source_cue": "FlowBench • Tally & Make Math"
+    },
+    {
+      "shot_id": "shot-4",
+      "start": 21.5,
+      "end": 29.5,
+      "purpose": "TRADEOFF",
+      "voice": "For AI chatbots, n8n Cloud bills 20 euros per 2,500 turns, while self-hosting n8n in Docker on a 6 dollar 49 VPS cuts turn fees to zero.",
+      "on_screen_text": "CLOUD €20/2.5K • N8N DOCKER $0/RUN",
+      "visual_intent": "TRADEOFF card: CLOUD €20/2.5K • N8N DOCKER $0/RUN",
+      "source_cue": "n8n.io/pricing • Hostinger KVM 1"
+    },
+    {
+      "shot_id": "shot-5",
+      "start": 29.5,
+      "end": 36.0,
+      "purpose": "CTA",
+      "voice": "Compare your exact migration stack free on the FlowBench calculator, and subscribe to Lido AI Lab.",
+      "on_screen_text": "COMPARE MIGRATION MATH • FLOWBENCH",
+      "visual_intent": "CTA card: COMPARE MIGRATION MATH • FLOWBENCH",
+      "source_cue": "FlowBench • @LidoAILab"
+    }
+  ]
+}

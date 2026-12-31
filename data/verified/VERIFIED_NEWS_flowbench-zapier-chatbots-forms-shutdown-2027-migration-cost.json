@@ -1,0 +1,95 @@
+{
+  "status": "VERIFIED",
+  "story_id": "flowbench-zapier-chatbots-forms-shutdown-2027-migration-cost",
+  "verified_at": "2026-12-31T13:05:00Z",
+  "claims": [
+    {
+      "claim_id": "claim-01",
+      "claim": "Zapier announced on December 8, 2026 that Zapier Chatbots, Zapier Forms, and legacy Interfaces will shut down permanently on March 15, 2027, with all remaining project data deleted on April 15, 2027, while Zapier Tables stays active and Chatbot exports retain up to 60 days of conversation history.",
+      "status": "SUPPORTED",
+      "confidence": 0.99,
+      "sources": [
+        "https://help.zapier.com/hc/en-us/articles/50639840256013-Zapier-Chatbots-is-shutting-down-export-your-chatbots-and-keep-your-Zaps-running",
+        "https://help.zapier.com/hc/en-us/articles/50639824478733-Zapier-Forms-is-shutting-down-export-your-data-and-keep-your-Zaps-running",
+        "https://flowbench-ai-lab.vercel.app/posts/zapier-chatbots-forms-shutdown-2027-alternatives-migration/"
+      ],
+      "notes": "Verified directly against Zapier Help Center shutdown notices 50639840256013 and 50639824478733 and FlowBench migration guide."
+    },
+    {
+      "claim_id": "claim-02",
+      "claim": "Zapier Professional starts at $19.99/month billed yearly for 750 tasks, whereas Tally Free provides unlimited forms, unlimited submissions (under fair usage), and native webhooks for $0/month, which pairs with Make Core ($12/month billed yearly for 10,000 credits) to route 5,000 two-module submissions for $12/month.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://zapier.com/pricing",
+        "https://tally.so/pricing",
+        "https://www.make.com/en/pricing",
+        "https://flowbench-ai-lab.vercel.app/posts/zapier-chatbots-forms-shutdown-2027-alternatives-migration/"
+      ],
+      "notes": "Confirmed across Zapier, Tally, and Make official pricing plans and FlowBench replacement cost comparison."
+    },
+    {
+      "claim_id": "claim-03",
+      "claim": "n8n Cloud Starter costs €20/month billed yearly for 2,500 workflow executions (each form submission or individual chat message turn counts as 1 execution), whereas self-hosting n8n Community Edition in Docker on a Hostinger KVM 1 VPS ($6.49/month promo) includes Form Trigger and Chat Trigger nodes with $0 per-execution platform fees.",
+      "status": "SUPPORTED",
+      "confidence": 0.98,
+      "sources": [
+        "https://n8n.io/pricing/",
+        "https://www.hostinger.com/self-hosted-n8n",
+        "https://flowbench-ai-lab.vercel.app/posts/zapier-chatbots-forms-shutdown-2027-alternatives-migration/"
+      ],
+      "notes": "Verified against n8n pricing, Hostinger KVM 1 self-hosted n8n VPS pricing, and FlowBench Dec 26, 2026 benchmark."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FlowBench by Lido AI Lab — Zapier Chatbots & Forms Shutdown (2027): Migration & Cost Guide",
+      "url": "https://flowbench-ai-lab.vercel.app/posts/zapier-chatbots-forms-shutdown-2027-alternatives-migration/",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_BENCHMARK"
+    },
+    {
+      "name": "Zapier Help Center — Zapier Chatbots is shutting down",
+      "url": "https://help.zapier.com/hc/en-us/articles/50639840256013-Zapier-Chatbots-is-shutting-down-export-your-chatbots-and-keep-your-Zaps-running",
+      "published_at": "2026-12-08",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Zapier Help Center — Zapier Forms is shutting down",
+      "url": "https://help.zapier.com/hc/en-us/articles/50639824478733-Zapier-Forms-is-shutting-down-export-your-data-and-keep-your-Zaps-running",
+      "published_at": "2026-12-08",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Zapier Official Pricing — Free, Professional & Team Plans",
+      "url": "https://zapier.com/pricing",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Tally Official Pricing — Free Plan Unlimited Forms & Webhooks",
+      "url": "https://tally.so/pricing",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Make Official Pricing — Free & Core Plans",
+      "url": "https://www.make.com/en/pricing",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "n8n Official Pricing — Cloud Executions & Self-Hosted Community Edition",
+      "url": "https://n8n.io/pricing/",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_DOCUMENTATION"
+    },
+    {
+      "name": "Hostinger — Self-Hosted n8n KVM VPS Plans",
+      "url": "https://www.hostinger.com/self-hosted-n8n",
+      "published_at": "2026-12-26",
+      "role": "PRIMARY_DOCUMENTATION"
+    }
+  ],
+  "uncertainties": []
+}

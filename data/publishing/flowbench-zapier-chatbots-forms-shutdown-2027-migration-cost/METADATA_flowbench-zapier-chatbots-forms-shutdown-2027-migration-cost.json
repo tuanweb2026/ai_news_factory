@@ -1,0 +1,21 @@
+{
+  "story_id": "flowbench-zapier-chatbots-forms-shutdown-2027-migration-cost",
+  "youtube_metadata": {
+    "title": "Zapier Shuts Down Chatbots & Forms Mar 15: $0-$12 Migration Math #Shorts",
+    "description": "Zapier announced that Zapier Chatbots, Zapier Forms, and legacy Interfaces shut down permanently on March 15, 2027, with all remaining data deleted April 15, 2027 (Zapier Tables stays active, and Chatbot exports only retain 60 days of history).\n\n2027 Replacement Cost Math (vs Zapier Pro at $19.99/mo yearly for 750 tasks):\n• Forms & Lead Routing: Tally Free ($0 unlimited forms & webhooks) + Make Core ($12/mo yearly for 10,000 credits = 5,000 two-module submissions)\n• AI Chatbots & Portals: n8n Cloud Starter (€20/mo yearly for 2,500 runs, billing every chat turn) vs self-hosting n8n Community Edition in Docker on a Hostinger KVM 1 VPS ($6.49/mo promo) for $0/execution\n\nFull Migration Blueprint & Verified Sources:\n- FlowBench Migration Guide (Dec 26, 2026): https://flowbench-ai-lab.vercel.app/posts/zapier-chatbots-forms-shutdown-2027-alternatives-migration/\n- Zapier Chatbots Shutdown Notice: https://help.zapier.com/hc/en-us/articles/50639840256013-Zapier-Chatbots-is-shutting-down-export-your-chatbots-and-keep-your-Zaps-running\n- Zapier Forms Shutdown Notice: https://help.zapier.com/hc/en-us/articles/50639824478733-Zapier-Forms-is-shutting-down-export-your-data-and-keep-your-Zaps-running\n- Pricing Sources: https://zapier.com/pricing | https://tally.so/pricing | https://www.make.com/en/pricing | https://n8n.io/pricing/ | https://www.hostinger.com/self-hosted-n8n",
+    "tags": [
+      "Zapier",
+      "ZapierChatbots",
+      "ZapierForms",
+      "Make",
+      "n8n",
+      "Tally",
+      "AIAutomation",
+      "WorkflowAutomation",
+      "FlowBench",
+      "Shorts",
+      "LidoAILab"
+    ],
+    "category_id": "28"
+  }
+}
